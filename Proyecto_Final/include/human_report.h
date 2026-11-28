@@ -6,7 +6,7 @@
 
 #include "model.h"
 
-#define HUMAN_REPORT_BUFFER_SIZE 1024U
+#define HUMAN_REPORT_BUFFER_SIZE 2048U /* el informe mas largo (NORMAL) ronda 1,5 KB */
 
 /* Copias del llamador. ROLL/PITCH/YAW salen de acquisition->nav.q. */
 typedef struct {

@@ -100,7 +100,9 @@ int main(void)
         const TrackerStatus status = tracker_status_from_snapshots(&health, &acq, &gps, now_ms);
         board_ui_show(mode, status.state);
 
-        if (requested == mode && ++slots >= report_slots(mode)) {
+        /* Si la UART sigue con el informe anterior (uno largo dura ~120 ms), este espera
+         * a la vuelta siguiente en lugar de perderse. */
+        if (requested == mode && ++slots >= report_slots(mode) && !output_busy()) {
             slots = 0U;
             output_report(mode, &acq, &gps, &status, now_ms);
         }

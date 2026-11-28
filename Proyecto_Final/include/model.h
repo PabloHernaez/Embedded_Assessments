@@ -115,6 +115,7 @@ typedef struct {
     bool fix_valid;           /* ultima GGA con calidad 1 o 2 */
     int64_t last_nmea_ms;     /* ultima NMEA valida; -1 si ninguna */
     int64_t last_fix_ms;      /* ultima posicion valida; -1 si ninguna */
+    bool standby;             /* standby pedido (gps_set_standby): su silencio no es un fallo del enlace */
 } GpsSnapshot;
 
 /* Modos de B1, en orden circular. */

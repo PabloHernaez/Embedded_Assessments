@@ -93,6 +93,20 @@ static int gps_tests(void)
     CHECK(!(s.flags & TRACKER_FLAG_GPS_INVALID));
     s = tracker_status_from_snapshots(&health, &acq, &gps, 37200);
     CHECK(s.state == TRACKER_STATE_IDLE && (s.flags & TRACKER_FLAG_GPS_INVALID));
+
+    /* Standby pedido: minutos sin NMEA no son PROBLEM; el fix caduca igual (flag honesto). */
+    gps.standby = true;
+    acq = present_sensors(120000);
+    s = tracker_status_from_snapshots(&health, &acq, &gps, 120000);
+    CHECK(s.state == TRACKER_STATE_IDLE && (s.flags & TRACKER_FLAG_GPS_INVALID));
+
+    /* Al despertar, el hilo GPS reinicia la edad del enlace: 10 s para volver a hablar. */
+    gps.standby = false;
+    gps.last_nmea_ms = 120000;
+    acq = present_sensors(129999);
+    CHECK(state_at(&health, &acq, &gps, 129999) == TRACKER_STATE_IDLE);
+    acq = present_sensors(130000);
+    CHECK(state_at(&health, &acq, &gps, 130000) == TRACKER_STATE_PROBLEM);
     return 0;
 }
 

@@ -12,7 +12,7 @@ Tres hilos, cada uno con su canal de `task_wdt` (respaldado por el IWDG):
 | --- | --- | --- | --- |
 | Adquisición (`src/acquisition`) | 3 | Pin INT del MPU6050 (DATA_RDY, 50 Hz), máx. 30 ms | IMU a 50 Hz, luz y ambiente cada 2 s, calibración, movimiento, navegación y estadísticas de 30 s. |
 | main (`src/main.c`, `src/app`) | 4 | `k_timer` de 100 ms | Modo (B1), estado IDLE/FLYING/PROBLEM, LED y envío por LPUART1. |
-| GPS (`src/gps`) | 5 | Línea NMEA de la ISR (`k_msgq`), máx. 1 s | Checksum, GGA, enlace, fix y UTC. |
+| GPS (`src/gps`) | 5 | Línea NMEA de la ISR (`k_msgq`), máx. 1 s | Checksum, GGA, enlace, fix y UTC; standby del módulo (`gps_set_standby`). |
 
 Los hilos comparten datos solo mediante copias (`*_snapshot_get`) protegidas
 por un mutex por servicio. Los drivers (`src/drivers`) son propios y sin

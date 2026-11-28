@@ -39,12 +39,13 @@ TrackerStatus tracker_status_from_snapshots(TrackerHealth *health,
         status.flags |= TRACKER_FLAG_GPS_INVALID; /* sin fix: flag, pero nunca PROBLEM */
     }
 
-    /* PROBLEM: fallos persistentes. La falta de fix GPS no cuenta. */
+    /* PROBLEM: fallos persistentes. La falta de fix GPS no cuenta, ni el silencio
+     * del GPS mientras esta en standby pedido. */
     const bool fault =
         (now_ms >= START_GRACE_MS && (imu_age >= IMU_MAX_AGE_MS || acq->imu.calibration_pending)) ||
         age_ms(now_ms, acq->light.quality.last_good_ms) >= SLOW_SENSOR_MAX_MS ||
         age_ms(now_ms, acq->environment.quality.last_good_ms) >= SLOW_SENSOR_MAX_MS ||
-        age_ms(now_ms, gps->last_nmea_ms) >= GPS_LINK_MAX_MS;
+        (!gps->standby && age_ms(now_ms, gps->last_nmea_ms) >= GPS_LINK_MAX_MS);
 
     if (fault) {
         health->problem = true;

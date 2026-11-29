@@ -18,4 +18,8 @@ target_include_directories(app PRIVATE
     "${TRACKER_ROOT}/include"
     "${TRACKER_ROOT}/src/drivers"
 )
-target_sources(app PRIVATE src/main.c "${TRACKER_ROOT}/src/drivers/light.c")
+target_sources(app PRIVATE
+    src/main.c
+    "${TRACKER_ROOT}/src/drivers/light.c"
+    "${TRACKER_ROOT}/src/app/power.c" # con CONFIG_PM: Stop bloqueado, como en produccion
+)

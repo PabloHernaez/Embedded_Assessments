@@ -2,9 +2,10 @@
 
 Compila el firmware de producción sin cambios y añade `src/blocker.c`, que a los
 10 s del arranque bloquea un hilo. La salida es la de producción (informes TEST
-por LPUART1 cada 2 s): un reinicio se ve porque TMS vuelve a empezar, y el
-informe siguiente muestra la causa (`RESET=`, bits de `hwinfo`: 0x1 pin,
-0x2 software, 0x10 watchdog).
+por LPUART1 cada 2 s): un reinicio se ve porque el tiempo `t` del informe
+vuelve a empezar, y el bloque Sistema del informe siguiente muestra la causa
+de reinicio (bits de `hwinfo`: 0x1 pin, 0x2 software, 0x10 watchdog). Las
+capturas de abajo son anteriores al formato actual y muestran `TMS` y `RESET=`.
 
 ```sh
 west build -p always -b nucleo_wl55jc tests/board/watchdog -d build-wdt -- -DWDT_CASE=acquisition

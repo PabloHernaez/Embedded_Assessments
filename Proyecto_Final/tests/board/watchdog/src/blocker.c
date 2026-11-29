@@ -7,7 +7,10 @@
  */
 #include <zephyr/kernel.h>
 
+/* -DWDT_BLOCK_MS=... da tiempo a llevar la placa a ECO-ESTACIONARIO antes del bloqueo. */
+#ifndef BLOCK_AFTER_MS
 #define BLOCK_AFTER_MS 10000
+#endif
 
 extern const k_tid_t acquisition_tid; /* K_THREAD_DEFINE en acquisition.c */
 extern const k_tid_t gps_tid;         /* K_THREAD_DEFINE en gps.c */

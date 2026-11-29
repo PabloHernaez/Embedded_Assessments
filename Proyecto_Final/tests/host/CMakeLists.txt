@@ -66,7 +66,13 @@ add_executable(tracker_status_tests
 )
 target_include_directories(tracker_status_tests PRIVATE ../../src/app)
 
-foreach(test_target IN ITEMS motion_tests estimator_tests acquisition_imu_tests acquisition_environment_tests statistics_tests nmea_tests simu_frame_tests human_report_tests tracker_status_tests)
+add_executable(eco_tests
+    test_eco.c
+    ../../src/app/eco.c
+)
+target_include_directories(eco_tests PRIVATE ../../src/app)
+
+foreach(test_target IN ITEMS motion_tests estimator_tests acquisition_imu_tests acquisition_environment_tests statistics_tests nmea_tests simu_frame_tests human_report_tests tracker_status_tests eco_tests)
     target_include_directories(${test_target} PRIVATE
         ../../include
         ../../src/algorithms
@@ -94,3 +100,4 @@ add_test(NAME nmea_tests COMMAND nmea_tests)
 add_test(NAME simu_frame_tests COMMAND simu_frame_tests)
 add_test(NAME human_report_tests COMMAND human_report_tests)
 add_test(NAME tracker_status_tests COMMAND tracker_status_tests)
+add_test(NAME eco_tests COMMAND eco_tests)

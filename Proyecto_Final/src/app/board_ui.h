@@ -5,6 +5,7 @@
 
 int board_ui_init(void);
 unsigned int board_ui_take_presses(void);
-void board_ui_show(AppMode mode, TrackerState state);
+/* Llamar en cada vuelta de 100 ms: en ECO el destello cuenta vueltas. */
+void board_ui_show(AppMode mode, TrackerState state, EcoState eco);
 
 #endif

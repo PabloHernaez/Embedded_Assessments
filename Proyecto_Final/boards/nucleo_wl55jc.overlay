@@ -2,6 +2,7 @@
 #include <zephyr/dt-bindings/i2c/i2c.h>
 #include <zephyr/dt-bindings/adc/adc.h>
 #include <zephyr/dt-bindings/dma/stm32_dma.h>
+#include <zephyr/dt-bindings/clock/stm32wl_clock.h>
 
 / {
     chosen {
@@ -35,6 +36,8 @@
         io-channels = <&adc1 5>;
         /* INT del MPU6050 (DATA_RDY) en D8: despierta la adquisicion en cada muestra. */
         imu-int-gpios = <&gpioc 2 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>;
+        /* TODO(Pablo): light-power-gpios = <&gpiob 2 GPIO_ACTIVE_HIGH>; ("+" del KY-018
+         * en A1/PB2, alimentado solo al leer en ECO). Hasta entonces el cable va a 3,3 V. */
     };
 };
 
@@ -43,6 +46,25 @@
 
     scl-gpios = <&gpioa 12 (GPIO_OPEN_DRAIN | GPIO_ACTIVE_HIGH)>;
     sda-gpios = <&gpioa 11 (GPIO_OPEN_DRAIN | GPIO_ACTIVE_HIGH)>;
+};
+
+/*
+ * Temporizador del sistema con PM (modo ECO): LPTIM1 con el cristal LSE (32768 Hz)
+ * en lugar del LSI de la placa, para que el tiempo y el dt de la navegacion no
+ * dependan de la tolerancia de un oscilador RC. LPTIM1SEL = 3 (LSE).
+ */
+&stm32_lp_tick_source {
+    clocks = <&rcc STM32_CLOCK(APB1, 31)>,
+             <&rcc STM32_SRC_LSE LPTIM1_SEL(3)>;
+};
+
+/*
+ * Stop2 deshabilitado: frente a Stop1 solo ganaria uA, invisibles junto al resto
+ * de la placa, y en esta placa la I2C2 puede perder su temporizacion al salir de
+ * Stop2 (zephyr#37414). Quedan Stop0 y Stop1.
+ */
+&stop2 {
+    status = "disabled";
 };
 
 /* Reportes por LPUART1 con DMA: DMAMUX canal 0 (DMA1 canal 1), peticion 22 = LPUART1_TX. */

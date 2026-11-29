@@ -40,7 +40,7 @@ west build -p auto -b nucleo_wl55jc . -d build -- -DCONF_FILE=confs/prj_nucleo_w
 | Header | Operaciones |
 | --- | --- |
 | `acquisition_api.h` | `acquisition_snapshot_get`, `acquisition_stats_begin`, `acquisition_stats_end` |
-| `gps_api.h` | `gps_snapshot_get` |
+| `gps_api.h` | `gps_snapshot_get`, `gps_set_standby` |
 | `simu_frame.h` | `simu_frame_encode` |
 | `human_report.h` | `human_report_format` |
 
@@ -52,6 +52,7 @@ west build -p auto -b nucleo_wl55jc . -d build -- -DCONF_FILE=confs/prj_nucleo_w
   ni banner; `src/build_checks.c` lo comprueba al compilar (GR5/SM6).
   TX con la API asíncrona de UART por DMA (DMAMUX canal 0, petición 22).
 - USART1 a 9600 con RX en PB7 (pull-up) para el GPS; UART por interrupciones.
+  TX en PB6 (D1) hacia el RX del GPS, para los comandos PMTK de standby.
 - I2C2 a 100 kHz (PA12 SCL / PA11 SDA), timeout de 10 ms por transferencia
   y recuperación de bus por GPIO.
 - ADC1 canal 5 (PB1), 12 bits, referencia interna, para el LDR.
@@ -85,13 +86,15 @@ west build -p auto -b nucleo_wl55jc . -d build -- -DCONF_FILE=confs/prj_nucleo_w
   nueva se recupera el bus y se reinicializa, como mucho una vez por
   segundo, conservando sesgo, g0 y trayectoria. El Si7021 se revalida tras
   cualquier error del bus compartido.
-- **Impactos (ampliación ADVANCED).** La adquisición marca cada muestra con
-  |a| ≥ 3 g o con un eje saturado (fondo de escala 4 g); se mira en cada
-  muestra a 50 Hz porque un golpe dura una o dos, y main solo ve una cada 100 ms.
-  `tracker_status` activa el flag 0x0010 y PROBLEM («drone accident» en la
-  tabla 4) durante 5 s, y luego los 2 s de recuperación. Manejada a mano la
-  placa no lo dispara; un golpe seco contra la mesa sí. La guía v1.5 dejaba
-  este bit a cero: es una decisión del grupo.
+- **Standby del GPS.** `gps_set_standby` pide `$PMTK161,0` o despertarlo
+  (`$PMTK000`); el hilo GPS envía el comando y lo repite, como mucho cada
+  1,5 s, mientras lo que llega por NMEA no coincida con lo pedido. En standby
+  `GpsSnapshot.standby` evita que el silencio cuente como enlace perdido. El
+  módulo conserva el standby aunque el micro se reinicie: si calla 3 s sin
+  haberlo pedido, se despierta.
+- **Impactos.** No se detectan: «impact/crash detection» es una de las
+  ampliaciones ADVANCED de la guía y la asignada al grupo es ECO. El flag
+  0x0010 de la trama SIMU queda siempre a 0.
 
 ## Pendientes
 

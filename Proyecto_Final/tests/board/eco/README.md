@@ -15,6 +15,7 @@ LED y GPS), a 4,96 V:
 | E1: GPS en *standby* | 90,4 mA | — | 68,0 mA (338 mW) | −22,4 mA (−25 %) |
 | E2: + IMU solo acelerómetro y LDR alimentado al leer | 90,7 mA | 88,6 mA | 63,6 mA (317 mW) | −27,0 mA (−30 %) |
 | E3: + CPU en Stop1 | 90,0–90,9 mA | 88,7 mA | **59,95 mA (298,5 mW)** | **−30,0 a −30,9 mA (−33 a −34 %)** |
+| E4: firmware de master, con fix, 11–14 °C | 92,3–92,8 mA (TEST y NORMAL con fix) | 96,6 mA | **59,58 mA (297,4 mW)** | **−32,8 mA (−35 %)** |
 
 - Fuera de ECO, la placa consume entre 447 y 451 mW. Quieta en ECO baja a **298,5 mW**.
 - La referencia de E3 depende de la grabación: 90,0 mA en el tramo largo (250 s) de
@@ -136,6 +137,46 @@ arranque en frío (`RESET=0x00000005`, encendido + pin).
 | 228–246 | TEST | 90,67 mA | 450,2 mW | 1800 |
 | 198–218 | ECO-ACTIVO | 88,70 mA | 440,4 mW | 2000 |
 | 70–192 | ESTACIONARIO | 59,95 mA | 298,5 mW | 12200 |
+
+### E4: firmware de master, con fix y en frío (29/11/2026)
+
+Repetición con el firmware de `master` (ECO integrado y reposo por estabilidad),
+junto a una ventana abierta, entre 11,8 y 14,2 °C y con fix de 4–6 satélites. La
+grabación empieza con el reinicio de la placa, así que sus segundos coinciden
+con el `t` de los informes de la
+[captura serie](results/ECO_GPS_con_fix_en_frio_20261129.txt): las tres
+entradas en ESTACIONARIO (170,7, 208,4 y 224,5 s) caen en los tres bajones.
+
+![E4](results/ECO_E4_consumo_20261129.svg)
+
+| Tramo (s) | Estado | Corriente | Potencia | Muestras |
+| --- | --- | --- | --- | --- |
+| 2–36 | TEST, GPS aún sin fix | 97,45 mA | 484,7 mW | 3400 |
+| 70–83 | TEST con fix | 92,54 mA | 460,6 mW | 1300 |
+| 90–122 | NORMAL con fix | 92,79 mA | 461,8 mW | 3200 |
+| 128–140 | SIMU | 95,84 mA | 476,9 mW | 1200 |
+| 142–160 | SIMU | 102,40 mA | 509,2 mW | 1800 |
+| 162–170 | ECO-ACTIVO | 96,58 mA | 480,5 mW | 800 |
+| 175–188 | **ESTACIONARIO** | **59,58 mA** | **297,4 mW** | 1300 |
+| 192–208 | ECO-ACTIVO, tras el *standby* | 96,84 mA | 481,8 mW | 1600 |
+| 237–304 | TEST, el fix va y viene | 99,33 mA | 494,1 mW | 6700 |
+| 307–459 | TEST con fix | 92,31 mA | 459,5 mW | 15200 |
+| 490–545 | SIMU | 96,13 mA | 478,4 mW | 5500 |
+| 570–630 | SIMU | 95,91 mA | 477,3 mW | 6000 |
+
+- **ESTACIONARIO da lo mismo que en E3:** 59,58 mA frente a 59,95 mA, con otro
+  firmware (el de `master`), otra temperatura y el GPS con fix antes del
+  *standby*. Frente a TEST con fix (92,3–92,5 mA) son −32,8 mA (−35 %).
+- **Fuera de ESTACIONARIO, el GPS manda.** Con fix estable gasta unos 5–7 mA
+  menos que mientras busca satélites: TEST pasa de 97,5 mA sin fix a 92,5 mA
+  con fix, y vuelve a 99,3 mA cuando el fix va y viene. El salto de SIMU a los
+  142 s (95,8 → 102,4 mA) y ECO-ACTIVO por encima de TEST (96,6 frente a
+  92,5 mA) coinciden con cambios en los satélites (de 4 a 6), así que entre
+  esos modos no se pueden comparar diferencias menores que eso.
+- **SIMU** (LED cian, dos colores encendidos) queda en 95,8–96,1 mA con el GPS
+  estable.
+- Desde los 460 s la placa siguió en pruebas de SIMU sin captura serie; esos
+  tramos se asignaron por nivel.
 
 ## Comportamiento del firmware en cada medida
 

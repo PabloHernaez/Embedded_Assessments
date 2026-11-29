@@ -13,6 +13,8 @@ typedef struct {
 /* Configura ADC1 canal 5 (PB1) segun el devicetree. Retorna 0 o error negativo. */
 int light_init(void);
 
+int light_set_power(bool on);
+
 /* Una conversion de 12 bits (0-4095). Retorna 0 o error negativo. */
 int light_read_raw(int16_t *raw);
 

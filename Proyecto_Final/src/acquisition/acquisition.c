@@ -32,6 +32,8 @@ static AcquisitionLight light;
 static AcquisitionImu imu;
 static AcquisitionEnvironment environment;
 
+static atomic_t requested_profile = ATOMIC_INIT(ACQ_PROFILE_NORMAL);
+
 /* Compartido con main: protegido por acquisition_lock. */
 static StatsCtx stats;
 static AcquisitionSnapshot published = {
@@ -61,6 +63,20 @@ void acquisition_stats_end(void)
     k_mutex_lock(&acquisition_lock, K_FOREVER);
     statistics_end(&stats);
     k_mutex_unlock(&acquisition_lock);
+}
+
+void acquisition_set_profile(AcqProfile profile)
+{
+    (void)atomic_set(&requested_profile, (atomic_val_t)profile);
+}
+
+
+static void apply_profile(void)
+{
+    const AcqProfile profile = (AcqProfile)atomic_get(&requested_profile);
+
+    acquisition_light_set_gated(&light, profile != ACQ_PROFILE_NORMAL);
+    return;
 }
 
 /* Copia lo nuevo de esta vuelta y acumula las muestras validas en la sesion NORMAL. */
@@ -132,6 +148,7 @@ static void acquisition_entry(void *p1, void *p2, void *p3)
 
     while (true) {
         (void)task_wdt_feed(wdt);
+        apply_profile();
         /* Espera a la siguiente muestra del MPU; sin pulso, a los 30 ms como mucho. */
         (void)k_sem_take(&imu_sample_ready, K_MSEC(ACQUISITION_MAX_WAIT_MS));
 

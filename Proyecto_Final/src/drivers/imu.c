@@ -37,6 +37,11 @@
 #define MPU_ACCEL_4G       0x08U /* AFS_SEL = 1 */
 #define MPU_DATA_RDY       0x01U /* INT_ENABLE e INT_STATUS: bit DATA_RDY */
 
+// Valores para reducir el consumo de giroscopio
+#define MPU_GYRO_STANDBY   0x07U
+#define MPU_PWR_OSC_NOTEMP 0x08U
+#define MPU_SMPLRT_10HZ    99U
+
 /* Escalas del datasheet: +-4 g -> 8192 LSB/g; +-500 grados/s -> 65,5 LSB/(grados/s). */
 #define MPU_ACCEL_MPS2_PER_LSB (9.80665f / 8192.0f)
 #define MPU_GYRO_DPS_PER_LSB   (1.0f / 65.5f)
@@ -44,12 +49,20 @@
 /* Margen bajo el fondo de escala (32767) para marcar saturacion. */
 #define MPU_RAW_SATURATION 32760
 
+
+K_MUTEX_DEFINE(imu_lock);
+
+static atomic_t low_power_requested;
+static bool low_power_active = false;
+
 static const struct device *const imu_bus = DEVICE_DT_GET(DT_NODELABEL(i2c2));
 
-static const struct {
+typedef struct {
     uint8_t reg;
     uint8_t value;
-} initial_config[] = {
+} RegWrite;
+
+static const RegWrite initial_config[] = {
     { MPU_REG_PWR_MGMT_1, MPU_PWR_PLL_NOTEMP },
     { MPU_REG_PWR_MGMT_2, 0x00 },             /* seis ejes activos */
     { MPU_REG_SMPLRT_DIV, MPU_SMPLRT_50HZ },
@@ -59,6 +72,19 @@ static const struct {
     { MPU_REG_INT_PIN_CFG, 0x00 },            /* pin INT: pulso de 50 us activo alto, push-pull */
     { MPU_REG_INT_ENABLE, MPU_DATA_RDY },     /* un pulso por muestra nueva; INT_STATUS lo confirma */
     { MPU_REG_FIFO_EN, 0x00 },                /* sin FIFO */
+};
+
+/* ECO: el reloj deja el giroscopio antes de pararlo, y vuelve a el cuando ya funciona. */
+static const RegWrite low_power_config[] = {
+    { MPU_REG_PWR_MGMT_1, MPU_PWR_OSC_NOTEMP },
+    { MPU_REG_PWR_MGMT_2, MPU_GYRO_STANDBY },
+    { MPU_REG_SMPLRT_DIV, MPU_SMPLRT_10HZ },
+};
+
+static const RegWrite full_power_config[] = {
+    { MPU_REG_PWR_MGMT_2, 0x00 },
+    { MPU_REG_PWR_MGMT_1, MPU_PWR_PLL_NOTEMP },
+    { MPU_REG_SMPLRT_DIV, MPU_SMPLRT_50HZ },
 };
 
 /* Escribe un registro y lo relee para confirmar el valor. */
@@ -72,6 +98,46 @@ static int write_checked(uint8_t reg, uint8_t value)
     }
     if (ret == 0 && readback != value) {
         ret = -EIO;
+    }
+    return ret;
+}
+
+static int write_all(const RegWrite *writes, size_t count)
+{
+    for (size_t i = 0; i < count; i++) {
+        const int ret = write_checked(writes[i].reg, writes[i].value);
+        if (ret < 0) {
+            return ret;
+        }
+    }
+    return 0;
+}
+
+void imu_set_low_power(bool on)
+{
+    (void)atomic_set(&low_power_requested, on ? 1 : 0);
+}
+
+static int reconcile_power_mode(void)
+{
+    const bool want_lp = atomic_get(&low_power_requested) != 0;
+
+    if (want_lp == low_power_active) {
+        return 0;
+    }
+
+    if (want_lp) {
+        const int ret = write_all(low_power_config, ARRAY_SIZE(low_power_config));
+        if (ret == 0) {
+            low_power_active = true;
+        }
+        return ret;
+    }
+
+    const int ret = write_all(full_power_config, ARRAY_SIZE(full_power_config));
+    if (ret == 0) {
+        low_power_active = false;
+        k_sleep(K_MSEC(40));
     }
     return ret;
 }
@@ -98,6 +164,9 @@ int imu_init(void)
         return ret;
     }
     k_sleep(K_MSEC(100));
+    /* El reset deja el MPU a plena potencia: la proxima lectura vuelve a aplicar
+     * el bajo consumo si sigue pedido. */
+    low_power_active = false;
 
     for (size_t i = 0; i < ARRAY_SIZE(initial_config); i++) {
         ret = write_checked(initial_config[i].reg, initial_config[i].value);
@@ -119,13 +188,31 @@ int imu_read(ImuReading *out)
      */
     uint8_t frame[15];
 
-    int ret = i2c_burst_read(imu_bus, MPU_I2C_ADDR, MPU_REG_INT_STATUS, frame, sizeof(frame));
+    if (out == NULL) {
+        return -EINVAL;
+    }
+
+    k_mutex_lock(&imu_lock, K_FOREVER);
+
+    int ret = reconcile_power_mode();
     if (ret < 0) {
+        k_mutex_unlock(&imu_lock);
         return ret;
     }
+
+    ret = i2c_burst_read(imu_bus, MPU_I2C_ADDR, MPU_REG_INT_STATUS, frame, sizeof(frame));
+    if (ret < 0) {
+        k_mutex_unlock(&imu_lock);
+        return ret;
+    }
+
     if ((frame[0] & MPU_DATA_RDY) == 0U) {
+        k_mutex_unlock(&imu_lock);
         return IMU_NO_NEW;
     }
+
+    const bool lp = low_power_active;
+    k_mutex_unlock(&imu_lock);
 
     int16_t raw[6];
     for (size_t i = 0; i < 3; i++) {
@@ -134,8 +221,9 @@ int imu_read(ImuReading *out)
     }
 
     bool saturated = false;
-    for (size_t i = 0; i < ARRAY_SIZE(raw); i++) {
-        saturated = saturated || abs(raw[i]) >= MPU_RAW_SATURATION;
+    const size_t axes_to_check = lp ? 3U : ARRAY_SIZE(raw);
+    for (size_t i = 0; i < axes_to_check; i++) {
+        saturated = saturated || (abs(raw[i]) >= MPU_RAW_SATURATION);
     }
 
     *out = (ImuReading){
@@ -145,11 +233,12 @@ int imu_read(ImuReading *out)
             raw[2] * MPU_ACCEL_MPS2_PER_LSB,
         },
         .gyro_dps = {
-            raw[3] * MPU_GYRO_DPS_PER_LSB,
-            raw[4] * MPU_GYRO_DPS_PER_LSB,
-            raw[5] * MPU_GYRO_DPS_PER_LSB,
+            lp ? 0.0f : (raw[3] * MPU_GYRO_DPS_PER_LSB),
+            lp ? 0.0f : (raw[4] * MPU_GYRO_DPS_PER_LSB),
+            lp ? 0.0f : (raw[5] * MPU_GYRO_DPS_PER_LSB),
         },
         .range_limited = saturated,
+        .eco_enabled = lp,
     };
     return IMU_NEW;
 }

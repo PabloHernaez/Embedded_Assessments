@@ -192,7 +192,7 @@ static void append_stats(Report *r, const StatsResult *stats)
 
 /* Estrategia de ahorro activa: subestado, CPU, GPS y sensores. */
 static void append_eco(Report *r, const EcoReport *eco, const GpsSnapshot *gps,
-                       uint64_t now_ms)
+                       uint64_t now_ms, const AcquisitionSnapshot *aq)
 {
     append(r, RULE_LIGHT);
     append(r, "  Ahorro ECO %s desde hace %" PRId64 " s (entra tras %" PRIu32 " s quieto)\r\n",
@@ -207,8 +207,10 @@ static void append_eco(Report *r, const EcoReport *eco, const GpsSnapshot *gps,
     } else {
         append(r, "N/D\r\n");
     }
-    /* TODO(Pablo): lineas IMU (6 ejes a 50 Hz / acelerometro a 10 Hz) y LDR
-     * (siempre alimentado / solo al leer) con imu_low_power y light_gated. */
+
+    const bool imu_eco = (aq != NULL) && aq->imu.eco_enabled;
+    append(r, "    %-14s%s\r\n", "IMU",
+           imu_eco ? "acelerometro a 10 Hz, giroscopio en standby" : "6 ejes a 50 Hz");
 }
 
 static void append_system(Report *r, const HumanReportInput *in)
@@ -244,7 +246,7 @@ int human_report_format(AppMode mode, const HumanReportInput *in, char *buf, siz
     if (mode == APP_MODE_NORMAL) {
         append_stats(&r, &a->stats);
     } else if (mode == APP_MODE_ECO && in->eco != NULL) {
-        append_eco(&r, in->eco, in->gps, in->uptime_ms);
+        append_eco(&r, in->eco, in->gps, in->uptime_ms, in->acquisition);
     } else {
         append_system(&r, in);
     }

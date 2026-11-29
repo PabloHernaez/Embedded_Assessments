@@ -16,6 +16,7 @@ typedef struct {
     Vec3f accel_mps2;
     Vec3f gyro_dps;
     bool range_limited; /* algun eje cerca del fondo de escala */
+    bool eco_enabled;
 } ImuReading;
 
 /*
@@ -29,5 +30,8 @@ int imu_read(ImuReading *out);
 
 /* Nueve pulsos SCL y STOP mediante i2c_recover_bus para liberar el bus compartido. */
 int imu_recover_bus(void);
+
+/* se encarga de pasar el modo a bajo consumo */
+void imu_set_low_power(bool on);
 
 #endif

@@ -133,6 +133,7 @@ bool acquisition_imu_update(AcquisitionImu *ctx)
     if (reading.range_limited) {
         imu_interrupt(ctx);
         ctx->data.range_limited = true;
+        ctx->data.eco_enabled = reading.eco_enabled;
         return true;
     }
 
@@ -140,7 +141,11 @@ bool acquisition_imu_update(AcquisitionImu *ctx)
     const Vec3f accel = accel_correct(reading.accel_mps2);
     imu_calibration_update(&ctx->calibration, &accel, &reading.gyro_dps);
 
-    const Vec3f bias = ctx->calibration.ready ? ctx->calibration.gyro_bias_dps : (Vec3f){0};
+    /* Con el giroscopio en standby (ECO) el driver da 0: restar el sesgo mostraria
+     * como giro el sesgo cambiado de signo. */
+    const Vec3f bias = ctx->calibration.ready && !reading.eco_enabled
+                           ? ctx->calibration.gyro_bias_dps
+                           : (Vec3f){0};
     ctx->data = (ImuData){
         .accel_mps2 = accel,
         .gyro_dps = {
@@ -150,6 +155,7 @@ bool acquisition_imu_update(AcquisitionImu *ctx)
         },
         .quality = { .valid = true, .last_good_ms = sample_ms },
         .calibration_pending = !ctx->calibration.ready,
+        .eco_enabled  = reading.eco_enabled,
     };
 
     if (ctx->calibration.ready) {

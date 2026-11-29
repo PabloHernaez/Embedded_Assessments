@@ -15,7 +15,7 @@ void acquisition_stats_end(void);
 typedef enum {
     ACQ_PROFILE_NORMAL = 0,   /* IMU 6 ejes a 50 Hz y LDR siempre alimentado, como siempre */
     ACQ_PROFILE_ECO,          /* LDR alimentado solo durante cada lectura */
-    ACQ_PROFILE_ECO_STILL     /* ECO y ademas IMU solo acelerometro a 10 Hz, navegacion congelada */
+    ACQ_PROFILE_ECO_STILL     /* ESTACIONARIO: igual que ECO (la IMU va por imu_set_low_power) */
 } AcqProfile;
 
 /* Pide un perfil; no espera. Lo aplica el hilo de adquisicion en su siguiente vuelta. */

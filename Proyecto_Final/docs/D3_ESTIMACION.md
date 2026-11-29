@@ -1,7 +1,6 @@
 # D3: ensayo de deriva y decisión sobre la base inercial
 
 **Fecha:** 2 de noviembre de 2026.
-**Responsable del desarrollo:** David. **Revisión cruzada con Pablo:** pendiente.
 **Alcance:** aplicación de ensayo `tests/board/sensors` (retirada después; quedan sus capturas); evidencia para D3-14/T10 y decisión inicial de D3-15. No constituye el cierre completo de D3 ni la aceptación de producción.
 
 ## Resultado
@@ -286,10 +285,10 @@ ECO entra en ESTACIONARIO con normalidad
 
 ## Pendientes para cerrar D3
 
-1. **Integración de SR4.** Con DEC-D3-02, ROLL/PITCH/YAW salen de `nav.q`, que empieza en identidad al calibrar. Queda revisar el contrato con Pablo y comprobar en placa los ángulos de la trama SIMU con giros conocidos.
+1. **Integración de SR4.** Con DEC-D3-02, ROLL/PITCH/YAW salen de `nav.q`, que empieza en identidad al calibrar. Queda revisar el contrato de telemetría y comprobar en placa los ángulos de la trama SIMU con giros conocidos.
 2. **D3-15.** Completar la demostración integrada y explicar el comportamiento aceptado de posición/velocidad. La captura dinámica alrededor de Z y la decisión de conservar la base están registradas; no se acredita precisión angular metrológica, trayectoria precisa ni toda la demo integrada.
 3. **Trazabilidad.** Asociar fuentes y build a un commit del incremento completo y conservar las capturas. La actualización de `tests/README.md`, `docs/README_DESARROLLO.md` y el contrato de telemetría se incluye en la preparación del commit. No se archivaron los ELF exactos de cada captura y no se atribuye retroactivamente su compilación a un hash nuevo.
-4. **Revisión cruzada y pruebas restantes.** Pablo debe revisar y explicar la actualización y la compensación de gravedad. Conservar como pendientes las pruebas de fallos, recuperación e integración no respaldadas por esta captura. No se marca todo D3 ni T07–T10 como aprobado por haber realizado el ensayo de deriva.
+4. **Revisión cruzada y pruebas restantes.** Queda una revisión cruzada de la actualización y de la compensación de gravedad. Conservar como pendientes las pruebas de fallos, recuperación e integración no respaldadas por esta captura. No se marca todo D3 ni T07–T10 como aprobado por haber realizado el ensayo de deriva.
 
 **Estado:** D3-14 medido y documentado; giro dinámico alrededor de Z y dato relativo SR4 contrastados; decisión base registrada; integración de P2/D4, D3-15 y cierre completo de D3 pendientes.
 

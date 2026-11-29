@@ -31,15 +31,15 @@ west build -p auto -b nucleo_wl55jc . -d build -- -DCONF_FILE=confs/prj_nucleo_w
 
 ## Estructura
 
-| Ruta | Contenido | Responsable |
-| --- | --- | --- |
-| `include/` | Tipos (`model.h`) y las operaciones públicas | Compartido |
-| `src/drivers` | MPU6050, Si7021 y LDR | David (D2) |
-| `src/algorithms` | Calibración, movimiento, estimador y estadísticas (C puro) | David (D3/D4) |
-| `src/acquisition` | Hilo de adquisición y publicación | David (D4) |
-| `src/gps` | Hilo GPS y parser NMEA | Pablo (P1) |
-| `src/telemetry` | Trama SIMU e informe legible | Pablo (P2) |
-| `src/main.c`, `src/app` | Modos, estado, LED, salida UART; modo ECO (`eco.c`) y estados Stop (`power.c`) | Pablo (P3); ECO: David |
+| Ruta | Contenido |
+| --- | --- |
+| `include/` | Tipos (`model.h`) y las operaciones públicas |
+| `src/drivers` | MPU6050, Si7021 y LDR |
+| `src/algorithms` | Calibración, movimiento, estimador y estadísticas (C puro) |
+| `src/acquisition` | Hilo de adquisición y publicación |
+| `src/gps` | Hilo GPS y parser NMEA |
+| `src/telemetry` | Trama SIMU e informe legible |
+| `src/main.c`, `src/app` | Modos, estado, LED, salida UART; modo ECO (`eco.c`) y estados Stop (`power.c`) |
 
 | Header | Operaciones |
 | --- | --- |
@@ -121,5 +121,5 @@ west build -p auto -b nucleo_wl55jc . -d build -- -DCONF_FILE=confs/prj_nucleo_w
 ## Pendientes
 
 - Soltar el MPU6050 en ECO-ACTIVO (en ESTACIONARIO y en TEST ya está ensayado).
-- Revisión cruzada de los cambios de simplificación (D1–D4 por Pablo, P1–P3 por David).
+- Revisión cruzada de los cambios de simplificación.
 - Reproducir el build en el segundo equipo con Zephyr 4.4.2.

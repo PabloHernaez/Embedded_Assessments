@@ -102,6 +102,17 @@ static int write_checked(uint8_t reg, uint8_t value)
     return ret;
 }
 
+static int write_all(const RegWrite *writes, size_t count)
+{
+    for (size_t i = 0; i < count; i++) {
+        const int ret = write_checked(writes[i].reg, writes[i].value);
+        if (ret < 0) {
+            return ret;
+        }
+    }
+    return 0;
+}
+
 void imu_set_low_power(bool on)
 {
     (void)atomic_set(&low_power_requested, on ? 1 : 0);
@@ -131,17 +142,6 @@ static int reconcile_power_mode(void)
     return ret;
 }
 
-static int write_all(const RegWrite *writes, size_t count)
-{
-    for (size_t i = 0; i < count; i++) {
-        const int ret = write_checked(writes[i].reg, writes[i].value);
-        if (ret < 0) {
-            return ret;
-        }
-    }
-    return 0;
-}
-
 int imu_init(void)
 {
     uint8_t identity;
@@ -164,6 +164,9 @@ int imu_init(void)
         return ret;
     }
     k_sleep(K_MSEC(100));
+    /* El reset deja el MPU a plena potencia: la proxima lectura vuelve a aplicar
+     * el bajo consumo si sigue pedido. */
+    low_power_active = false;
 
     for (size_t i = 0; i < ARRAY_SIZE(initial_config); i++) {
         ret = write_checked(initial_config[i].reg, initial_config[i].value);
@@ -235,6 +238,7 @@ int imu_read(ImuReading *out)
             lp ? 0.0f : (raw[5] * MPU_GYRO_DPS_PER_LSB),
         },
         .range_limited = saturated,
+        .eco_enabled = lp,
     };
     return IMU_NEW;
 }

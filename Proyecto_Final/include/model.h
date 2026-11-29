@@ -100,7 +100,7 @@ typedef struct {
     NavigationView nav;
     bool moving;              /* movimiento confirmado (FLYING si no hay PROBLEM) */
     StatsResult stats;
-    /* TODO(Pablo): imu_low_power y light_gated para el bloque ECO del informe. */
+    bool light_gated;         /* ECO: divisor del LDR alimentado solo al leer */
 } AcquisitionSnapshot;
 
 /*

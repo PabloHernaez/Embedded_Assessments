@@ -16,12 +16,18 @@
  */
 #define LIGHT_RAW_DARK   4062
 #define LIGHT_RAW_BRIGHT 128
+/* Con 1 ms la lectura en ECO variaba +-1,5 % frente a +-0,15 % con el divisor siempre
+ * alimentado (placa, 28/11/2026). 5 ms cada 2 s no cambian el consumo medio. */
 #define LIGHT_SETTLE_MS 5
 
 BUILD_ASSERT(LIGHT_RAW_DARK != LIGHT_RAW_BRIGHT, "Referencias LDR iguales");
 
+/* ADC1 canal 5 (PB1), 12 bits y referencia interna: ver el overlay. */
 static const struct adc_dt_spec light_adc = ADC_DT_SPEC_GET(DT_PATH(zephyr_user));
-static const struct gpio_dt_spec light_power = GPIO_DT_SPEC_GET(DT_PATH(zephyr_user), light_power_gpios);
+
+/* Pin que alimenta el divisor (PB2, A1): en ECO solo se enciende para leer. */
+static const struct gpio_dt_spec light_power =
+    GPIO_DT_SPEC_GET(DT_PATH(zephyr_user), light_power_gpios);
 
 int light_init(void)
 {

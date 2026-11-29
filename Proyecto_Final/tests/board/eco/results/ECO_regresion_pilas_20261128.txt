@@ -1,0 +1,10 @@
+Pilas leidas por SWD (tests/tools/read_stacks.py) tras recorrer TEST, NORMAL, SIMU y ECO
+con desconexiones del MPU6050 y del GPS en ECO. Firmware 4881bad + CONFIG_INIT_STACKS.
+
+pila                      tamano   usado   libre  margen
+adquisicion                 2048     512    1536     75 %
+gps                         1536     600     936     61 %
+workqueue del sistema       1024     240     784     77 %
+idle                         256     168      88     34 %
+interrupciones              2112     344    1768     84 %
+main                        3072    1592    1480     48 %

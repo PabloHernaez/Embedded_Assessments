@@ -1,0 +1,5 @@
+lineas=6294 validas=6294 errores=0 ignoradas=0 saltos_seq=0
+intervalo TMS min/medio/max = 99/100.10/101 ms
+6294 tramas en 630.0 s de PC -> 9.99 tramas/s
+
+[exited with code 0]

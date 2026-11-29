@@ -16,6 +16,7 @@
 #include "acquisition_light.h"
 
 #define ACQUISITION_MAX_WAIT_MS 30 /* sin pulso INT (cable suelto) se sondea cada 30 ms */
+#define ACQUISITION_STILL_WAIT_MS 150 /* ECO quieto: el MPU da una muestra cada 100 ms */
 #define ACQUISITION_STACK_SIZE 2048
 #define ACQUISITION_PRIORITY   3
 #define ACQUISITION_WDT_MS     1000 /* peor vuelta: reinicio de la IMU, ~150 ms */
@@ -32,6 +33,7 @@ static AcquisitionLight light;
 static AcquisitionImu imu;
 static AcquisitionEnvironment environment;
 
+/* Perfil pedido por main; lo aplica el hilo de adquisicion al principio de cada vuelta. */
 static atomic_t requested_profile = ATOMIC_INIT(ACQ_PROFILE_NORMAL);
 
 /* Compartido con main: protegido por acquisition_lock. */
@@ -70,19 +72,26 @@ void acquisition_set_profile(AcqProfile profile)
     (void)atomic_set(&requested_profile, (atomic_val_t)profile);
 }
 
-
-static void apply_profile(void)
+/*
+ * Aplica el perfil pedido y devuelve la espera maxima por muestra. En ESTACIONARIO
+ * la IMU (imu_set_low_power, desde main) da una muestra cada 100 ms: sondear cada
+ * 30 ms solo despertaria la CPU entre muestras y la sacaria de Stop.
+ */
+static int apply_profile(void)
 {
     const AcqProfile profile = (AcqProfile)atomic_get(&requested_profile);
 
     acquisition_light_set_gated(&light, profile != ACQ_PROFILE_NORMAL);
-    return;
+    return profile == ACQ_PROFILE_ECO_STILL ? ACQUISITION_STILL_WAIT_MS
+                                            : ACQUISITION_MAX_WAIT_MS;
 }
 
 /* Copia lo nuevo de esta vuelta y acumula las muestras validas en la sesion NORMAL. */
 static void publish(bool light_new, bool imu_new, bool environment_new)
 {
     k_mutex_lock(&acquisition_lock, K_FOREVER);
+
+    published.light_gated = light.gated;
 
     /* Primero se cierra la ventana vencida; las muestras de esta vuelta van a la nueva. */
     statistics_advance(&stats, k_uptime_get());
@@ -148,9 +157,10 @@ static void acquisition_entry(void *p1, void *p2, void *p3)
 
     while (true) {
         (void)task_wdt_feed(wdt);
-        apply_profile();
-        /* Espera a la siguiente muestra del MPU; sin pulso, a los 30 ms como mucho. */
-        (void)k_sem_take(&imu_sample_ready, K_MSEC(ACQUISITION_MAX_WAIT_MS));
+        const int max_wait_ms = apply_profile();
+
+        /* Espera a la siguiente muestra del MPU; sin pulso, a los 30 ms (150 ms en ECO quieto). */
+        (void)k_sem_take(&imu_sample_ready, K_MSEC(max_wait_ms));
 
         const bool light_new = acquisition_light_update(&light);
         const bool imu_new = acquisition_imu_update(&imu);

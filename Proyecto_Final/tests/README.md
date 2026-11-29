@@ -38,6 +38,25 @@ consola en LPUART1 (115200 8N1). Producción no la tiene.
 | `board/stacks` | Producción con `-DEXTRA_CONF_FILE=tests/board/stacks/stacks.conf` y `tests/tools/read_stacks.py` | Margen real de cada pila leído por SWD con el firmware en marcha ([resultados](board/stacks/README.md)). |
 | `board/acquisition` | `west build -b nucleo_wl55jc tests/board/acquisition -d build-acquisition` | Servicio de adquisición real con un observador de snapshots y órdenes `b`/`e` de sesión. |
 
+## Consumo
+
+Medidor USB FNIRSI FNB58 entre el PC y la Nucleo: mide toda la placa (ST-LINK
+incluido), así que valen las diferencias entre estados, no el valor absoluto.
+Su software guarda las grabaciones en `.cfn`; `tests/tools/cfn_to_csv.py` las
+pasa a CSV (V, mA, mW, mAh) y promedia los tramos que se le indiquen:
+
+    python tests/tools/cfn_to_csv.py medida.cfn --window 20:60 --window 75:128
+
+Con `--seconds-csv` y `--svg` guarda la media de cada segundo y una gráfica con
+los tramos sombreados.
+
+Modo ECO, medido el 28/11/2026 ([ensayo completo](board/eco/README.md)):
+
+| Estado | Fuera de ECO | ECO-ACTIVO | ECO-ESTACIONARIO |
+| --- | --- | --- | --- |
+| Corriente USB (toda la placa) | 90,0–90,9 mA | 88,7 mA | 59,95 mA (−33 a −34 %) |
+| Potencia | 447–451 mW | 440 mW | 298,5 mW |
+
 ## Evidencia registrada
 
 | Registro | Contenido |
@@ -47,9 +66,12 @@ consola en LPUART1 (115200 8N1). Producción no la tiene.
 | [Ensayo D4](board/acquisition/results/Ensayo_D4_20261102.md) | Arranque, movimiento, luz, sesiones y ausencia/retoma de cada sensor. |
 | [Tiempos D4](board/acquisition/results/Tiempos_Adquisicion_D4_20261102.md), [I2C](board/acquisition/results/I2C_D4_20261102.md), [Si7021](board/acquisition/results/Si7021_Diagnostico_20261103.md) | Medidos con la versión `bc0797f` (antes de simplificar la recuperación): vuelta nominal máx. 3,2 ms, bus retenido y la corrección del Si7021. |
 
-## Comprobado en placa con la versión actual (16/11/2026)
+## Comprobado en placa el 16/11/2026 (antes del modo ECO)
 
-Firmware de producción, capturando LPUART1 desde el PC:
+Firmware de producción de entonces, con tres modos y los informes en formato
+`CLAVE=valor`, capturando LPUART1 desde el PC. Lo que cambió después (cuarto
+modo, temporizador LPTIM, informes en bloques) está repetido en el
+[ensayo ECO](board/eco/README.md#regresión-tras-e3):
 
 - TEST: 68 informes cada 2000 ms (TMS) en dos capturas, sin reinicios en 160 s.
 - B1: TEST → NORMAL → SIMU con el subsistema `input`.
@@ -108,8 +130,8 @@ vuelta de adquisición sigue acotada y ningún hilo deja de alimentar su watchdo
 Soltar solo el VCC del Si7021 no basta para verlo fallar: puede seguir alimentado a
 través de las resistencias pull-up del bus.
 
-## Pendiente en placa (P4)
+## Pendiente en placa
 
 - Retenciones breves (< 1 s) del bus y reset silencioso del MPU (sin errores, solo deja de
   dar muestras); están cubiertos por los ensayos de host, no en placa.
-- Consumo.
+- Soltar el MPU6050 en ECO-ACTIVO y el GPS en exterior con fix.

@@ -12,7 +12,11 @@
 
 Cada uno instala Zephyr, el SDK y las herramientas en su equipo con estas
 versiones. `.vscode/`, `scripts/` y las notas locales quedan fuera de Git.
-Queda por aclarar la referencia docente a 4.4.99 frente a 4.4.2.
+Las diapositivas del curso citan «4.4.99», que es el número de la rama `main`
+de desarrollo, no una versión publicada. El proyecto se fija en 4.4.2: con el
+`main` de noviembre de 2026 no configura, porque allí la etiqueta
+`stm32_lp_tick_source` ya no existe y la opción del timeout I2C se llama
+`I2C_TRANSFER_TIMEOUT_MS`.
 
 ## Compilación
 
@@ -39,7 +43,7 @@ west build -p auto -b nucleo_wl55jc . -d build -- -DCONF_FILE=confs/prj_nucleo_w
 
 | Header | Operaciones |
 | --- | --- |
-| `acquisition_api.h` | `acquisition_snapshot_get`, `acquisition_stats_begin`, `acquisition_stats_end` |
+| `acquisition_api.h` | `acquisition_snapshot_get`, `acquisition_stats_begin`, `acquisition_stats_end`, `acquisition_set_profile` |
 | `gps_api.h` | `gps_snapshot_get`, `gps_set_standby` |
 | `simu_frame.h` | `simu_frame_encode` |
 | `human_report.h` | `human_report_format` |
@@ -55,7 +59,8 @@ west build -p auto -b nucleo_wl55jc . -d build -- -DCONF_FILE=confs/prj_nucleo_w
   TX en PB6 (D1) hacia el RX del GPS, para los comandos PMTK de standby.
 - I2C2 a 100 kHz (PA12 SCL / PA11 SDA), timeout de 10 ms por transferencia
   y recuperación de bus por GPIO.
-- ADC1 canal 5 (PB1), 12 bits, referencia interna, para el LDR.
+- ADC1 canal 5 (PB1), 12 bits, referencia interna, para el LDR. El `+` del
+  divisor va a PB2 (A1, `light-power-gpios`): en ECO solo se alimenta al leer.
 - INT del MPU6050 (DATA_RDY, pulso activo alto) en D8/PC2, flanco de subida.
   Sin ese cable la adquisición sigue sondeando cada 30 ms.
 - RGB activo bajo en PB5/PB8/PB10; B1 de la placa.
@@ -76,11 +81,14 @@ west build -p auto -b nucleo_wl55jc . -d build -- -DCONF_FILE=confs/prj_nucleo_w
   del Si7021 también; no hay hilo de logs. Ahí la CPU no entra en Stop: la RX
   del GPS por USART1 no despierta del Stop y se perderían bytes.
 - **Modo ECO (ADVANCED).** Cuarto modo de B1, después de SIMU. En ACTIVO el LED
-  destella en lugar de quedar fijo; tras 10 s en IDLE con la IMU calibrada pasa
-  a ESTACIONARIO: GPS en standby y, con el GPS ya callado 2 s, CPU en Stop1.
-  Despierta al cambiar la aceleración más de 0,5 m/s² respecto a la de entrada,
-  con PROBLEM o con la IMU inválida. Al salir de ECO todo vuelve a ser como en
-  los otros modos. Falta el bajo consumo de la IMU y del LDR (ver Pendientes).
+  destella en lugar de quedar fijo y el LDR solo se alimenta al leer; tras 10 s
+  en IDLE con la IMU calibrada pasa a ESTACIONARIO: GPS en standby, IMU solo
+  acelerómetro a 10 Hz (`imu_set_low_power`) y, con el GPS ya callado 2 s, CPU
+  en Stop1. Despierta al cambiar la aceleración más de 0,5 m/s² respecto a la de
+  entrada, con PROBLEM o con la IMU inválida. Al salir de ECO todo vuelve a ser
+  como en los otros modos. Medido con el FNB58 en el USB (toda la placa):
+  90,0–90,9 mA fuera de ECO, 88,7 mA en ACTIVO y 59,95 mA en ESTACIONARIO
+  (−33 a −34 %), [ensayo](../tests/board/eco/README.md).
 - **Orientación y navegación.** Un solo marco: los ejes del sensor al terminar la
   calibración. `q` empieza en identidad (SR4) y se integra con Euler; la aceleración
   se rota con `q` y se le resta `g0`, la gravedad medida en reposo. Z es altura si
@@ -108,12 +116,7 @@ west build -p auto -b nucleo_wl55jc . -d build -- -DCONF_FILE=confs/prj_nucleo_w
 
 ## Pendientes
 
-- P4 en placa: fallos y retoma de cada sensor con la versión actual, bloqueo
-  de cada hilo (reinicio por `task_wdt`), 10 min de SIMU con DroneSIMU,
-  pilas y consumo. La evidencia de fallos I2C es de la versión `bc0797f`.
-- ECO, sensores (Pablo): IMU solo acelerómetro a 10 Hz en ESTACIONARIO, LDR
-  alimentado solo al leer (PB2) y sus líneas en el informe ECO; marcados con
-  `TODO(Pablo)` en `main.c`, `human_report.c`, `model.h` y el overlay.
-- ECO: medidas de consumo (David) y regresión de los cuatro modos (Pablo).
+- Soltar el MPU6050 en ECO-ACTIVO (en ESTACIONARIO y en TEST ya está ensayado).
+- GPS en exterior con fix: recuperación de la posición al salir del standby.
 - Revisión cruzada de los cambios de simplificación (D1–D4 por Pablo, P1–P3 por David).
-- Reproducir el build en el segundo equipo.
+- Reproducir el build en el segundo equipo con Zephyr 4.4.2.

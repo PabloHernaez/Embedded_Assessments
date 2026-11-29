@@ -9,7 +9,8 @@
    sesión de estadísticas.
 3. Copia los snapshots de adquisición y GPS, decide el estado (`tracker_status.c`)
    y, en ECO, el subestado (`eco.c`). Al cambiar de subestado da las órdenes al
-   GPS (standby) y permite o bloquea Stop (`power.c`).
+   GPS (standby), a la IMU (`imu_set_low_power`) y a la adquisición (perfil del
+   LDR), y permite o bloquea Stop (`power.c`).
 4. Pone el color del LED (`board_ui.c`) y cuenta vueltas: envía el mensaje del
    modo cada 20 (TEST, 2 s), 50 (NORMAL, 5 s), 1 (SIMU, 100 ms) o 100 (ECO, 10 s,
    y además en cada cambio de subestado). Al cambiar de modo la cuenta vuelve a

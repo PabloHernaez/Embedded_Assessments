@@ -15,7 +15,15 @@ pin. Cada vuelta:
    bajo `acquisition_lock`, en una sección breve. Hardware y cálculo, fuera.
 
 La aplicación solo usa `include/acquisition_api.h`: `acquisition_snapshot_get`,
-`acquisition_stats_begin` y `acquisition_stats_end`.
+`acquisition_stats_begin`, `acquisition_stats_end` y `acquisition_set_profile`.
+
+Perfiles (modo ECO), aplicados al principio de cada vuelta: `NORMAL` es lo de
+siempre; `ECO` alimenta el divisor del LDR (PB2) solo durante cada lectura;
+`ECO_STILL` (ESTACIONARIO) además espera hasta 150 ms por muestra, porque main
+pone el MPU6050 en solo acelerómetro a 10 Hz con `imu_set_low_power`. Con el
+giroscopio en standby el driver da giro 0 y no se le resta el sesgo; las
+muestras llegan cada 100 ms, más que el hueco máximo de 50 ms, así que la
+navegación no integra y el movimiento se reinicia en cada muestra.
 
 ## Fallos
 

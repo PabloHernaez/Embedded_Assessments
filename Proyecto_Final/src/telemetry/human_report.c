@@ -211,6 +211,8 @@ static void append_eco(Report *r, const EcoReport *eco, const GpsSnapshot *gps,
     const bool imu_eco = (aq != NULL) && aq->imu.eco_enabled;
     append(r, "    %-14s%s\r\n", "IMU",
            imu_eco ? "acelerometro a 10 Hz, giroscopio en standby" : "6 ejes a 50 Hz");
+    append(r, "    %-14s%s\r\n", "LDR",
+           (aq != NULL && aq->light_gated) ? "alimentado solo al leer" : "siempre alimentado");
 }
 
 static void append_system(Report *r, const HumanReportInput *in)

@@ -1,7 +1,7 @@
 # Diagnostico Si7021: 03/11/2026
 
-Continua el [defecto SDA breve](I2C_D4_20261102.md). El usuario solicita
-resolverlo. Rama feat/d3-estimacion, base 3f9822a y D4 local. Sin commit/push.
+Continua el [defecto SDA breve](I2C_D4_20261102.md). Firmware: base
+3f9822a con los cambios de D4 previos a su commit.
 Se prueban las hipotesis en una imagen separada; el cambio final del servicio
 se incorpora solo despues de contrastar la revalidacion previa en placa.
 Los drivers y protocolos publicos no cambian.
@@ -14,15 +14,15 @@ direccion, flags, longitud, primer byte utilizable y NACK/ARLO/ERR. No accede
 al buffer de una lectura fallida. El uso de la cabecera STM32 privada queda
 limitado al ensayo; no se modifica Zephyr.
 
-Antes del montaje se verifica PC2 como salida open-drain y ODR=1. El usuario
-apaga y conecta D8/PC2 a SDA/D14/PA11, manteniendo los tres sensores, y vuelve
+Antes del montaje se verifica PC2 como salida open-drain y ODR=1. Con la placa
+apagada se conecta D8/PC2 a SDA/D14/PA11, con los tres sensores, y se vuelve
 a alimentar. [Referencia](Tiempos_D4_si7021_traza_baseline_20261103_000159_482828.json):
 IMU/nav/luz/ambiente validos, calibracion terminada y cero omisiones.
 
-El usuario confirma VCC del Si7021 a 3V3 y mide **3,293 V** entre VCC y GND
+El VCC del Si7021 va a 3V3; se miden **3,293 V** entre VCC y GND
 en los pines del modulo mientras ENV esta en fallo. Es una medida estatica;
-no prueba ausencia de transitorios. No se atribuye el fallo a alimentacion
-incorrecta ni se descarta toda causa electrica a partir de esa unica lectura.
+no prueba ausencia de transitorios. Esa unica lectura no basta
+para descartar una causa electrica.
 
 ## Reproduccion y causa del retorno
 
@@ -131,7 +131,7 @@ un WCET.
 
 ## Timeout SCL con la correccion real
 
-El usuario apaga y mueve D8 de SDA/D14 a SCL/D15/PA12, conservando los sensores.
+Con la placa apagada, D8 pasa de SDA/D14 a SCL/D15/PA12, con los sensores conectados.
 [Referencia](Tiempos_D4_si7021_fix_scl_baseline_20261103_002250_418526.json):
 los tres sensores/nav validos y calibracion terminada. Se retiene SCL 5000095 us.
 
@@ -150,7 +150,7 @@ La correccion se acredita en estas condiciones; no es un analisis WCET formal.
 
 ## Restauracion y resultado final
 
-El usuario apaga, retira el jumper temporal y vuelve a alimentar conservando
+Con la placa apagada se retira el jumper temporal y se vuelve a alimentar con
 los tres sensores. Se programa/verifica el observador normal corregido, sin
 fixture ni envoltorios I2C. HEX SHA256:
 D3E292D5FFC96477165C3FE8E92AB254247CBC66C646331F4F45464026D0E970.

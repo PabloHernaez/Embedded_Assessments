@@ -10,7 +10,7 @@ retoma del Si7021 tras SDA retenida 60 ms corregido y repetido en placa.
 La entrega queda pendiente de revision conjunta.
 Base 3f9822a, rama feat/d3-estimacion; el commit de entrega se identifica
 en el historial de la rama.
-No se marca D4-27 como cumplido. El LDR se mantiene por decision del usuario
+No se marca D4-27 como cumplido. El LDR se mantiene
 en su montaje actual, con las limitaciones indicadas abajo.
 
 ## Contenido y responsabilidades
@@ -95,9 +95,9 @@ ni en el observador: comprobado tambien en sus simbolos finales.
 | Retoma ambiental tras SDA breve | [Correccion del 03/11](../tests/board/acquisition/results/Si7021_Diagnostico_20261103.md): revalidar configuracion antes de F5; repetido con SDA de 60 ms y 5 s, sin nuevos resets ni omisiones. |
 | LDR | [Referencias medidas](../tests/board/light/results/Calibracion_LDR_20261102.md): oscuro 4062 y linterna del movil al maximo a 5 cm 128; alimentacion 3,3 V, sin 47 kohm adicional. |
 
-El LDR mide luz relativa a esas condiciones. El usuario acepta ese montaje;
+El LDR mide luz relativa a esas condiciones. Se acepta ese montaje;
 la deteccion electrica de desconexion queda limitada. Repetir referencias si
-cambia el montaje. No se atribuyen valores de lux ni calibracion universal.
+cambia el montaje. No da lux ni una calibracion universal.
 
 Los tiempos son maximos observados, no WCET demostrado. Falta contrastarlos
 con la carga completa de P3. La comprobacion final tras retirar el fixture
@@ -114,8 +114,8 @@ precision espacial ni cierran la demostracion integrada de D3/P2.
 
 El caso Si7021 se resolvio con configured=false al interrumpir el bus:
 environment_init vuelve a validar antes de F5. Pasa regresion host que falla
-con el codigo anterior y pruebas de retoma del modulo real. No se atribuye
-un mecanismo electrico interno del chip a partir de la traza.
+con el codigo anterior y pruebas de retoma del modulo real. La traza no
+permite identificar el mecanismo electrico interno del chip.
 
 1. Revision de contratos, reproduccion del build en el segundo equipo y
    aceptacion conjunta de la entrega.

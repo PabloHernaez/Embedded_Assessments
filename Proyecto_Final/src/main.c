@@ -20,6 +20,7 @@
 #include "app/output.h"
 #include "app/power.h"
 #include "app/tracker_status.h"
+#include "drivers/imu.h"
 #include "gps_api.h"
 
 #define APP_SLOT_MS 100

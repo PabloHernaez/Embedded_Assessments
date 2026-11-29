@@ -192,7 +192,7 @@ static void append_stats(Report *r, const StatsResult *stats)
 
 /* Estrategia de ahorro activa: subestado, CPU, GPS y sensores. */
 static void append_eco(Report *r, const EcoReport *eco, const GpsSnapshot *gps,
-                       uint64_t now_ms, AcquisitionSnapshot *aq)
+                       uint64_t now_ms, const AcquisitionSnapshot *aq)
 {
     append(r, RULE_LIGHT);
     append(r, "  Ahorro ECO %s desde hace %" PRId64 " s (entra tras %" PRIu32 " s quieto)\r\n",
@@ -209,7 +209,8 @@ static void append_eco(Report *r, const EcoReport *eco, const GpsSnapshot *gps,
     }
 
     const bool imu_eco = (aq != NULL) && aq->imu.eco_enabled;
-    append(r, "Ahorro de IMU activado", imu_eco ? "si\n" : "no\n");
+    append(r, "    %-14s%s\r\n", "IMU",
+           imu_eco ? "acelerometro a 10 Hz, giroscopio en standby" : "6 ejes a 50 Hz");
 }
 
 static void append_system(Report *r, const HumanReportInput *in)

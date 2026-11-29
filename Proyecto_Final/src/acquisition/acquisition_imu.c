@@ -141,7 +141,11 @@ bool acquisition_imu_update(AcquisitionImu *ctx)
     const Vec3f accel = accel_correct(reading.accel_mps2);
     imu_calibration_update(&ctx->calibration, &accel, &reading.gyro_dps);
 
-    const Vec3f bias = ctx->calibration.ready ? ctx->calibration.gyro_bias_dps : (Vec3f){0};
+    /* Con el giroscopio en standby (ECO) el driver da 0: restar el sesgo mostraria
+     * como giro el sesgo cambiado de signo. */
+    const Vec3f bias = ctx->calibration.ready && !reading.eco_enabled
+                           ? ctx->calibration.gyro_bias_dps
+                           : (Vec3f){0};
     ctx->data = (ImuData){
         .accel_mps2 = accel,
         .gyro_dps = {

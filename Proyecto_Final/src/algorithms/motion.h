@@ -7,6 +7,8 @@
 typedef struct {
     bool moving;
     int64_t pending_since_ms;
+    float pending_accel_norm; /* |a| de la primera muestra de la transicion */
+    float rest_accel_norm;    /* |a| en reposo: g0 de la calibracion y luego cada reposo */
 } MotionDetector;
 
 /* Inicializar una vez al arrancar. */
@@ -14,6 +16,9 @@ void motion_init(MotionDetector *ctx);
 
 /* Cancela una transicion pendiente (fallo, saturacion o hueco). */
 void motion_interrupt(MotionDetector *ctx);
+
+/* |a| en reposo medido (|g0| de la calibracion); por defecto, g. */
+void motion_set_rest_norm(MotionDetector *ctx, float accel_norm);
 
 /*
  * Procesar una muestra NEW utilizable.

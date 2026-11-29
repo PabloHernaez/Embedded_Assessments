@@ -9,7 +9,13 @@ void motion_init(MotionDetector *ctx)
     *ctx = (MotionDetector){
         .moving = false,
         .pending_since_ms = -1,
+        .rest_accel_norm = TRACKER_GRAVITY_MPS2,
     };
+}
+
+void motion_set_rest_norm(MotionDetector *ctx, float accel_norm)
+{
+    ctx->rest_accel_norm = accel_norm;
 }
 
 /* Cancela una transicion pendiente (fallo, saturacion o hueco). */
@@ -20,21 +26,26 @@ void motion_interrupt(MotionDetector *ctx)
 
 bool motion_update(MotionDetector *ctx, float accel_norm, float gyro_norm, int64_t now_ms)
 {
-    float accel_delta = fabsf(accel_norm - TRACKER_GRAVITY_MPS2);
     bool condition;
     int64_t confirmation_ms;
 
     if (ctx->moving) {
-        /* Para confirmar reposo deben cumplirse ambas condiciones. */
+        /*
+         * Reposo: giro bajo y |a| estable respecto a la primera muestra, sin
+         * exigir que valga g (el offset cambia con la temperatura).
+         */
+        const float reference =
+            ctx->pending_since_ms < 0 ? accel_norm : ctx->pending_accel_norm;
         condition =
-            accel_delta < TRACKER_REST_ACCEL_DELTA_MPS2 &&
-            gyro_norm < TRACKER_REST_GYRO_MAX_DPS;
+            gyro_norm < TRACKER_REST_GYRO_MAX_DPS &&
+            fabsf(accel_norm - reference) < TRACKER_REST_ACCEL_DELTA_MPS2 &&
+            fabsf(accel_norm - TRACKER_GRAVITY_MPS2) < TRACKER_GRAVITY_TOLERANCE_MPS2;
 
         confirmation_ms = TRACKER_REST_CONFIRM_MS;
     } else {
         /* Para confirmar movimiento basta cualquiera de las dos. */
         condition =
-            accel_delta > TRACKER_MOTION_ACCEL_DELTA_MPS2 ||
+            fabsf(accel_norm - ctx->rest_accel_norm) > TRACKER_MOTION_ACCEL_DELTA_MPS2 ||
             gyro_norm > TRACKER_MOTION_GYRO_MIN_DPS;
 
         confirmation_ms = TRACKER_MOTION_CONFIRM_MS;
@@ -48,8 +59,12 @@ bool motion_update(MotionDetector *ctx, float accel_norm, float gyro_norm, int64
     if (ctx->pending_since_ms < 0) {
         /* Primera muestra de una posible transicion. */
         ctx->pending_since_ms = now_ms;
+        ctx->pending_accel_norm = accel_norm;
     } else if (now_ms - ctx->pending_since_ms >= confirmation_ms) {
         ctx->moving = !ctx->moving;
+        if (!ctx->moving) {
+            ctx->rest_accel_norm = ctx->pending_accel_norm; /* nuevo reposo de referencia */
+        }
         motion_interrupt(ctx);
     }
 

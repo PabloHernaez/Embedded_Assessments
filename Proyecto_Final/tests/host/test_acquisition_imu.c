@@ -146,7 +146,15 @@ static int test_calibration(void)
     next_reading.gyro_dps.x = 6.0f; /* > 5 grados/s */
     CHECK(step(&ctx, IMU_NEW) && ctx.calibration.count == 0);
     next_reading.gyro_dps.x = 1.0f;
-    next_reading.accel_mps2.z = 12.0f; /* | |a| - g | > 0,3 */
+    next_reading.accel_mps2.z = 12.0f; /* | |a| - g | > 1,5: no es reposo */
+    CHECK(step(&ctx, IMU_NEW) && ctx.calibration.count == 0);
+
+    /* Un |a| estable lejos de g (offset por temperatura) si es reposo; un cambio
+     * de 0,3 respecto a la primera muestra de la ventana reinicia la cuenta. */
+    next_reading.accel_mps2.z = 10.28f;
+    CHECK(step(&ctx, IMU_NEW) && ctx.calibration.count == 1);
+    CHECK(step(&ctx, IMU_NEW) && ctx.calibration.count == 2);
+    next_reading.accel_mps2.z = 10.60f;
     CHECK(step(&ctx, IMU_NEW) && ctx.calibration.count == 0);
 
     /* 100 muestras en reposo, en dos grupos: sesgo y g0 son las medias, no la ultima. */

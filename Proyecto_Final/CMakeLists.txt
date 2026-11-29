@@ -8,6 +8,8 @@ target_include_directories(app PRIVATE include)
 target_sources(app PRIVATE
     src/main.c
     src/app/tracker_status.c
+    src/app/eco.c
+    src/app/power.c
     src/app/board_ui.c
     src/app/output.c
     src/telemetry/human_report.c

@@ -27,6 +27,7 @@ target_sources(app PRIVATE
     "${TRACKER_ROOT}/src/acquisition/acquisition_imu.c"
     "${TRACKER_ROOT}/src/acquisition/acquisition_light.c"
     "${TRACKER_ROOT}/src/acquisition/acquisition_environment.c"
+    "${TRACKER_ROOT}/src/app/power.c" # con CONFIG_PM: Stop bloqueado, como en produccion
 )
 target_compile_options(app PRIVATE -Wall -Wextra -Werror)
 target_link_libraries(app PRIVATE m)

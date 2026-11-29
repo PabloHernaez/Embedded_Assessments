@@ -29,13 +29,13 @@ west build -p auto -b nucleo_wl55jc . -d build -- -DCONF_FILE=confs/prj_nucleo_w
 
 | Ruta | Contenido | Responsable |
 | --- | --- | --- |
-| `include/` | Tipos (`model.h`) y las seis operaciones públicas | Compartido |
+| `include/` | Tipos (`model.h`) y las operaciones públicas | Compartido |
 | `src/drivers` | MPU6050, Si7021 y LDR | David (D2) |
 | `src/algorithms` | Calibración, movimiento, estimador y estadísticas (C puro) | David (D3/D4) |
 | `src/acquisition` | Hilo de adquisición y publicación | David (D4) |
 | `src/gps` | Hilo GPS y parser NMEA | Pablo (P1) |
 | `src/telemetry` | Trama SIMU e informe legible | Pablo (P2) |
-| `src/main.c`, `src/app` | Modos, estado, LED, salida UART | Pablo (P3) |
+| `src/main.c`, `src/app` | Modos, estado, LED, salida UART; modo ECO (`eco.c`) y estados Stop (`power.c`) | Pablo (P3); ECO: David |
 
 | Header | Operaciones |
 | --- | --- |
@@ -59,18 +59,28 @@ west build -p auto -b nucleo_wl55jc . -d build -- -DCONF_FILE=confs/prj_nucleo_w
 - INT del MPU6050 (DATA_RDY, pulso activo alto) en D8/PC2, flanco de subida.
   Sin ese cable la adquisición sigue sondeando cada 30 ms.
 - RGB activo bajo en PB5/PB8/PB10; B1 de la placa.
-- SysTick tickless a 10 000 ticks/s y timeouts de 64 bits.
+- Temporizador del sistema LPTIM1 con el cristal LSE (32768 Hz), tickless a
+  4096 ticks/s, y timeouts de 64 bits. Sigue contando en Stop. 100 ms son 410
+  ticks: los periodos salen un 0,1 % largos (TEST cada 2002 ms, SIMU 100/101 ms).
+- `CONFIG_PM=y` con Stop2 deshabilitado en el overlay; `src/app/power.c` solo
+  permite Stop0/Stop1 en ECO-ESTACIONARIO.
 - `task_wdt` con IWDG de respaldo (2 s), `hwinfo` para la causa de reinicio.
 - `printf` con coma flotante de picolibc para los formatos.
 
 ## Decisiones y limitaciones
 
-- **Bajo consumo (GR6).** `CONFIG_PM=n`: los modos STOP pararían SysTick y la
-  RX del GPS. El consumo se reduce sin ellos: los hilos bloquean en el pin
-  INT del MPU, un timer o una cola y el idle ejecuta WFI; no hay esperas activas
-  (TX por DMA, Si7021 sin hold); la adquisición despierta solo cuando hay
+- **Bajo consumo (GR6).** En TEST, NORMAL y SIMU no hay esperas activas: los
+  hilos bloquean en el pin INT del MPU, un timer o una cola y el idle ejecuta
+  WFI (TX por DMA, Si7021 sin hold); la adquisición despierta solo cuando hay
   muestra nueva, el sensor de temperatura del MPU está apagado y el calentador
-  del Si7021 también; no hay hilo de logs.
+  del Si7021 también; no hay hilo de logs. Ahí la CPU no entra en Stop: la RX
+  del GPS por USART1 no despierta del Stop y se perderían bytes.
+- **Modo ECO (ADVANCED).** Cuarto modo de B1, después de SIMU. En ACTIVO el LED
+  destella en lugar de quedar fijo; tras 10 s en IDLE con la IMU calibrada pasa
+  a ESTACIONARIO: GPS en standby y, con el GPS ya callado 2 s, CPU en Stop1.
+  Despierta al cambiar la aceleración más de 0,5 m/s² respecto a la de entrada,
+  con PROBLEM o con la IMU inválida. Al salir de ECO todo vuelve a ser como en
+  los otros modos. Falta el bajo consumo de la IMU y del LDR (ver Pendientes).
 - **Orientación y navegación.** Un solo marco: los ejes del sensor al terminar la
   calibración. `q` empieza en identidad (SR4) y se integra con Euler; la aceleración
   se rota con `q` y se le resta `g0`, la gravedad medida en reposo. Z es altura si
@@ -101,5 +111,9 @@ west build -p auto -b nucleo_wl55jc . -d build -- -DCONF_FILE=confs/prj_nucleo_w
 - P4 en placa: fallos y retoma de cada sensor con la versión actual, bloqueo
   de cada hilo (reinicio por `task_wdt`), 10 min de SIMU con DroneSIMU,
   pilas y consumo. La evidencia de fallos I2C es de la versión `bc0797f`.
+- ECO, sensores (Pablo): IMU solo acelerómetro a 10 Hz en ESTACIONARIO, LDR
+  alimentado solo al leer (PB2) y sus líneas en el informe ECO; marcados con
+  `TODO(Pablo)` en `main.c`, `human_report.c`, `model.h` y el overlay.
+- ECO: medidas de consumo (David) y regresión de los cuatro modos (Pablo).
 - Revisión cruzada de los cambios de simplificación (D1–D4 por Pablo, P1–P3 por David).
 - Reproducir el build en el segundo equipo.

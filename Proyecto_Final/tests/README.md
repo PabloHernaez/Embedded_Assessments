@@ -18,8 +18,9 @@ Desde `Proyecto_Final`:
 | `test_statistics.c` | Ventanas `[t0, t1)` en ms, cierre a los 30 s exactos, valores repetidos, n = 0, cierre sin muestras y begin/end. |
 | `test_nmea.c` | Parser NMEA puro (`src/gps/nmea.c`): checksum, GGA con fix, GP/GN, hemisferios S/W, sin fix con campos vacíos, campos corruptos ignorados y frases que no son GGA. |
 | `test_simu_frame.c` | Vector oficial del enunciado (XOR 3F), sin fix, valores fuera de rango, NaN y TMS de 11 cifras. |
-| `test_human_report.c` | Informe TEST/NORMAL, N/D, estadísticas y falta de espacio. |
-| `test_tracker_status.c` | Flags, gracias iniciales, prioridad de PROBLEM y recuperación tras 2 s. |
+| `test_human_report.c` | Informes TEST/NORMAL/ECO: avisos y causa de reinicio en texto, N/D, tabla de estadísticas, bloque ECO y falta de espacio. |
+| `test_tracker_status.c` | Flags, gracias iniciales, prioridad de PROBLEM, recuperación tras 2 s y GPS en standby sin PROBLEM. |
+| `test_eco.c` | Subestados de ECO: 10 s en IDLE para ESTACIONARIO, racha que se reinicia, IMU sin calibrar o inválida, despertar por \|a − a_ref\| > 0,5 m/s² o PROBLEM, y salida de ECO. |
 
 Las suites de formato también se han ejecutado en `qemu_cortex_m3` con
 picolibc (el `printf` que usa la placa).

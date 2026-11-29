@@ -99,6 +99,7 @@ typedef struct {
     NavigationView nav;
     bool moving;              /* movimiento confirmado (FLYING si no hay PROBLEM) */
     StatsResult stats;
+    /* TODO(Pablo): imu_low_power y light_gated para el bloque ECO del informe. */
 } AcquisitionSnapshot;
 
 /*
@@ -123,8 +124,16 @@ typedef enum {
     APP_MODE_TEST = 0,
     APP_MODE_NORMAL,
     APP_MODE_SIMU,
+    APP_MODE_ECO,             /* ADVANCED: ahorro de energia, entre SIMU y TEST */
     APP_MODE_COUNT
 } AppMode;
+
+/* Subestado de ECO; ECO_OFF en los demas modos. */
+typedef enum {
+    ECO_OFF = 0,
+    ECO_ACTIVE,               /* se mueve o acaba de parar */
+    ECO_STATIONARY            /* quieto: GPS en standby y CPU en Stop1 */
+} EcoState;
 
 /* Estado del tracker (SR7). */
 typedef enum {

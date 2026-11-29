@@ -54,12 +54,25 @@ unsigned int board_ui_take_presses(void)
     return (unsigned int)atomic_set(&pending_presses, 0);
 }
 
-void board_ui_show(AppMode mode, TrackerState state)
+/* ECO: destello de una vuelta (100 ms) cada 2 s en ACTIVO y cada 10 s en ESTACIONARIO. */
+#define ECO_FLASH_SLOTS_ACTIVE     20U
+#define ECO_FLASH_SLOTS_STATIONARY 100U
+
+void board_ui_show(AppMode mode, TrackerState state, EcoState eco)
 {
     static unsigned int previous_color;
+    static unsigned int eco_slot;
     unsigned int color = RGB_BLUE; /* TEST */
 
-    if (mode == APP_MODE_SIMU) {
+    if (mode == APP_MODE_ECO) {
+        const unsigned int period = eco == ECO_STATIONARY ? ECO_FLASH_SLOTS_STATIONARY
+                                                          : ECO_FLASH_SLOTS_ACTIVE;
+        const bool flash = eco_slot++ % period == 0U;
+
+        color = !flash                            ? 0U
+              : state == TRACKER_STATE_PROBLEM    ? RGB_RED
+                                                  : RGB_RED | RGB_BLUE; /* magenta */
+    } else if (mode == APP_MODE_SIMU) {
         color = RGB_GREEN | RGB_BLUE; /* cian */
     } else if (mode == APP_MODE_NORMAL) {
         color = state == TRACKER_STATE_PROBLEM ? RGB_RED

@@ -54,7 +54,7 @@ bool output_busy(void)
 }
 
 void output_report(AppMode mode, const AcquisitionSnapshot *acq, const GpsSnapshot *gps,
-                   const TrackerStatus *status, int64_t now_ms)
+                   const TrackerStatus *status, const EcoReport *eco, int64_t now_ms)
 {
     int len;
 
@@ -72,7 +72,7 @@ void output_report(AppMode mode, const AcquisitionSnapshot *acq, const GpsSnapsh
         const HumanReportInput in = {
             .acquisition = acq, .gps = gps, .status = status,
             .uptime_ms = (uint64_t)now_ms, .reset_cause = boot_reset_cause,
-            .watchdog_error = boot_watchdog_status,
+            .watchdog_error = boot_watchdog_status, .eco = eco,
         };
         len = human_report_format(mode, &in, tx_buf, sizeof(tx_buf));
     }

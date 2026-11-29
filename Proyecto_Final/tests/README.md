@@ -62,6 +62,7 @@ Modo ECO, medido el 28/11/2026 ([ensayo completo](board/eco/README.md)):
 | Registro | Contenido |
 | --- | --- |
 | [Deriva D3](../docs/D3_ESTIMACION.md) y `board/sensors/results/` (firmware de ensayo retirado) | 600 s en reposo: \|v\| = 284,24 m/s y \|p\| = 55 567,65 m al final; giro de 90° en Z; orientación relativa. |
+| [GPS con fix en DroneSIMU](board/gps/results/GPS_con_fix_DroneSIMU_20261129.png) | Captura de DroneSIMU en SIMU, 29/11/2026: `fix=1, sats=06`, tramas válidas sin errores de parser ni timeout. Latitud y longitud recortadas a un decimal. |
 | [Calibración LDR](board/light/results/Calibracion_LDR_20261102.md) | Referencias 4062 (oscuridad) y 128 (linterna a 5 cm), 3,3 V sin pull-down. |
 | [Ensayo D4](board/acquisition/results/Ensayo_D4_20261102.md) | Arranque, movimiento, luz, sesiones y ausencia/retoma de cada sensor. |
 | [Tiempos D4](board/acquisition/results/Tiempos_Adquisicion_D4_20261102.md), [I2C](board/acquisition/results/I2C_D4_20261102.md), [Si7021](board/acquisition/results/Si7021_Diagnostico_20261103.md) | Medidos con la versión `bc0797f` (antes de simplificar la recuperación): vuelta nominal máx. 3,2 ms, bus retenido y la corrección del Si7021. |

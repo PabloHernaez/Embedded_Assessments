@@ -65,9 +65,13 @@ static unsigned int report_slots(AppMode mode)
 static void apply_eco(EcoState eco)
 {
     gps_set_standby(eco == ECO_STATIONARY);
-    /* TODO(Pablo): perfil de adquisicion (S1). ESTACIONARIO: IMU solo acelerometro
-     * a 10 Hz con el giroscopio en standby; todo ECO: LDR alimentado solo al leer;
-     * fuera de ECO, como siempre. */
+
+    // Implementacion de la parte de IMU en stationary
+    if (eco == ECO_STATIONARY) {
+        imu_set_low_power(true);
+    } else {
+        imu_set_low_power(false);
+    }
 }
 
 int main(void)

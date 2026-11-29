@@ -31,6 +31,7 @@ typedef struct {
     SampleQuality quality;
     bool range_limited;       /* algun eje saturado */
     bool calibration_pending; /* aun no hay sesgo del giroscopio */
+    bool eco_enabled;
 } ImuData;
 
 /* Luz relativa a la calibracion del montaje, 0-100 %. */

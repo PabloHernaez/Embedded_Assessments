@@ -49,6 +49,12 @@
 /* Margen bajo el fondo de escala (32767) para marcar saturacion. */
 #define MPU_RAW_SATURATION 32760
 
+
+K_MUTEX_DEFINE(imu_lock);
+
+static atomic_t low_power_requested;
+static bool low_power_active = false;
+
 static const struct device *const imu_bus = DEVICE_DT_GET(DT_NODELABEL(i2c2));
 
 typedef struct {
@@ -92,6 +98,35 @@ static int write_checked(uint8_t reg, uint8_t value)
     }
     if (ret == 0 && readback != value) {
         ret = -EIO;
+    }
+    return ret;
+}
+
+void imu_set_low_power(bool on)
+{
+    (void)atomic_set(&low_power_requested, on ? 1 : 0);
+}
+
+static int reconcile_power_mode(void)
+{
+    const bool want_lp = atomic_get(&low_power_requested) != 0;
+
+    if (want_lp == low_power_active) {
+        return 0;
+    }
+
+    if (want_lp) {
+        const int ret = write_all(low_power_config, ARRAY_SIZE(low_power_config));
+        if (ret == 0) {
+            low_power_active = true;
+        }
+        return ret;
+    }
+
+    const int ret = write_all(full_power_config, ARRAY_SIZE(full_power_config));
+    if (ret == 0) {
+        low_power_active = false;
+        k_sleep(K_MSEC(40));
     }
     return ret;
 }
@@ -150,13 +185,31 @@ int imu_read(ImuReading *out)
      */
     uint8_t frame[15];
 
-    int ret = i2c_burst_read(imu_bus, MPU_I2C_ADDR, MPU_REG_INT_STATUS, frame, sizeof(frame));
+    if (out == NULL) {
+        return -EINVAL;
+    }
+
+    k_mutex_lock(&imu_lock, K_FOREVER);
+
+    int ret = reconcile_power_mode();
     if (ret < 0) {
+        k_mutex_unlock(&imu_lock);
         return ret;
     }
+
+    ret = i2c_burst_read(imu_bus, MPU_I2C_ADDR, MPU_REG_INT_STATUS, frame, sizeof(frame));
+    if (ret < 0) {
+        k_mutex_unlock(&imu_lock);
+        return ret;
+    }
+
     if ((frame[0] & MPU_DATA_RDY) == 0U) {
+        k_mutex_unlock(&imu_lock);
         return IMU_NO_NEW;
     }
+
+    const bool lp = low_power_active;
+    k_mutex_unlock(&imu_lock);
 
     int16_t raw[6];
     for (size_t i = 0; i < 3; i++) {
@@ -165,8 +218,9 @@ int imu_read(ImuReading *out)
     }
 
     bool saturated = false;
-    for (size_t i = 0; i < ARRAY_SIZE(raw); i++) {
-        saturated = saturated || abs(raw[i]) >= MPU_RAW_SATURATION;
+    const size_t axes_to_check = lp ? 3U : ARRAY_SIZE(raw);
+    for (size_t i = 0; i < axes_to_check; i++) {
+        saturated = saturated || (abs(raw[i]) >= MPU_RAW_SATURATION);
     }
 
     *out = (ImuReading){
@@ -176,9 +230,9 @@ int imu_read(ImuReading *out)
             raw[2] * MPU_ACCEL_MPS2_PER_LSB,
         },
         .gyro_dps = {
-            raw[3] * MPU_GYRO_DPS_PER_LSB,
-            raw[4] * MPU_GYRO_DPS_PER_LSB,
-            raw[5] * MPU_GYRO_DPS_PER_LSB,
+            lp ? 0.0f : (raw[3] * MPU_GYRO_DPS_PER_LSB),
+            lp ? 0.0f : (raw[4] * MPU_GYRO_DPS_PER_LSB),
+            lp ? 0.0f : (raw[5] * MPU_GYRO_DPS_PER_LSB),
         },
         .range_limited = saturated,
     };

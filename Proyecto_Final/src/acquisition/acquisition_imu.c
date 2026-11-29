@@ -133,6 +133,7 @@ bool acquisition_imu_update(AcquisitionImu *ctx)
     if (reading.range_limited) {
         imu_interrupt(ctx);
         ctx->data.range_limited = true;
+        ctx->data.eco_enabled = reading.eco_enabled;
         return true;
     }
 
@@ -150,6 +151,7 @@ bool acquisition_imu_update(AcquisitionImu *ctx)
         },
         .quality = { .valid = true, .last_good_ms = sample_ms },
         .calibration_pending = !ctx->calibration.ready,
+        .eco_enabled  = reading.eco_enabled,
     };
 
     if (ctx->calibration.ready) {

@@ -1,0 +1,1352 @@
+   1.53 
+   1.53 ================================================================
+   1.53   TEST       estado IDLE                       t =        2.006 s
+   1.53   Avisos     0x00E2: GPS sin fix, calibracion pendiente, posicion solo inercial, yaw no fiable
+   1.53 ----------------------------------------------------------------
+   1.53   IMU        OK, calibrando
+   1.53     Aceleracion   x          1.14   y         -0.08   z          9.89   m/s2
+   1.53     Giro          x         -2.87   y         -0.82   z         -0.46   deg/s
+   1.53     Orientacion   roll        N/D   pitch       N/D   yaw         N/D   deg
+   1.53     Posicion      x           N/D   y           N/D   z           N/D   m
+   1.53     Velocidad     x           N/D   y           N/D   z           N/D   m/s
+   1.53   GPS        sin fix, 0 satelites
+   1.53     Posicion      lat N/D   lon N/D   alt N/D m
+   1.53     Ultima NMEA   ninguna   UTC N/D
+   1.53   Ambiente
+   1.53     Luz                71.8 %      OK
+   1.53     Temperatura        20.8 C      OK
+   1.53     Humedad            98.5 %      OK
+   1.53 ----------------------------------------------------------------
+   1.53   Sistema
+   1.53     Reinicio      pin, software (0x00000003)
+   1.53     Watchdog      activo
+   1.53 ================================================================
+   3.55 
+   3.55 ================================================================
+   3.55   TEST       estado IDLE                       t =        4.008 s
+   3.55   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+   3.55 ----------------------------------------------------------------
+   3.55   IMU        OK, calibrada
+   3.55     Aceleracion   x          1.16   y         -0.09   z          9.88   m/s2
+   3.55     Giro          x         -0.01   y         -0.00   z          0.01   deg/s
+   3.55     Orientacion   roll      -0.00   pitch      0.00   yaw        0.04   deg
+   3.55     Posicion      x         -0.00   y         -0.00   z         -0.01   m
+   3.55     Velocidad     x         -0.00   y         -0.00   z         -0.01   m/s
+   3.55   GPS        sin fix, 0 satelites
+   3.55     Posicion      lat N/D   lon N/D   alt N/D m
+   3.55     Ultima NMEA   hace 36 ms   UTC 23:59:42
+   3.55   Ambiente
+   3.55     Luz                71.8 %      OK
+   3.55     Temperatura        20.7 C      OK
+   3.55     Humedad            98.5 %      OK
+   3.55 ----------------------------------------------------------------
+   3.55   Sistema
+   3.55     Reinicio      pin, software (0x00000003)
+   3.55     Watchdog      activo
+   3.55 ================================================================
+   5.58 
+   5.58 ================================================================
+   5.58   TEST       estado IDLE                       t =        6.010 s
+   5.58   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+   5.58 ----------------------------------------------------------------
+   5.58   IMU        OK, calibrada
+   5.58     Aceleracion   x          1.14   y         -0.10   z          9.89   m/s2
+   5.58     Giro          x         -0.01   y         -0.00   z          0.02   deg/s
+   5.58     Orientacion   roll      -0.01   pitch      0.03   yaw        0.08   deg
+   5.58     Posicion      x         -0.00   y         -0.01   z         -0.05   m
+   5.58     Velocidad     x          0.00   y         -0.00   z         -0.03   m/s
+   5.58   GPS        sin fix, 0 satelites
+   5.58     Posicion      lat N/D   lon N/D   alt N/D m
+   5.58     Ultima NMEA   hace 38 ms   UTC 23:59:44
+   5.58   Ambiente
+   5.58     Luz                71.4 %      OK
+   5.58     Temperatura        20.7 C      OK
+   5.58     Humedad            98.5 %      OK
+   5.58 ----------------------------------------------------------------
+   5.58   Sistema
+   5.58     Reinicio      pin, software (0x00000003)
+   5.58     Watchdog      activo
+   5.58 ================================================================
+   7.59 
+   7.59 ================================================================
+   7.59   TEST       estado IDLE                       t =        8.011 s
+   7.60   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+   7.60 ----------------------------------------------------------------
+   7.60   IMU        OK, calibrada
+   7.60     Aceleracion   x          1.15   y         -0.12   z          9.86   m/s2
+   7.60     Giro          x         -0.02   y         -0.02   z         -0.02   deg/s
+   7.60     Orientacion   roll       0.00   pitch      0.06   yaw        0.11   deg
+   7.60     Posicion      x          0.01   y         -0.01   z         -0.13   m
+   7.60     Velocidad     x          0.01   y         -0.00   z         -0.05   m/s
+   7.60   GPS        sin fix, 0 satelites
+   7.60     Posicion      lat N/D   lon N/D   alt N/D m
+   7.60     Ultima NMEA   hace 39 ms   UTC 23:59:46
+   7.60   Ambiente
+   7.60     Luz                71.4 %      OK
+   7.60     Temperatura        20.8 C      OK
+   7.60     Humedad            98.5 %      OK
+   7.60 ----------------------------------------------------------------
+   7.60   Sistema
+   7.60     Reinicio      pin, software (0x00000003)
+   7.60     Watchdog      activo
+   7.60 ================================================================
+   9.61 
+   9.61 ================================================================
+   9.61   TEST       estado IDLE                       t =       10.013 s
+   9.61   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+   9.61 ----------------------------------------------------------------
+   9.61   IMU        OK, calibrada
+   9.61     Aceleracion   x          1.16   y         -0.09   z          9.86   m/s2
+   9.61     Giro          x          0.01   y          0.04   z          0.01   deg/s
+   9.61     Orientacion   roll      -0.00   pitch      0.09   yaw        0.15   deg
+   9.61     Posicion      x          0.06   y         -0.02   z         -0.26   m
+   9.61     Velocidad     x          0.04   y         -0.00   z         -0.08   m/s
+   9.61   GPS        sin fix, 0 satelites
+   9.61     Posicion      lat N/D   lon N/D   alt N/D m
+   9.61     Ultima NMEA   hace 23 ms   UTC 23:59:48
+   9.61   Ambiente
+   9.61     Luz                71.3 %      OK
+   9.61     Temperatura        20.8 C      OK
+   9.61     Humedad            98.4 %      OK
+   9.61 ----------------------------------------------------------------
+   9.61   Sistema
+   9.61     Reinicio      pin, software (0x00000003)
+   9.61     Watchdog      activo
+   9.61 ================================================================
+  11.65 
+  11.65 ================================================================
+  11.65   TEST       estado IDLE                       t =       12.015 s
+  11.65   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  11.65 ----------------------------------------------------------------
+  11.65   IMU        OK, calibrada
+  11.65     Aceleracion   x          1.14   y         -0.10   z          9.84   m/s2
+  11.65     Giro          x          0.02   y         -0.02   z          0.04   deg/s
+  11.65     Orientacion   roll      -0.01   pitch      0.12   yaw        0.20   deg
+  11.65     Posicion      x          0.16   y         -0.02   z         -0.45   m
+  11.65     Velocidad     x          0.07   y          0.00   z         -0.11   m/s
+  11.65   GPS        sin fix, 0 satelites
+  11.65     Posicion      lat N/D   lon N/D   alt N/D m
+  11.65     Ultima NMEA   hace 25 ms   UTC 23:59:50
+  11.65   Ambiente
+  11.65     Luz                71.2 %      OK
+  11.65     Temperatura        20.8 C      OK
+  11.65     Humedad            98.4 %      OK
+  11.65 ----------------------------------------------------------------
+  11.65   Sistema
+  11.65     Reinicio      pin, software (0x00000003)
+  11.65     Watchdog      activo
+  11.65 ================================================================
+  13.69 
+  13.69 ================================================================
+  13.69   TEST       estado IDLE                       t =       14.017 s
+  13.70   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  13.70 ----------------------------------------------------------------
+  13.70   IMU        OK, calibrada
+  13.70     Aceleracion   x          1.16   y         -0.08   z          9.88   m/s2
+  13.70     Giro          x          0.01   y          0.04   z          0.04   deg/s
+  13.70     Orientacion   roll      -0.01   pitch      0.16   yaw        0.24   deg
+  13.70     Posicion      x          0.35   y         -0.00   z         -0.70   m
+  13.70     Velocidad     x          0.12   y          0.01   z         -0.14   m/s
+  13.70   GPS        sin fix, 0 satelites
+  13.70     Posicion      lat N/D   lon N/D   alt N/D m
+  13.70     Ultima NMEA   hace 28 ms   UTC 23:59:52
+  13.70   Ambiente
+  13.70     Luz                71.3 %      OK
+  13.70     Temperatura        20.8 C      OK
+  13.70     Humedad            98.4 %      OK
+  13.70 ----------------------------------------------------------------
+  13.70   Sistema
+  13.70     Reinicio      pin, software (0x00000003)
+  13.70     Watchdog      activo
+  13.70 ================================================================
+  15.72 
+  15.72 ================================================================
+  15.72   TEST       estado IDLE                       t =       16.019 s
+  15.72   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  15.72 ----------------------------------------------------------------
+  15.72   IMU        OK, calibrada
+  15.72     Aceleracion   x          1.14   y         -0.10   z          9.82   m/s2
+  15.72     Giro          x         -0.02   y          0.01   z          0.04   deg/s
+  15.72     Orientacion   roll      -0.03   pitch      0.21   yaw        0.29   deg
+  15.72     Posicion      x          0.66   y          0.04   z         -1.02   m
+  15.72     Velocidad     x          0.19   y          0.03   z         -0.18   m/s
+  15.72   GPS        sin fix, 0 satelites
+  15.72     Posicion      lat N/D   lon N/D   alt N/D m
+  15.72     Ultima NMEA   hace 29 ms   UTC 23:59:54
+  15.72   Ambiente
+  15.72     Luz                71.3 %      OK
+  15.72     Temperatura        20.8 C      OK
+  15.72     Humedad            98.4 %      OK
+  15.72 ----------------------------------------------------------------
+  15.72   Sistema
+  15.72     Reinicio      pin, software (0x00000003)
+  15.72     Watchdog      activo
+  15.72 ================================================================
+  17.74 
+  17.74 ================================================================
+  17.74   TEST       estado IDLE                       t =       18.021 s
+  17.74   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  17.74 ----------------------------------------------------------------
+  17.74   IMU        OK, calibrada
+  17.74     Aceleracion   x          1.17   y         -0.10   z          9.84   m/s2
+  17.74     Giro          x         -0.02   y          0.04   z          0.05   deg/s
+  17.74     Orientacion   roll      -0.05   pitch      0.26   yaw        0.35   deg
+  17.74     Posicion      x          1.11   y          0.11   z         -1.43   m
+  17.74     Velocidad     x          0.27   y          0.04   z         -0.23   m/s
+  17.74   GPS        sin fix, 0 satelites
+  17.74     Posicion      lat N/D   lon N/D   alt N/D m
+  17.74     Ultima NMEA   hace 50 ms   UTC 23:59:56
+  17.74   Ambiente
+  17.74     Luz                71.1 %      OK
+  17.74     Temperatura        20.8 C      OK
+  17.74     Humedad            98.4 %      OK
+  17.74 ----------------------------------------------------------------
+  17.74   Sistema
+  17.74     Reinicio      pin, software (0x00000003)
+  17.74     Watchdog      activo
+  17.74 ================================================================
+  19.76 
+  19.76 ================================================================
+  19.76   TEST       estado IDLE                       t =       20.023 s
+  19.76   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  19.76 ----------------------------------------------------------------
+  19.76   IMU        OK, calibrada
+  19.76     Aceleracion   x          1.16   y         -0.12   z          9.86   m/s2
+  19.76     Giro          x          0.01   y          0.07   z          0.02   deg/s
+  19.76     Orientacion   roll      -0.06   pitch      0.31   yaw        0.40   deg
+  19.76     Posicion      x          1.74   y          0.21   z         -1.93   m
+  19.76     Velocidad     x          0.36   y          0.06   z         -0.27   m/s
+  19.76   GPS        sin fix, 0 satelites
+  19.76     Posicion      lat N/D   lon N/D   alt N/D m
+  19.76     Ultima NMEA   hace 34 ms   UTC 23:59:58
+  19.76   Ambiente
+  19.76     Luz                71.3 %      OK
+  19.76     Temperatura        20.8 C      OK
+  19.76     Humedad            98.4 %      OK
+  19.76 ----------------------------------------------------------------
+  19.76   Sistema
+  19.76     Reinicio      pin, software (0x00000003)
+  19.76     Watchdog      activo
+  19.76 ================================================================
+  21.29 
+  21.29 ================================================================
+  21.29   TEST       estado IDLE                       t =       22.025 s
+  21.29   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  21.29 ----------------------------------------------------------------
+  21.29   IMU        OK, calibrada
+  21.80     Aceleracion   x          1.13   y         -0.10   z          9.83   m/s2
+  21.80     Giro          x         -0.04   y          0.03   z          0.07   deg/s
+  21.80     Orientacion   roll      -0.07   pitch      0.37   yaw        0.47   deg
+  21.80     Posicion      x          2.59   y          0.37   z         -2.53   m
+  21.80     Velocidad     x          0.49   y          0.10   z         -0.32   m/s
+  21.80   GPS        sin fix, 0 satelites
+  21.80     Posicion      lat N/D   lon N/D   alt N/D m
+  21.80     Ultima NMEA   hace 36 ms   UTC 00:00:00
+  21.80   Ambiente
+  21.80     Luz                71.4 %      OK
+  21.80     Temperatura        20.8 C      OK
+  21.80     Humedad            98.4 %      OK
+  21.80 ----------------------------------------------------------------
+  21.80   Sistema
+  21.80     Reinicio      pin, software (0x00000003)
+  21.80     Watchdog      activo
+  21.80 ================================================================
+  23.31 
+  23.31 ================================================================
+  23.31   TEST       estado IDLE                       t =       24.027 s
+  23.31   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  23.31 ----------------------------------------------------------------
+  23.31   IMU        OK, calibrada
+  23.31     Aceleracion   x          1.18   y         -0.11   z          9.84   m/s2
+  23.31     Giro          x         -0.01   y          0.04   z          0.04   deg/s
+  23.31     Orientacion   roll      -0.08   pitch      0.41   yaw        0.52   deg
+  23.82     Posicion      x          3.69   y          0.61   z         -3.23   m
+  23.82     Velocidad     x          0.62   y          0.14   z         -0.38   m/s
+  23.82   GPS        sin fix, 0 satelites
+  23.82     Posicion      lat N/D   lon N/D   alt N/D m
+  23.82     Ultima NMEA   hace 38 ms   UTC 00:00:02
+  23.82   Ambiente
+  23.82     Luz                71.1 %      OK
+  23.82     Temperatura        20.8 C      OK
+  23.82     Humedad            98.4 %      OK
+  23.82 ----------------------------------------------------------------
+  23.82   Sistema
+  23.82     Reinicio      pin, software (0x00000003)
+  23.82     Watchdog      activo
+  23.82 ================================================================
+  25.34 
+  25.34 ================================================================
+  25.34   TEST       estado IDLE                       t =       26.029 s
+  25.34   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  25.34 ----------------------------------------------------------------
+  25.34   IMU        OK, calibrada
+  25.34     Aceleracion   x          1.17   y         -0.12   z          9.85   m/s2
+  25.34     Giro          x         -0.02   y         -0.00   z          0.02   deg/s
+  25.34     Orientacion   roll      -0.10   pitch      0.46   yaw        0.58   deg
+  25.34     Posicion      x          5.08   y          0.94   z         -4.05   m
+  25.34     Velocidad     x          0.77   y          0.19   z         -0.43   m/s
+  25.34   GPS        sin fix, 0 satelites
+  25.34     Posicion      lat N/D   lon N/D   alt N/D m
+  25.34     Ultima NMEA   hace 50 ms   UTC 00:00:04
+  25.34   Ambiente
+  25.34     Luz                71.0 %      OK
+  25.84     Temperatura        20.8 C      OK
+  25.84     Humedad            98.3 %      OK
+  25.84 ----------------------------------------------------------------
+  25.84   Sistema
+  25.84     Reinicio      pin, software (0x00000003)
+  25.84     Watchdog      activo
+  25.84 ================================================================
+  27.36 
+  27.36 ================================================================
+  27.36   TEST       estado IDLE                       t =       28.031 s
+  27.36   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  27.36 ----------------------------------------------------------------
+  27.36   IMU        OK, calibrada
+  27.36     Aceleracion   x          1.15   y         -0.09   z          9.85   m/s2
+  27.36     Giro          x         -0.01   y          0.03   z          0.05   deg/s
+  27.36     Orientacion   roll      -0.12   pitch      0.53   yaw        0.64   deg
+  27.36     Posicion      x          6.79   y          1.37   z         -4.96   m
+  27.36     Velocidad     x          0.94   y          0.24   z         -0.49   m/s
+  27.36   GPS        sin fix, 0 satelites
+  27.36     Posicion      lat N/D   lon N/D   alt N/D m
+  27.36     Ultima NMEA   hace 52 ms   UTC 00:00:06
+  27.36   Ambiente
+  27.36     Luz                71.1 %      OK
+  27.36     Temperatura        20.8 C      OK
+  27.36     Humedad            98.3 %      OK
+  27.36 ----------------------------------------------------------------
+  27.36   Sistema
+  27.36     Reinicio      pin, software (0x00000003)
+  27.86     Watchdog      activo
+  27.86 ================================================================
+  29.39 
+  29.39 ================================================================
+  29.39   TEST       estado IDLE                       t =       30.033 s
+  29.39   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  29.39 ----------------------------------------------------------------
+  29.39   IMU        OK, calibrada
+  29.39     Aceleracion   x          1.17   y         -0.11   z          9.86   m/s2
+  29.39     Giro          x         -0.01   y          0.01   z          0.02   deg/s
+  29.39     Orientacion   roll      -0.13   pitch      0.58   yaw        0.71   deg
+  29.39     Posicion      x          8.87   y          1.92   z         -6.01   m
+  29.39     Velocidad     x          1.14   y          0.31   z         -0.56   m/s
+  29.39   GPS        sin fix, 0 satelites
+  29.39     Posicion      lat N/D   lon N/D   alt N/D m
+  29.39     Ultima NMEA   hace 55 ms   UTC 00:00:08
+  29.39   Ambiente
+  29.39     Luz                71.1 %      OK
+  29.39     Temperatura        20.8 C      OK
+  29.39     Humedad            98.3 %      OK
+  29.39 ----------------------------------------------------------------
+  29.39   Sistema
+  29.39     Reinicio      pin, software (0x00000003)
+  29.39     Watchdog      activo
+  29.39 ================================================================
+  31.43 
+  31.43 ================================================================
+  31.43   TEST       estado IDLE                       t =       32.035 s
+  31.43   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  31.43 ----------------------------------------------------------------
+  31.43   IMU        OK, calibrada
+  31.43     Aceleracion   x          1.17   y         -0.12   z          9.83   m/s2
+  31.43     Giro          x         -0.01   y          0.03   z          0.05   deg/s
+  31.43     Orientacion   roll      -0.15   pitch      0.63   yaw        0.77   deg
+  31.44     Posicion      x         11.35   y          2.61   z         -7.19   m
+  31.44     Velocidad     x          1.35   y          0.38   z         -0.62   m/s
+  31.44   GPS        sin fix, 0 satelites
+  31.44     Posicion      lat N/D   lon N/D   alt N/D m
+  31.44     Ultima NMEA   hace 56 ms   UTC 00:00:10
+  31.44   Ambiente
+  31.44     Luz                71.2 %      OK
+  31.44     Temperatura        20.8 C      OK
+  31.44     Humedad            98.3 %      OK
+  31.44 ----------------------------------------------------------------
+  31.44   Sistema
+  31.44     Reinicio      pin, software (0x00000003)
+  31.44     Watchdog      activo
+  31.44 ================================================================
+  33.46 
+  33.46 ================================================================
+  33.46   TEST       estado IDLE                       t =       34.037 s
+  33.46   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  33.46 ----------------------------------------------------------------
+  33.46   IMU        OK, calibrada
+  33.46     Aceleracion   x          1.16   y         -0.09   z          9.85   m/s2
+  33.46     Giro          x          0.01   y          0.03   z          0.08   deg/s
+  33.46     Orientacion   roll      -0.16   pitch      0.69   yaw        0.83   deg
+  33.46     Posicion      x         14.27   y          3.45   z         -8.51   m
+  33.46     Velocidad     x          1.58   y          0.46   z         -0.70   m/s
+  33.46   GPS        sin fix, 0 satelites
+  33.46     Posicion      lat N/D   lon N/D   alt N/D m
+  33.46     Ultima NMEA   hace 58 ms   UTC 00:00:12
+  33.46   Ambiente
+  33.46     Luz                70.7 %      OK
+  33.46     Temperatura        20.8 C      OK
+  33.46     Humedad            98.3 %      OK
+  33.46 ----------------------------------------------------------------
+  33.46   Sistema
+  33.46     Reinicio      pin, software (0x00000003)
+  33.46     Watchdog      activo
+  33.46 ================================================================
+  35.49 
+  35.49 ================================================================
+  35.49   TEST       estado IDLE                       t =       36.039 s
+  35.49   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  35.49 ----------------------------------------------------------------
+  35.49   IMU        OK, calibrada
+  35.49     Aceleracion   x          1.16   y         -0.12   z          9.85   m/s2
+  35.49     Giro          x         -0.02   y         -0.00   z          0.04   deg/s
+  35.49     Orientacion   roll      -0.20   pitch      0.76   yaw        0.89   deg
+  35.49     Posicion      x         17.69   y          4.47   z         -9.98   m
+  35.49     Velocidad     x          1.83   y          0.56   z         -0.77   m/s
+  35.49   GPS        sin fix, 0 satelites
+  35.49     Posicion      lat N/D   lon N/D   alt N/D m
+  35.49     Ultima NMEA   hace 61 ms   UTC 00:00:14
+  35.49   Ambiente
+  35.49     Luz                70.7 %      OK
+  35.49     Temperatura        20.8 C      OK
+  35.49     Humedad            98.3 %      OK
+  35.49 ----------------------------------------------------------------
+  35.49   Sistema
+  35.49     Reinicio      pin, software (0x00000003)
+  35.49     Watchdog      activo
+  35.49 ================================================================
+  37.53 
+  37.53 ================================================================
+  37.53   TEST       estado IDLE                       t =       38.041 s
+  37.53   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  37.53 ----------------------------------------------------------------
+  37.53   IMU        OK, calibrada
+  37.53     Aceleracion   x          1.17   y         -0.11   z          9.87   m/s2
+  37.53     Giro          x          0.02   y          0.04   z          0.05   deg/s
+  37.53     Orientacion   roll      -0.23   pitch      0.83   yaw        0.97   deg
+  37.53     Posicion      x         21.63   y          5.69   z        -11.60   m
+  37.53     Velocidad     x          2.11   y          0.66   z         -0.85   m/s
+  37.53   GPS        sin fix, 0 satelites
+  37.53     Posicion      lat N/D   lon N/D   alt N/D m
+  37.53     Ultima NMEA   hace 63 ms   UTC 00:00:16
+  37.53   Ambiente
+  37.53     Luz                70.6 %      OK
+  37.53     Temperatura        20.8 C      OK
+  37.53     Humedad            98.3 %      OK
+  37.53 ----------------------------------------------------------------
+  37.53   Sistema
+  37.53     Reinicio      pin, software (0x00000003)
+  37.53     Watchdog      activo
+  37.53 ================================================================
+  40.07 $SIMU1,00000,0000040743,0,00,+00.000000,+000.000000,+00000.0,+0027.87,+0007.67,-0014.04,+002.52,+000.81,-000.97,-000.28,+000.91,+001.07,+001.22,-000.20,+009.80,+0000.1,+0000.3,+0000.1,070.6,+020.8,098.2,IDLE____,00C2*59
+  40.59 $SIMU1,00001,0000040843,0,00,+00.000000,+000.000000,+00000.0,+0028.12,+0007.75,-0014.14,+002.54,+000.82,-000.97,-000.27,+000.91,+001.07,+001.18,-000.12,+009.81,+0000.0,+0000.1,+0000.1,070.6,+020.8,098.2,IDLE____,00C2*56
+  40.59 $SIMU1,00002,0000040944,0,00,+00.000000,+000.000000,+00000.0,+0028.37,+0007.83,-0014.24,+002.55,+000.82,-000.97,-000.27,+000.92,+001.08,+001.17,-000.12,+009.85,-0000.0,+0000.1,+0000.0,070.6,+020.8,098.2,IDLE____,00C2*5F
+  40.59 $SIMU1,00003,0000041044,0,00,+00.000000,+000.000000,+00000.0,+0028.63,+0007.91,-0014.33,+002.57,+000.83,-000.98,-000.27,+000.92,+001.08,+001.18,-000.11,+009.86,-0000.0,+0000.0,+0000.1,070.6,+020.8,098.2,IDLE____,00C2*51
+  40.59 $SIMU1,00004,0000041144,0,00,+00.000000,+000.000000,+00000.0,+0028.89,+0008.00,-0014.43,+002.58,+000.84,-000.98,-000.27,+000.92,+001.08,+001.14,-000.12,+009.83,-0000.0,-0000.0,+0000.0,070.6,+020.8,098.2,IDLE____,00C2*56
+  40.59 $SIMU1,00005,0000041244,0,00,+00.000000,+000.000000,+00000.0,+0029.15,+0008.08,-0014.53,+002.60,+000.84,-000.99,-000.28,+000.91,+001.09,+001.14,-000.10,+009.85,-0000.0,-0000.1,+0000.1,070.6,+020.8,098.2,IDLE____,00C2*5A
+  41.10 $SIMU1,00006,0000041344,0,00,+00.000000,+000.000000,+00000.0,+0029.41,+0008.17,-0014.63,+002.62,+000.85,-000.99,-000.29,+000.89,+001.09,+001.17,-000.11,+009.83,-0000.1,-0000.2,+0000.0,070.6,+020.8,098.2,IDLE____,00C2*58
+  41.10 $SIMU1,00007,0000041444,0,00,+00.000000,+000.000000,+00000.0,+0029.67,+0008.25,-0014.73,+002.63,+000.86,-001.00,-000.29,+000.91,+001.10,+001.15,-000.11,+009.86,+0000.1,+0000.3,+0000.1,070.6,+020.8,098.2,IDLE____,00C2*5F
+  41.10 
+  41.10 ================================================================
+  41.10   ECO        estado IDLE                       t =       41.544 s
+  41.10   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  41.10 ----------------------------------------------------------------
+  41.10   IMU        OK, calibrada
+  41.10     Aceleracion   x          1.17   y         -0.11   z          9.83   m/s2
+  41.10     Giro          x          0.05   y          0.10   z          0.05   deg/s
+  41.10     Orientacion   roll      -0.28   pitch      0.93   yaw        1.10   deg
+  41.10     Posicion      x         29.93   y          8.34   z        -14.83   m
+  41.10     Velocidad     x          2.65   y          0.86   z         -1.00   m/s
+  41.10   GPS        sin fix, 0 satelites
+  41.10     Posicion      lat N/D   lon N/D   alt N/D m
+  41.10     Ultima NMEA   hace 556 ms   UTC 00:00:19
+  41.10   Ambiente
+  41.10     Luz                70.6 %      OK
+  41.10     Temperatura        20.8 C      OK
+  41.10     Humedad            98.2 %      OK
+  41.10 ----------------------------------------------------------------
+  41.10   Ahorro ECO ACTIVO desde hace 0 s (entra tras 10 s quieto)
+  41.10     CPU           solo WFI (Stop bloqueado)   C1STOPF 0   en Stop 0.0 %
+  41.10     GPS           activo, ultima posicion N/D
+  41.10     IMU           6 ejes a 50 Hz
+  41.10     LDR           siempre alimentado
+  41.10 ================================================================
+  43.64 
+  43.64 ================================================================
+  43.64   TEST       estado IDLE                       t =       44.247 s
+  43.64   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  43.64 ----------------------------------------------------------------
+  43.64   IMU        OK, calibrada
+  43.64     Aceleracion   x          1.16   y         -0.10   z          9.83   m/s2
+  43.64     Giro          x          0.01   y          0.07   z          0.02   deg/s
+  43.64     Orientacion   roll      -0.31   pitch      1.04   yaw        1.21   deg
+  43.64     Posicion      x         37.70   y         10.90   z        -17.70   m
+  43.64     Velocidad     x          3.11   y          1.05   z         -1.13   m/s
+  43.64   GPS        sin fix, 0 satelites
+  43.64     Posicion      lat N/D   lon N/D   alt N/D m
+  43.64     Ultima NMEA   hace 268 ms   UTC 00:00:22
+  43.64   Ambiente
+  43.64     Luz                69.5 %      OK
+  43.64     Temperatura        20.8 C      OK
+  43.64     Humedad            98.3 %      OK
+  43.64 ----------------------------------------------------------------
+  43.64   Sistema
+  43.64     Reinicio      pin, software (0x00000003)
+  43.64     Watchdog      activo
+  43.64 ================================================================
+  45.67 
+  45.67 ================================================================
+  45.67   TEST       estado IDLE                       t =       46.249 s
+  45.67   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  45.67 ----------------------------------------------------------------
+  45.67   IMU        OK, calibrada
+  45.67     Aceleracion   x          1.15   y         -0.11   z          9.84   m/s2
+  45.67     Giro          x          0.02   y          0.04   z          0.04   deg/s
+  45.67     Orientacion   roll      -0.33   pitch      1.11   yaw        1.28   deg
+  45.67     Posicion      x         44.30   y         13.14   z        -20.05   m
+  45.67     Velocidad     x          3.49   y          1.19   z         -1.22   m/s
+  45.67   GPS        sin fix, 0 satelites
+  45.67     Posicion      lat N/D   lon N/D   alt N/D m
+  45.67     Ultima NMEA   hace 270 ms   UTC 00:00:24
+  45.67   Ambiente
+  45.67     Luz                70.8 %      OK
+  45.67     Temperatura        20.8 C      OK
+  45.67     Humedad            98.2 %      OK
+  45.67 ----------------------------------------------------------------
+  45.67   Sistema
+  45.67     Reinicio      pin, software (0x00000003)
+  45.67     Watchdog      activo
+  45.67 ================================================================
+  47.71 
+  47.71 ================================================================
+  47.71   TEST       estado IDLE                       t =       48.251 s
+  47.71   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  47.71 ----------------------------------------------------------------
+  47.71   IMU        OK, calibrada
+  47.71     Aceleracion   x          1.06   y         -0.01   z          9.85   m/s2
+  47.71     Giro          x          0.08   y          0.10   z          0.24   deg/s
+  47.71     Orientacion   roll      -0.35   pitch      1.19   yaw        1.36   deg
+  47.71     Posicion      x         51.68   y         15.69   z        -22.59   m
+  47.71     Velocidad     x          3.89   y          1.36   z         -1.32   m/s
+  47.71   GPS        sin fix, 0 satelites
+  47.71     Posicion      lat N/D   lon N/D   alt N/D m
+  47.71     Ultima NMEA   hace 272 ms   UTC 00:00:26
+  47.71   Ambiente
+  47.71     Luz                70.8 %      OK
+  47.71     Temperatura        20.8 C      OK
+  47.71     Humedad            98.2 %      OK
+  47.71 ----------------------------------------------------------------
+  47.71   Sistema
+  47.71     Reinicio      pin, software (0x00000003)
+  47.71     Watchdog      activo
+  47.71 ================================================================
+  49.74 
+  49.74 ================================================================
+  49.74   TEST       estado IDLE                       t =       50.253 s
+  49.74   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  49.74 ----------------------------------------------------------------
+  49.74   IMU        OK, calibrada
+  49.74     Aceleracion   x          1.14   y         -0.09   z          9.84   m/s2
+  49.74     Giro          x         -0.02   y          0.04   z          0.10   deg/s
+  49.74     Orientacion   roll      -0.37   pitch      1.26   yaw        1.43   deg
+  49.74     Posicion      x         59.90   y         18.58   z        -25.33   m
+  49.74     Velocidad     x          4.32   y          1.53   z         -1.42   m/s
+  49.74   GPS        sin fix, 0 satelites
+  49.74     Posicion      lat N/D   lon N/D   alt N/D m
+  49.74     Ultima NMEA   hace 276 ms   UTC 00:00:28
+  49.74   Ambiente
+  49.74     Luz                70.7 %      OK
+  49.74     Temperatura        20.8 C      OK
+  49.74     Humedad            98.2 %      OK
+  49.74 ----------------------------------------------------------------
+  49.74   Sistema
+  49.74     Reinicio      pin, software (0x00000003)
+  49.74     Watchdog      activo
+  49.74 ================================================================
+  51.77 
+  51.77 ================================================================
+  51.77   TEST       estado IDLE                       t =       52.255 s
+  51.77   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  51.77 ----------------------------------------------------------------
+  51.77   IMU        OK, calibrada
+  51.77     Aceleracion   x          1.16   y         -0.13   z          9.86   m/s2
+  51.77     Giro          x         -0.02   y          0.04   z          0.07   deg/s
+  51.77     Orientacion   roll      -0.39   pitch      1.35   yaw        1.50   deg
+  51.77     Posicion      x         68.98   y         21.83   z        -28.30   m
+  51.77     Velocidad     x          4.77   y          1.72   z         -1.54   m/s
+  51.77   GPS        sin fix, 0 satelites
+  51.77     Posicion      lat N/D   lon N/D   alt N/D m
+  51.77     Ultima NMEA   hace 277 ms   UTC 00:00:30
+  51.77   Ambiente
+  51.77     Luz                70.5 %      OK
+  51.77     Temperatura        20.8 C      OK
+  51.77     Humedad            98.2 %      OK
+  51.77 ----------------------------------------------------------------
+  51.77   Sistema
+  51.77     Reinicio      pin, software (0x00000003)
+  51.77     Watchdog      activo
+  51.77 ================================================================
+  53.80 
+  53.80 ================================================================
+  53.80   TEST       estado IDLE                       t =       54.257 s
+  53.80   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  53.80 ----------------------------------------------------------------
+  53.80   IMU        OK, calibrada
+  53.80     Aceleracion   x          1.17   y         -0.10   z          9.86   m/s2
+  53.80     Giro          x         -0.01   y          0.04   z          0.01   deg/s
+  53.80     Orientacion   roll      -0.42   pitch      1.43   yaw        1.58   deg
+  53.80     Posicion      x         79.01   y         25.46   z        -31.49   m
+  53.80     Velocidad     x          5.25   y          1.91   z         -1.66   m/s
+  53.80   GPS        sin fix, 0 satelites
+  53.80     Posicion      lat N/D   lon N/D   alt N/D m
+  53.80     Ultima NMEA   hace 279 ms   UTC 00:00:32
+  53.80   Ambiente
+  53.80     Luz                70.6 %      OK
+  53.80     Temperatura        20.8 C      OK
+  53.80     Humedad            98.2 %      OK
+  53.80 ----------------------------------------------------------------
+  53.80   Sistema
+  53.80     Reinicio      pin, software (0x00000003)
+  53.80     Watchdog      activo
+  53.80 ================================================================
+  55.82 
+  55.82 ================================================================
+  55.82   TEST       estado IDLE                       t =       56.259 s
+  55.82   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  55.82 ----------------------------------------------------------------
+  55.82   IMU        OK, calibrada
+  55.82     Aceleracion   x          1.15   y         -0.11   z          9.87   m/s2
+  55.82     Giro          x         -0.02   y          0.03   z          0.02   deg/s
+  55.82     Orientacion   roll      -0.45   pitch      1.50   yaw        1.65   deg
+  55.82     Posicion      x         90.03   y         29.50   z        -34.92   m
+  55.82     Velocidad     x          5.77   y          2.12   z         -1.77   m/s
+  55.82   GPS        sin fix, 0 satelites
+  55.82     Posicion      lat N/D   lon N/D   alt N/D m
+  55.82     Ultima NMEA   hace 282 ms   UTC 00:00:34
+  55.82   Ambiente
+  55.82     Luz                70.6 %      OK
+  55.82     Temperatura        20.8 C      OK
+  55.82     Humedad            98.2 %      OK
+  55.82 ----------------------------------------------------------------
+  55.82   Sistema
+  55.82     Reinicio      pin, software (0x00000003)
+  55.82     Watchdog      activo
+  55.82 ================================================================
+  57.83 
+  57.83 ================================================================
+  57.83   TEST       estado IDLE                       t =       58.260 s
+  57.83   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  57.83 ----------------------------------------------------------------
+  57.83   IMU        OK, calibrada
+  57.83     Aceleracion   x          1.17   y         -0.09   z          9.84   m/s2
+  57.83     Giro          x         -0.01   y          0.06   z          0.05   deg/s
+  57.83     Orientacion   roll      -0.48   pitch      1.59   yaw        1.73   deg
+  57.83     Posicion      x        102.11   y         33.97   z        -38.60   m
+  57.83     Velocidad     x          6.31   y          2.35   z         -1.90   m/s
+  57.83   GPS        sin fix, 0 satelites
+  57.83     Posicion      lat N/D   lon N/D   alt N/D m
+  57.83     Ultima NMEA   hace 282 ms   UTC 00:00:36
+  57.83   Ambiente
+  57.83     Luz                70.6 %      OK
+  57.83     Temperatura        20.8 C      OK
+  57.83     Humedad            98.2 %      OK
+  57.83 ----------------------------------------------------------------
+  57.83   Sistema
+  57.83     Reinicio      pin, software (0x00000003)
+  57.83     Watchdog      activo
+  57.83 ================================================================
+  59.86 
+  59.86 ================================================================
+  59.86   TEST       estado IDLE                       t =       60.262 s
+  59.86   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  59.86 ----------------------------------------------------------------
+  59.86   IMU        OK, calibrada
+  59.86     Aceleracion   x          1.14   y         -0.11   z          9.83   m/s2
+  59.86     Giro          x         -0.02   y          0.03   z          0.04   deg/s
+  59.86     Orientacion   roll      -0.51   pitch      1.67   yaw        1.80   deg
+  59.86     Posicion      x        115.28   y         38.90   z        -42.55   m
+  59.86     Velocidad     x          6.87   y          2.58   z         -2.04   m/s
+  59.86   GPS        sin fix, 0 satelites
+  59.86     Posicion      lat N/D   lon N/D   alt N/D m
+  59.86     Ultima NMEA   hace 285 ms   UTC 00:00:38
+  59.86   Ambiente
+  59.86     Luz                70.6 %      OK
+  59.86     Temperatura        20.8 C      OK
+  59.86     Humedad            98.2 %      OK
+  59.86 ----------------------------------------------------------------
+  59.86   Sistema
+  59.86     Reinicio      pin, software (0x00000003)
+  59.86     Watchdog      activo
+  59.86 ================================================================
+  61.88 
+  61.88 ================================================================
+  61.88   TEST       estado IDLE                       t =       62.264 s
+  61.88   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  61.88 ----------------------------------------------------------------
+  61.88   IMU        OK, calibrada
+  61.88     Aceleracion   x          1.16   y         -0.11   z          9.84   m/s2
+  61.88     Giro          x         -0.01   y          0.03   z          0.04   deg/s
+  61.88     Orientacion   roll      -0.53   pitch      1.74   yaw        1.87   deg
+  61.88     Posicion      x        129.62   y         44.32   z        -46.78   m
+  61.88     Velocidad     x          7.46   y          2.84   z         -2.18   m/s
+  61.88   GPS        sin fix, 0 satelites
+  61.88     Posicion      lat N/D   lon N/D   alt N/D m
+  61.88     Ultima NMEA   hace 286 ms   UTC 00:00:40
+  61.88   Ambiente
+  61.88     Luz                70.8 %      OK
+  61.88     Temperatura        20.8 C      OK
+  61.88     Humedad            98.2 %      OK
+  61.88 ----------------------------------------------------------------
+  61.88   Sistema
+  61.88     Reinicio      pin, software (0x00000003)
+  61.88     Watchdog      activo
+  61.88 ================================================================
+  67.96 
+  67.96 ================================================================
+  67.96   NORMAL     estado IDLE                       t =       68.671 s
+  67.96   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  67.96 ----------------------------------------------------------------
+  67.96   IMU        OK, calibrada
+  67.96     Aceleracion   x          1.17   y         -0.10   z          9.83   m/s2
+  67.96     Giro          x         -0.01   y          0.01   z          0.08   deg/s
+  67.96     Orientacion   roll      -0.62   pitch      2.00   yaw        2.12   deg
+  67.96     Posicion      x        183.87   y         65.31   z        -62.21   m
+  68.47     Velocidad     x          9.53   y          3.74   z         -2.65   m/s
+  68.47   GPS        sin fix, 0 satelites
+  68.47     Posicion      lat N/D   lon N/D   alt N/D m
+  68.47     Ultima NMEA   hace 694 ms   UTC 00:00:46
+  68.47   Ambiente
+  68.47     Luz                71.2 %      OK
+  68.47     Temperatura        20.8 C      OK
+  68.47     Humedad            98.2 %      OK
+  68.47 ----------------------------------------------------------------
+  68.47   Estadisticas de 30 s: pendiente (la primera ventana cierra a los 30 s)
+  68.47 ================================================================
+  73.05 
+  73.05 ================================================================
+  73.05   NORMAL     estado IDLE                       t =       73.676 s
+  73.05   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  73.05 ----------------------------------------------------------------
+  73.05   IMU        OK, calibrada
+  73.05     Aceleracion   x          1.17   y         -0.10   z          9.85   m/s2
+  73.05     Giro          x         -0.01   y          0.04   z          0.05   deg/s
+  73.05     Orientacion   roll      -0.71   pitch      2.22   yaw        2.32   deg
+  73.05     Posicion      x        236.04   y         86.06   z        -76.42   m
+  73.05     Velocidad     x         11.35   y          4.57   z         -3.04   m/s
+  73.05   GPS        sin fix, 0 satelites
+  73.05     Posicion      lat N/D   lon N/D   alt N/D m
+  73.05     Ultima NMEA   hace 691 ms   UTC 00:00:51
+  73.05   Ambiente
+  73.05     Luz                71.2 %      OK
+  73.05     Temperatura        20.8 C      OK
+  73.05     Humedad            98.2 %      OK
+  73.05 ----------------------------------------------------------------
+  73.05   Estadisticas de 30 s: pendiente (la primera ventana cierra a los 30 s)
+  73.05 ================================================================
+  78.13 
+  78.13 ================================================================
+  78.13   NORMAL     estado IDLE                       t =       78.680 s
+  78.13   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  78.13 ----------------------------------------------------------------
+  78.13   IMU        OK, calibrada
+  78.13     Aceleracion   x          1.17   y         -0.10   z          9.83   m/s2
+  78.13     Giro          x         -0.01   y          0.06   z          0.04   deg/s
+  78.13     Orientacion   roll      -0.77   pitch      2.44   yaw        2.52   deg
+  78.13     Posicion      x        297.73   y        111.19   z        -92.71   m
+  78.13     Velocidad     x         13.34   y          5.50   z         -3.47   m/s
+  78.13   GPS        sin fix, 0 satelites
+  78.13     Posicion      lat N/D   lon N/D   alt N/D m
+  78.13     Ultima NMEA   hace 704 ms   UTC 00:00:56
+  78.13   Ambiente
+  78.13     Luz                70.3 %      OK
+  78.13     Temperatura        20.8 C      OK
+  78.13     Humedad            98.2 %      OK
+  78.13 ----------------------------------------------------------------
+  78.13   Estadisticas de 30 s: pendiente (la primera ventana cierra a los 30 s)
+  78.13 ================================================================
+  83.20 
+  83.20 ================================================================
+  83.20   NORMAL     estado IDLE                       t =       83.685 s
+  83.20   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  83.20 ----------------------------------------------------------------
+  83.20   IMU        OK, calibrada
+  83.20     Aceleracion   x          1.14   y         -0.09   z          9.83   m/s2
+  83.20     Giro          x         -0.01   y          0.06   z          0.04   deg/s
+  83.20     Orientacion   roll      -0.86   pitch      2.67   yaw        2.72   deg
+  83.20     Posicion      x        369.90   y        141.20   z       -111.24   m
+  83.20     Velocidad     x         15.53   y          6.52   z         -3.94   m/s
+  83.20   GPS        sin fix, 0 satelites
+  83.20     Posicion      lat N/D   lon N/D   alt N/D m
+  83.20     Ultima NMEA   hace 717 ms   UTC 00:01:01
+  83.20   Ambiente
+  83.20     Luz                71.0 %      OK
+  83.20     Temperatura        20.8 C      OK
+  83.20     Humedad            98.2 %      OK
+  83.20 ----------------------------------------------------------------
+  83.20   Estadisticas de 30 s: pendiente (la primera ventana cierra a los 30 s)
+  83.20 ================================================================
+  88.25 
+  88.25 ================================================================
+  88.25   NORMAL     estado IDLE                       t =       88.690 s
+  88.25   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  88.25 ----------------------------------------------------------------
+  88.25   IMU        OK, calibrada
+  88.25     Aceleracion   x          1.17   y         -0.12   z          9.86   m/s2
+  88.25     Giro          x          0.01   y          0.07   z          0.02   deg/s
+  88.25     Orientacion   roll      -0.92   pitch      2.90   yaw        2.93   deg
+  88.25     Posicion      x        453.51   y        176.57   z       -132.19   m
+  88.25     Velocidad     x         17.92   y          7.63   z         -4.44   m/s
+  88.25   GPS        sin fix, 0 satelites
+  88.25     Posicion      lat N/D   lon N/D   alt N/D m
+  88.25     Ultima NMEA   hace 715 ms   UTC 00:01:06
+  88.25   Ambiente
+  88.25     Luz                71.4 %      OK
+  88.25     Temperatura        20.8 C      OK
+  88.25     Humedad            98.1 %      OK
+  88.25 ----------------------------------------------------------------
+  88.25   Estadisticas de 30 s: pendiente (la primera ventana cierra a los 30 s)
+  88.25 ================================================================
+  93.36 
+  93.36 ================================================================
+  93.36   NORMAL     estado IDLE                       t =       93.695 s
+  93.36   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  93.36 ----------------------------------------------------------------
+  93.36   IMU        OK, calibrada
+  93.36     Aceleracion   x          1.18   y         -0.12   z          9.84   m/s2
+  93.36     Giro          x         -0.02   y          0.03   z          0.02   deg/s
+  93.36     Orientacion   roll      -1.00   pitch      3.15   yaw        3.14   deg
+  93.36     Posicion      x        549.54   y        217.76   z       -155.74   m
+  93.36     Velocidad     x         20.50   y          8.85   z         -4.98   m/s
+  93.36   GPS        sin fix, 0 satelites
+  93.36     Posicion      lat N/D   lon N/D   alt N/D m
+  93.36     Ultima NMEA   hace 719 ms   UTC 00:01:11
+  93.36   Ambiente
+  93.36     Luz                71.3 %      OK
+  93.36     Temperatura        20.8 C      OK
+  93.36     Humedad            98.1 %      OK
+  93.36 ----------------------------------------------------------------
+  93.36   Estadisticas de 30 s: pendiente (la primera ventana cierra a los 30 s)
+  93.36 ================================================================
+  97.96 
+  97.96 ================================================================
+  97.96   NORMAL     estado IDLE                       t =       98.700 s
+  97.96   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+  98.47 ----------------------------------------------------------------
+  98.47   IMU        OK, calibrada
+  98.47     Aceleracion   x          1.16   y         -0.12   z          9.85   m/s2
+  98.47     Giro          x         -0.01   y          0.03   z          0.02   deg/s
+  98.47     Orientacion   roll      -1.08   pitch      3.40   yaw        3.35   deg
+  98.47     Posicion      x        659.02   y        265.28   z       -182.10   m
+  98.47     Velocidad     x         23.29   y         10.17   z         -5.56   m/s
+  98.47   GPS        sin fix, 0 satelites
+  98.47     Posicion      lat N/D   lon N/D   alt N/D m
+  98.47     Ultima NMEA   hace 715 ms   UTC 00:01:16
+  98.47   Ambiente
+  98.47     Luz                71.3 %      OK
+  98.47     Temperatura        20.8 C      OK
+  98.47     Humedad            98.0 %      OK
+  98.47 ----------------------------------------------------------------
+  98.47   Estadisticas de 30 s      ventana 63.7 s - 93.7 s
+  98.47                        media       min       max       n
+  98.47     Luz (%)            71.07     70.11     71.38      15
+  98.47     Temp. (C)          20.79     20.77     20.81      15
+  98.47     Humedad (%)        98.18     98.10     98.22      15
+  98.47     |a| (m/s2)          9.91      9.76     10.19    1498
+  98.47     |w| (deg/s)         0.07      0.01      0.19    1498
+  98.47 ================================================================
+ 103.06 $SIMU1,00008,0000103605,0,00,+00.000000,+000.000000,+00000.0,+0780.32,+0318.57,-0210.85,+026.21,+011.57,-006.16,-001.15,+003.64,+003.54,+001.17,-000.12,+009.83,-0000.0,+0000.0,+0000.0,071.2,+020.8,098.0,IDLE____,00C2*53
+ 103.06 $SIMU1,00009,0000103705,0,00,+00.000000,+000.000000,+00000.0,+0782.95,+0319.73,-0211.47,+026.28,+011.60,-006.18,-001.15,+003.65,+003.55,+001.17,-000.10,+009.86,+0000.0,+0000.0,+0000.1,071.2,+020.8,098.0,IDLE____,00C2*57
+ 103.56 $SIMU1,00010,0000103805,0,00,+00.000000,+000.000000,+00000.0,+0785.58,+0320.89,-0212.08,+026.34,+011.63,-006.19,-001.15,+003.65,+003.55,+001.17,-000.12,+009.84,-0000.0,+0000.1,+0000.0,071.2,+020.8,098.0,IDLE____,00C2*58
+ 103.56 $SIMU1,00011,0000103905,0,00,+00.000000,+000.000000,+00000.0,+0788.22,+0322.05,-0212.70,+026.40,+011.66,-006.20,-001.15,+003.66,+003.56,+001.14,-000.10,+009.84,+0000.0,+0000.1,+0000.0,071.2,+020.8,098.0,IDLE____,00C2*5A
+ 103.56 $SIMU1,00012,0000104005,0,00,+00.000000,+000.000000,+00000.0,+0790.86,+0323.22,-0213.33,+026.46,+011.69,-006.21,-001.14,+003.67,+003.55,+001.20,-000.14,+009.85,+0000.1,+0000.1,-0000.0,071.2,+020.8,098.0,IDLE____,00C2*5C
+ 103.56 $SIMU1,00013,0000104105,0,00,+00.000000,+000.000000,+00000.0,+0793.52,+0324.39,-0213.95,+026.52,+011.72,-006.23,-001.13,+003.68,+003.56,+001.13,-000.08,+009.84,+0000.0,+0000.1,+0000.1,071.2,+020.8,098.0,IDLE____,00C2*5B
+ 103.56 $SIMU1,00014,0000104205,0,00,+00.000000,+000.000000,+00000.0,+0796.17,+0325.57,-0214.57,+026.58,+011.75,-006.24,-001.13,+003.68,+003.57,+001.16,-000.10,+009.81,-0000.0,+0000.1,+0000.1,071.2,+020.8,098.0,IDLE____,00C2*5F
+ 104.08 $SIMU1,00015,0000104305,0,00,+00.000000,+000.000000,+00000.0,+0798.84,+0326.75,-0215.20,+026.65,+011.78,-006.25,-001.13,+003.69,+003.57,+001.15,-000.12,+009.84,-0000.0,+0000.1,+0000.0,071.2,+020.8,098.0,IDLE____,00C2*5F
+ 104.08 $SIMU1,00016,0000104406,0,00,+00.000000,+000.000000,+00000.0,+0801.51,+0327.93,-0215.82,+026.71,+011.81,-006.26,-001.13,+003.69,+003.57,+001.16,-000.10,+009.84,-0000.0,+0000.0,+0000.0,071.8,+020.8,098.0,IDLE____,00C2*54
+ 104.08 $SIMU1,00017,0000104506,0,00,+00.000000,+000.000000,+00000.0,+0804.18,+0329.11,-0216.45,+026.77,+011.84,-006.28,-001.14,+003.70,+003.58,+001.14,-000.12,+009.83,-0000.0,+0000.0,+0000.1,071.8,+020.8,098.0,IDLE____,00C2*5B
+ 104.08 $SIMU1,00018,0000104606,0,00,+00.000000,+000.000000,+00000.0,+0806.86,+0330.30,-0217.08,+026.83,+011.87,-006.29,-001.14,+003.70,+003.58,+001.16,-000.13,+009.85,-0000.0,+0000.0,+0000.0,071.8,+020.8,098.0,IDLE____,00C2*5C
+ 104.08 $SIMU1,00019,0000104706,0,00,+00.000000,+000.000000,+00000.0,+0809.55,+0331.48,-0217.71,+026.90,+011.90,-006.30,-001.14,+003.71,+003.59,+001.15,-000.10,+009.85,-0000.0,+0000.1,+0000.0,071.8,+020.8,098.0,IDLE____,00C2*50
+ 104.08 $SIMU1,00020,0000104806,0,00,+00.000000,+000.000000,+00000.0,+0812.25,+0332.68,-0218.34,+026.96,+011.93,-006.32,-001.14,+003.71,+003.59,+001.16,-000.10,+009.82,-0000.0,+0000.0,+0000.0,071.8,+020.8,098.0,IDLE____,00C2*55
+ 104.58 $SIMU1,00021,0000104906,0,00,+00.000000,+000.000000,+00000.0,+0814.95,+0333.87,-0218.97,+027.02,+011.96,-006.33,-001.14,+003.71,+003.60,+001.20,-000.12,+009.82,-0000.0,+0000.1,+0000.0,071.8,+020.8,098.0,IDLE____,00C2*55
+ 104.58 $SIMU1,00022,0000105006,0,00,+00.000000,+000.000000,+00000.0,+0817.66,+0335.07,-0219.61,+027.09,+011.99,-006.34,-001.14,+003.72,+003.60,+001.18,-000.11,+009.84,+0000.0,+0000.1,+0000.0,071.8,+020.8,098.0,IDLE____,00C2*5F
+ 104.58 $SIMU1,00023,0000105106,0,00,+00.000000,+000.000000,+00000.0,+0820.37,+0336.27,-0220.24,+027.15,+012.02,-006.36,-001.15,+003.72,+003.61,+001.16,-000.11,+009.83,-0000.0,+0000.0,+0000.1,071.8,+020.8,098.0,IDLE____,00C2*54
+ 104.58 $SIMU1,00024,0000105206,0,00,+00.000000,+000.000000,+00000.0,+0823.09,+0337.48,-0220.88,+027.21,+012.05,-006.37,-001.15,+003.73,+003.61,+001.18,-000.11,+009.84,-0000.0,+0000.0,+0000.1,071.8,+020.8,098.0,IDLE____,00C2*59
+ 104.58 $SIMU1,00025,0000105306,0,00,+00.000000,+000.000000,+00000.0,+0825.82,+0338.68,-0221.52,+027.28,+012.08,-006.38,-001.15,+003.73,+003.62,+001.18,-000.12,+009.82,-0000.0,+0000.1,+0000.0,071.8,+020.8,098.0,IDLE____,00C2*5A
+ 105.08 $SIMU1,00026,0000105406,0,00,+00.000000,+000.000000,+00000.0,+0828.55,+0339.89,-0222.16,+027.34,+012.11,-006.39,-001.15,+003.74,+003.62,+001.15,-000.11,+009.81,-0000.0,+0000.1,+0000.1,071.8,+020.8,098.0,IDLE____,00C2*5B
+ 105.08 $SIMU1,00027,0000105507,0,00,+00.000000,+000.000000,+00000.0,+0831.29,+0341.11,-0222.80,+027.40,+012.14,-006.41,-001.15,+003.74,+003.63,+001.16,-000.11,+009.84,-0000.0,+0000.1,+0000.1,071.8,+020.8,098.0,IDLE____,00C2*56
+ 105.08 $SIMU1,00028,0000105607,0,00,+00.000000,+000.000000,+00000.0,+0834.03,+0342.32,-0223.44,+027.47,+012.17,-006.42,-001.16,+003.75,+003.63,+001.18,-000.12,+009.83,-0000.0,+0000.0,+0000.1,071.8,+020.8,098.0,IDLE____,00C2*52
+ 105.08 $SIMU1,00029,0000105707,0,00,+00.000000,+000.000000,+00000.0,+0836.79,+0343.54,-0224.08,+027.53,+012.20,-006.44,-001.16,+003.75,+003.63,+001.17,-000.10,+009.82,-0000.0,+0000.1,+0000.1,071.8,+020.8,098.0,IDLE____,00C2*59
+ 105.08 $SIMU1,00030,0000105807,0,00,+00.000000,+000.000000,+00000.0,+0839.55,+0344.77,-0224.73,+027.59,+012.23,-006.45,-001.16,+003.76,+003.64,+001.15,-000.10,+009.84,-0000.0,+0000.0,+0000.0,071.8,+020.8,098.0,IDLE____,00C2*5D
+ 105.58 $SIMU1,00031,0000105907,0,00,+00.000000,+000.000000,+00000.0,+0842.32,+0345.99,-0225.38,+027.66,+012.26,-006.46,-001.16,+003.76,+003.65,+001.17,-000.12,+009.83,-0000.0,+0000.1,+0000.0,071.8,+020.8,098.0,IDLE____,00C2*52
+ 105.58 $SIMU1,00032,0000106007,0,00,+00.000000,+000.000000,+00000.0,+0845.09,+0347.22,-0226.02,+027.72,+012.29,-006.48,-001.16,+003.77,+003.65,+001.16,-000.11,+009.83,+0000.0,+0000.1,+0000.0,071.8,+020.8,098.0,IDLE____,00C2*5D
+ 105.58 $SIMU1,00033,0000106107,0,00,+00.000000,+000.000000,+00000.0,+0847.86,+0348.45,-0226.67,+027.78,+012.32,-006.49,-001.16,+003.77,+003.65,+001.15,-000.10,+009.82,-0000.0,+0000.0,+0000.0,071.8,+020.8,098.0,IDLE____,00C2*50
+ 105.58 $SIMU1,00034,0000106207,0,00,+00.000000,+000.000000,+00000.0,+0850.65,+0349.68,-0227.32,+027.85,+012.35,-006.51,-001.17,+003.78,+003.66,+001.16,-000.12,+009.82,-0000.0,+0000.1,+0000.0,071.8,+020.8,098.0,IDLE____,00C2*51
+ 105.58 $SIMU1,00035,0000106307,0,00,+00.000000,+000.000000,+00000.0,+0853.44,+0350.92,-0227.97,+027.91,+012.38,-006.52,-001.17,+003.79,+003.66,+001.18,-000.11,+009.85,-0000.0,+0000.1,+0000.1,071.8,+020.8,098.0,IDLE____,00C2*52
+ 106.09 $SIMU1,00036,0000106407,0,00,+00.000000,+000.000000,+00000.0,+0856.23,+0352.16,-0228.63,+027.98,+012.41,-006.53,-001.17,+003.79,+003.66,+001.19,-000.12,+009.86,-0000.1,+0000.1,+0000.1,071.8,+020.8,098.0,IDLE____,00C2*5E
+ 106.09 $SIMU1,00037,0000106508,0,00,+00.000000,+000.000000,+00000.0,+0859.04,+0353.40,-0229.28,+028.04,+012.44,-006.54,-001.17,+003.80,+003.67,+001.16,-000.09,+009.82,-0000.0,+0000.1,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*5F
+ 106.09 $SIMU1,00038,0000106608,0,00,+00.000000,+000.000000,+00000.0,+0861.85,+0354.65,-0229.94,+028.11,+012.47,-006.56,-001.17,+003.80,+003.67,+001.16,-000.11,+009.85,-0000.0,+0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*5C
+ 106.09 $SIMU1,00039,0000106708,0,00,+00.000000,+000.000000,+00000.0,+0864.66,+0355.90,-0230.59,+028.17,+012.50,-006.57,-001.18,+003.81,+003.68,+001.13,-000.10,+009.83,-0000.0,+0000.1,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*54
+ 106.09 $SIMU1,00040,0000106808,0,00,+00.000000,+000.000000,+00000.0,+0867.48,+0357.15,-0231.25,+028.23,+012.53,-006.58,-001.18,+003.81,+003.68,+001.16,-000.13,+009.84,-0000.0,+0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*55
+ 106.60 $SIMU1,00041,0000106908,0,00,+00.000000,+000.000000,+00000.0,+0870.31,+0358.41,-0231.91,+028.30,+012.56,-006.60,-001.18,+003.82,+003.68,+001.18,-000.11,+009.84,-0000.0,+0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*5F
+ 106.60 $SIMU1,00042,0000107008,0,00,+00.000000,+000.000000,+00000.0,+0873.15,+0359.67,-0232.57,+028.36,+012.59,-006.61,-001.18,+003.82,+003.69,+001.16,-000.13,+009.84,+0000.0,+0000.1,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*5E
+ 106.60 $SIMU1,00043,0000107108,0,00,+00.000000,+000.000000,+00000.0,+0875.99,+0360.93,-0233.24,+028.43,+012.63,-006.62,-001.18,+003.83,+003.69,+001.17,-000.11,+009.84,-0000.0,+0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*54
+ 106.60 $SIMU1,00044,0000107208,0,00,+00.000000,+000.000000,+00000.0,+0878.84,+0362.19,-0233.90,+028.49,+012.66,-006.64,-001.18,+003.84,+003.69,+001.17,-000.10,+009.81,+0000.0,+0000.1,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*52
+ 106.60 $SIMU1,00045,0000107308,0,00,+00.000000,+000.000000,+00000.0,+0881.69,+0363.46,-0234.56,+028.56,+012.69,-006.65,-001.19,+003.84,+003.70,+001.17,-000.10,+009.85,-0000.0,+0000.1,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*5B
+ 107.11 $SIMU1,00046,0000107408,0,00,+00.000000,+000.000000,+00000.0,+0884.55,+0364.73,-0235.23,+028.62,+012.72,-006.66,-001.19,+003.85,+003.70,+001.16,-000.12,+009.86,-0000.0,+0000.1,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*58
+ 107.11 $SIMU1,00047,0000107509,0,00,+00.000000,+000.000000,+00000.0,+0887.42,+0366.01,-0235.90,+028.69,+012.75,-006.68,-001.19,+003.85,+003.70,+001.16,-000.12,+009.83,-0000.0,+0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*55
+ 107.11 $SIMU1,00048,0000107609,0,00,+00.000000,+000.000000,+00000.0,+0890.30,+0367.29,-0236.57,+028.76,+012.78,-006.69,-001.19,+003.85,+003.70,+001.19,-000.09,+009.81,-0000.0,+0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*5C
+ 107.11 $SIMU1,00049,0000107709,0,00,+00.000000,+000.000000,+00000.0,+0893.18,+0368.57,-0237.24,+028.82,+012.81,-006.71,-001.20,+003.86,+003.71,+001.15,-000.09,+009.85,-0000.0,+0000.0,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*53
+ 107.11 $SIMU1,00050,0000107809,0,00,+00.000000,+000.000000,+00000.0,+0896.06,+0369.85,-0237.91,+028.89,+012.85,-006.72,-001.20,+003.86,+003.71,+001.15,-000.10,+009.82,-0000.0,+0000.1,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*5D
+ 107.61 $SIMU1,00051,0000107909,0,00,+00.000000,+000.000000,+00000.0,+0898.97,+0371.14,-0238.58,+028.95,+012.88,-006.73,-001.20,+003.87,+003.72,+001.15,-000.11,+009.85,-0000.1,+0000.1,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*54
+ 107.61 $SIMU1,00052,0000108009,0,00,+00.000000,+000.000000,+00000.0,+0901.87,+0372.43,-0239.26,+029.02,+012.91,-006.75,-001.20,+003.87,+003.72,+001.17,-000.13,+009.85,-0000.0,+0000.0,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*58
+ 107.61 $SIMU1,00053,0000108109,0,00,+00.000000,+000.000000,+00000.0,+0904.77,+0373.72,-0239.93,+029.08,+012.94,-006.76,-001.20,+003.88,+003.73,+001.18,-000.11,+009.82,-0000.0,+0000.0,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*57
+ 107.61 $SIMU1,00054,0000108209,0,00,+00.000000,+000.000000,+00000.0,+0907.69,+0375.02,-0240.61,+029.15,+012.97,-006.77,-001.20,+003.88,+003.73,+001.16,-000.10,+009.87,-0000.0,+0000.1,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*58
+ 107.61 $SIMU1,00055,0000108309,0,00,+00.000000,+000.000000,+00000.0,+0910.61,+0376.32,-0241.29,+029.21,+013.00,-006.79,-001.20,+003.89,+003.73,+001.17,-000.11,+009.84,+0000.0,+0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*59
+ 108.12 $SIMU1,00056,0000108409,0,00,+00.000000,+000.000000,+00000.0,+0913.53,+0377.62,-0241.97,+029.28,+013.04,-006.80,-001.21,+003.89,+003.74,+001.13,-000.11,+009.87,-0000.0,+0000.0,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*53
+ 108.12 $SIMU1,00057,0000108510,0,00,+00.000000,+000.000000,+00000.0,+0916.47,+0378.93,-0242.65,+029.34,+013.07,-006.81,-001.20,+003.90,+003.74,+001.15,-000.09,+009.82,+0000.0,+0000.0,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*5E
+ 108.12 $SIMU1,00058,0000108610,0,00,+00.000000,+000.000000,+00000.0,+0919.41,+0380.24,-0243.33,+029.41,+013.10,-006.83,-001.21,+003.90,+003.75,+001.16,-000.10,+009.84,-0000.0,+0000.1,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*5F
+ 108.12 $SIMU1,00059,0000108710,0,00,+00.000000,+000.000000,+00000.0,+0922.35,+0381.55,-0244.02,+029.48,+013.13,-006.84,-001.21,+003.91,+003.75,+001.17,-000.11,+009.85,-0000.0,+0000.1,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*5B
+ 108.12 $SIMU1,00060,0000108810,0,00,+00.000000,+000.000000,+00000.0,+0925.31,+0382.87,-0244.70,+029.54,+013.16,-006.85,-001.21,+003.91,+003.76,+001.14,-000.10,+009.82,-0000.0,+0000.1,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*5B
+ 108.63 $SIMU1,00061,0000108910,0,00,+00.000000,+000.000000,+00000.0,+0928.27,+0384.19,-0245.39,+029.61,+013.19,-006.87,-001.21,+003.92,+003.76,+001.16,-000.11,+009.83,-0000.0,+0000.1,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*57
+ 108.63 $SIMU1,00062,0000109010,0,00,+00.000000,+000.000000,+00000.0,+0931.23,+0385.51,-0246.08,+029.68,+013.23,-006.88,-001.21,+003.92,+003.76,+001.18,-000.11,+009.83,-0000.0,+0000.0,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*5C
+ 108.63 $SIMU1,00063,0000109110,0,00,+00.000000,+000.000000,+00000.0,+0934.21,+0386.83,-0246.77,+029.74,+013.26,-006.90,-001.21,+003.93,+003.77,+001.16,-000.11,+009.85,-0000.0,+0000.1,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*56
+ 108.63 $SIMU1,00064,0000109210,0,00,+00.000000,+000.000000,+00000.0,+0937.19,+0388.16,-0247.46,+029.81,+013.29,-006.91,-001.21,+003.93,+003.77,+001.17,-000.12,+009.82,+0000.0,+0000.1,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*5D
+ 108.63 $SIMU1,00065,0000109310,0,00,+00.000000,+000.000000,+00000.0,+0940.17,+0389.49,-0248.15,+029.88,+013.32,-006.92,-001.21,+003.94,+003.77,+001.17,-000.11,+009.83,-0000.0,+0000.0,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*53
+ 109.13 $SIMU1,00066,0000109410,0,00,+00.000000,+000.000000,+00000.0,+0943.17,+0390.83,-0248.84,+029.94,+013.35,-006.94,-001.22,+003.94,+003.78,+001.17,-000.10,+009.82,-0000.0,+0000.1,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*53
+ 109.13 $SIMU1,00067,0000109510,0,00,+00.000000,+000.000000,+00000.0,+0946.17,+0392.17,-0249.54,+030.01,+013.39,-006.95,-001.22,+003.94,+003.78,+001.16,-000.12,+009.83,+0000.0,+0000.0,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*58
+ 109.13 $SIMU1,00068,0000109611,0,00,+00.000000,+000.000000,+00000.0,+0949.17,+0393.51,-0250.23,+030.08,+013.42,-006.97,-001.22,+003.95,+003.78,+001.17,-000.10,+009.83,-0000.0,+0000.1,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*53
+ 109.13 $SIMU1,00069,0000109711,0,00,+00.000000,+000.000000,+00000.0,+0952.19,+0394.85,-0250.93,+030.14,+013.45,-006.98,-001.22,+003.96,+003.79,+001.19,-000.13,+009.84,+0000.0,+0000.1,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*58
+ 109.13 $SIMU1,00070,0000109811,0,00,+00.000000,+000.000000,+00000.0,+0955.21,+0396.20,-0251.63,+030.21,+013.48,-007.00,-001.22,+003.96,+003.79,+001.13,-000.09,+009.84,-0000.0,+0000.1,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*5C
+ 109.64 $SIMU1,00071,0000109911,0,00,+00.000000,+000.000000,+00000.0,+0958.23,+0397.55,-0252.33,+030.28,+013.51,-007.01,-001.22,+003.97,+003.79,+001.17,-000.12,+009.83,-0000.0,+0000.0,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*5F
+ 109.64 $SIMU1,00072,0000110011,0,00,+00.000000,+000.000000,+00000.0,+0961.27,+0398.90,-0253.04,+030.34,+013.54,-007.03,-001.22,+003.97,+003.80,+001.16,-000.11,+009.82,-0000.0,+0000.0,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*5E
+ 109.64 $SIMU1,00073,0000110111,0,00,+00.000000,+000.000000,+00000.0,+0964.31,+0400.26,-0253.74,+030.41,+013.58,-007.04,-001.22,+003.98,+003.80,+001.17,-000.11,+009.83,-0000.0,+0000.1,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*57
+ 109.64 $SIMU1,00074,0000110211,0,00,+00.000000,+000.000000,+00000.0,+0967.36,+0401.62,-0254.45,+030.48,+013.61,-007.05,-001.22,+003.98,+003.81,+001.16,-000.11,+009.84,-0000.0,+0000.1,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*57
+ 109.64 $SIMU1,00075,0000110311,0,00,+00.000000,+000.000000,+00000.0,+0970.41,+0402.99,-0255.15,+030.55,+013.64,-007.07,-001.22,+003.99,+003.81,+001.17,-000.12,+009.83,-0000.0,+0000.0,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*5C
+ 110.14 $SIMU1,00076,0000110411,0,00,+00.000000,+000.000000,+00000.0,+0973.47,+0404.35,-0255.86,+030.61,+013.67,-007.08,-001.22,+003.99,+003.82,+001.16,-000.11,+009.83,-0000.0,+0000.0,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*5D
+ 110.14 $SIMU1,00077,0000110511,0,00,+00.000000,+000.000000,+00000.0,+0976.54,+0405.72,-0256.57,+030.68,+013.70,-007.09,-001.22,+004.00,+003.82,+001.16,-000.12,+009.84,-0000.0,+0000.1,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*5A
+ 110.14 $SIMU1,00078,0000110612,0,00,+00.000000,+000.000000,+00000.0,+0979.62,+0407.10,-0257.28,+030.75,+013.74,-007.11,-001.22,+004.00,+003.82,+001.17,-000.11,+009.83,-0000.0,+0000.1,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*55
+ 110.14 $SIMU1,00079,0000110712,0,00,+00.000000,+000.000000,+00000.0,+0982.70,+0408.47,-0257.99,+030.82,+013.77,-007.12,-001.23,+004.01,+003.83,+001.17,-000.10,+009.83,-0000.0,+0000.1,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*5D
+ 110.14 $SIMU1,00080,0000110812,0,00,+00.000000,+000.000000,+00000.0,+0985.78,+0409.85,-0258.71,+030.88,+013.80,-007.14,-001.23,+004.01,+003.83,+001.15,-000.11,+009.83,-0000.0,+0000.0,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*5B
+ 110.64 $SIMU1,00081,0000110912,0,00,+00.000000,+000.000000,+00000.0,+0988.88,+0411.23,-0259.42,+030.95,+013.83,-007.15,-001.23,+004.02,+003.84,+001.17,-000.12,+009.84,-0000.0,+0000.1,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*51
+ 110.64 $SIMU1,00082,0000111012,0,00,+00.000000,+000.000000,+00000.0,+0991.98,+0412.62,-0260.14,+031.02,+013.87,-007.16,-001.23,+004.02,+003.84,+001.16,-000.10,+009.81,-0000.0,+0000.0,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*53
+ 110.64 $SIMU1,00083,0000111112,0,00,+00.000000,+000.000000,+00000.0,+0995.09,+0414.01,-0260.86,+031.09,+013.90,-007.18,-001.23,+004.02,+003.85,+001.17,-000.10,+009.83,-0000.0,+0000.0,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*56
+ 110.64 $SIMU1,00084,0000111212,0,00,+00.000000,+000.000000,+00000.0,+0998.20,+0415.40,-0261.57,+031.15,+013.93,-007.19,-001.23,+004.03,+003.85,+001.16,-000.10,+009.83,-0000.0,+0000.0,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*52
+ 110.64 $SIMU1,00085,0000111312,0,00,+00.000000,+000.000000,+00000.0,+1001.32,+0416.80,-0262.30,+031.22,+013.96,-007.21,-001.23,+004.03,+003.85,+001.17,-000.11,+009.82,-0000.0,+0000.0,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*5E
+ 111.15 $SIMU1,00086,0000111412,0,00,+00.000000,+000.000000,+00000.0,+1004.45,+0418.20,-0263.02,+031.29,+014.00,-007.22,-001.24,+004.04,+003.86,+001.13,-000.09,+009.85,-0000.0,+0000.0,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*52
+ 111.15 $SIMU1,00087,0000111512,0,00,+00.000000,+000.000000,+00000.0,+1007.58,+0419.60,-0263.74,+031.36,+014.03,-007.24,-001.24,+004.04,+003.86,+001.19,-000.12,+009.85,-0000.0,+0000.0,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*52
+ 111.15 $SIMU1,00088,0000111613,0,00,+00.000000,+000.000000,+00000.0,+1010.73,+0421.01,-0264.47,+031.43,+014.06,-007.25,-001.24,+004.05,+003.87,+001.15,-000.12,+009.83,-0000.0,+0000.1,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*57
+ 111.15 $SIMU1,00089,0000111713,0,00,+00.000000,+000.000000,+00000.0,+1013.87,+0422.41,-0265.19,+031.49,+014.09,-007.26,-001.24,+004.05,+003.87,+001.17,-000.12,+009.84,-0000.0,+0000.0,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*51
+ 111.15 $SIMU1,00090,0000111813,0,00,+00.000000,+000.000000,+00000.0,+1017.03,+0423.83,-0265.92,+031.56,+014.13,-007.28,-001.24,+004.06,+003.88,+001.14,-000.09,+009.86,-0000.0,+0000.1,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*5E
+ 111.65 $SIMU1,00091,0000111913,0,00,+00.000000,+000.000000,+00000.0,+1020.19,+0425.24,-0266.65,+031.63,+014.16,-007.29,-001.24,+004.06,+003.88,+001.16,-000.10,+009.84,-0000.0,+0000.1,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*5B
+ 111.65 $SIMU1,00092,0000112013,0,00,+00.000000,+000.000000,+00000.0,+1023.36,+0426.66,-0267.38,+031.70,+014.19,-007.31,-001.24,+004.07,+003.88,+001.15,-000.10,+009.85,-0000.0,+0000.0,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*56
+ 111.65 $SIMU1,00093,0000112113,0,00,+00.000000,+000.000000,+00000.0,+1026.54,+0428.08,-0268.11,+031.77,+014.23,-007.32,-001.25,+004.07,+003.89,+001.17,-000.10,+009.84,-0000.0,+0000.1,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*5A
+ 111.65 $SIMU1,00094,0000112213,0,00,+00.000000,+000.000000,+00000.0,+1029.72,+0429.51,-0268.85,+031.84,+014.26,-007.33,-001.25,+004.08,+003.89,+001.19,-000.14,+009.83,-0000.0,+0000.0,+0000.0,071.9,+020.8,097.9,IDLE____,00C2*5F
+ 111.65 $SIMU1,00095,0000112313,0,00,+00.000000,+000.000000,+00000.0,+1032.92,+0430.94,-0269.58,+031.91,+014.29,-007.35,-001.25,+004.08,+003.90,+001.16,-000.10,+009.83,-0000.0,+0000.1,+0000.1,071.9,+020.8,097.9,IDLE____,00C2*55
+ 112.15 $SIMU1,00096,0000112413,0,00,+00.000000,+000.000000,+00000.0,+1036.11,+0432.37,-0270.32,+031.97,+014.33,-007.36,-001.25,+004.09,+003.90,+001.15,-000.12,+009.86,-0000.0,+0000.1,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*5A
+ 112.15 $SIMU1,00097,0000112513,0,00,+00.000000,+000.000000,+00000.0,+1039.32,+0433.81,-0271.06,+032.04,+014.36,-007.38,-001.25,+004.09,+003.91,+001.17,-000.11,+009.84,-0000.0,+0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*5F
+ 112.15 $SIMU1,00098,0000112614,0,00,+00.000000,+000.000000,+00000.0,+1042.53,+0435.25,-0271.79,+032.11,+014.39,-007.39,-001.25,+004.10,+003.91,+001.15,-000.10,+009.83,-0000.0,+0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*59
+ 112.15 $SIMU1,00099,0000112714,0,00,+00.000000,+000.000000,+00000.0,+1045.74,+0436.69,-0272.53,+032.18,+014.43,-007.41,-001.26,+004.11,+003.92,+001.16,-000.10,+009.84,-0000.0,+0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*55
+ 112.15 $SIMU1,00100,0000112814,0,00,+00.000000,+000.000000,+00000.0,+1048.97,+0438.13,-0273.28,+032.25,+014.46,-007.42,-001.25,+004.11,+003.92,+001.22,-000.12,+009.79,+0000.0,+0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*5F
+ 112.66 $SIMU1,00101,0000112914,0,00,+00.000000,+000.000000,+00000.0,+1052.20,+0439.58,-0274.02,+032.32,+014.49,-007.43,-001.25,+004.12,+003.93,+001.12,-000.08,+009.84,+0000.0,+0000.1,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*59
+ 112.66 $SIMU1,00102,0000113014,0,00,+00.000000,+000.000000,+00000.0,+1055.44,+0441.04,-0274.76,+032.39,+014.53,-007.45,-001.25,+004.12,+003.93,+001.18,-000.14,+009.85,-0000.0,+0000.1,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*55
+ 112.66 $SIMU1,00103,0000113114,0,00,+00.000000,+000.000000,+00000.0,+1058.68,+0442.49,-0275.51,+032.46,+014.56,-007.46,-001.25,+004.13,+003.94,+001.13,-000.10,+009.84,+0000.0,+0000.1,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*59
+ 112.66 $SIMU1,00104,0000113214,0,00,+00.000000,+000.000000,+00000.0,+1061.93,+0443.95,-0276.26,+032.53,+014.59,-007.48,-001.25,+004.14,+003.94,+001.18,-000.14,+009.82,-0000.0,+0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*5D
+ 112.66 $SIMU1,00105,0000113314,0,00,+00.000000,+000.000000,+00000.0,+1065.19,+0445.41,-0277.01,+032.60,+014.63,-007.49,-001.25,+004.14,+003.94,+001.17,-000.11,+009.82,-0000.0,+0000.1,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*52
+ 113.18 $SIMU1,00106,0000113414,0,00,+00.000000,+000.000000,+00000.0,+1068.46,+0446.88,-0277.76,+032.67,+014.66,-007.50,-001.25,+004.15,+003.95,+001.14,-000.12,+009.85,+0000.0,+0000.1,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*5D
+ 113.18 $SIMU1,00107,0000113514,0,00,+00.000000,+000.000000,+00000.0,+1071.73,+0448.35,-0278.51,+032.74,+014.69,-007.52,-001.26,+004.15,+003.95,+001.15,-000.10,+009.85,-0000.0,+0000.0,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*58
+ 113.18 $SIMU1,00108,0000113614,0,00,+00.000000,+000.000000,+00000.0,+1075.01,+0449.82,-0279.26,+032.81,+014.73,-007.53,-001.26,+004.16,+003.96,+001.17,-000.10,+009.82,+0000.0,+0000.0,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*5A
+ 113.18 $SIMU1,00109,0000113715,0,00,+00.000000,+000.000000,+00000.0,+1078.30,+0451.29,-0280.02,+032.88,+014.76,-007.55,-001.26,+004.16,+003.96,+001.15,-000.12,+009.84,-0000.0,+0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*57
+ 113.18 $SIMU1,00110,0000113815,0,00,+00.000000,+000.000000,+00000.0,+1081.59,+0452.77,-0280.77,+032.95,+014.80,-007.56,-001.26,+004.17,+003.97,+001.17,-000.11,+009.86,-0000.0,+0000.1,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*57
+ 113.18 $SIMU1,00111,0000113915,0,00,+00.000000,+000.000000,+00000.0,+1084.90,+0454.26,-0281.53,+033.02,+014.83,-007.58,-001.26,+004.17,+003.97,+001.17,-000.11,+009.84,-0000.1,+0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*52
+ 113.69 $SIMU1,00112,0000114015,0,00,+00.000000,+000.000000,+00000.0,+1088.20,+0455.74,-0282.29,+033.09,+014.86,-007.59,-001.27,+004.17,+003.98,+001.16,-000.11,+009.84,-0000.0,+0000.0,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*50
+ 113.69 $SIMU1,00113,0000114115,0,00,+00.000000,+000.000000,+00000.0,+1091.52,+0457.23,-0283.05,+033.16,+014.90,-007.60,-001.27,+004.18,+003.98,+001.16,-000.10,+009.86,-0000.0,+0000.1,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*5C
+ 113.69 $SIMU1,00114,0000114215,0,00,+00.000000,+000.000000,+00000.0,+1094.84,+0458.72,-0283.81,+033.23,+014.93,-007.62,-001.27,+004.18,+003.99,+001.16,-000.11,+009.83,-0000.0,+0000.0,+0000.1,071.8,+020.8,097.9,IDLE____,00C2*52
+ 113.69 $SIMU1,00115,0000114315,0,00,+00.000000,+000.000000,+00000.0,+1098.17,+0460.22,-0284.57,+033.30,+014.96,-007.63,-001.28,+004.18,+003.99,+001.16,-000.11,+009.82,-0000.1,-0000.0,+0000.0,071.8,+020.8,097.9,IDLE____,00C2*58
+ 113.69 $SIMU1,00116,0000114415,0,00,+00.000000,+000.000000,+00000.0,+1101.51,+0461.72,-0285.34,+033.37,+015.00,-007.64,-001.29,+004.16,+003.99,+001.16,-000.10,+009.86,-0000.2,-0000.3,+0000.1,071.6,+020.8,097.9,IDLE____,00C2*54
+ 114.20 $SIMU1,00117,0000114515,0,00,+00.000000,+000.000000,+00000.0,+1104.86,+0463.22,-0286.11,+033.44,+015.03,-007.66,-001.30,+004.14,+004.00,+001.17,-000.11,+009.83,-0000.1,+0000.1,+0000.0,071.6,+020.8,097.9,IDLE____,00C2*53
+ 114.20 $SIMU1,00118,0000114615,0,00,+00.000000,+000.000000,+00000.0,+1108.21,+0464.73,-0286.87,+033.51,+015.07,-007.67,-001.30,+004.18,+004.00,+001.17,-000.12,+009.82,+0000.1,+0000.8,+0000.0,071.6,+020.8,097.9,IDLE____,00C2*52
+ 114.20 
+ 114.20 ================================================================
+ 114.20   ECO        estado IDLE                       t =      114.716 s
+ 114.20   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 114.20 ----------------------------------------------------------------
+ 114.20   IMU        OK, calibrada
+ 114.20     Aceleracion   x          1.15   y         -0.12   z          9.86   m/s2
+ 114.20     Giro          x         -0.16   y         -0.16   z         -1.47   deg/s
+ 114.20     Orientacion   roll      -1.37   pitch      4.21   yaw        3.54   deg
+ 114.20     Posicion      x       1111.57   y        466.24   z       -287.64   m
+ 114.20     Velocidad     x         33.59   y         15.10   z         -7.69   m/s
+ 114.20   GPS        sin fix, 0 satelites
+ 114.20     Posicion      lat N/D   lon N/D   alt N/D m
+ 114.20     Ultima NMEA   hace 733 ms   UTC 00:01:32
+ 114.20   Ambiente
+ 114.20     Luz                71.6 %      OK
+ 114.20     Temperatura        20.8 C      OK
+ 114.20     Humedad            97.9 %      OK
+ 114.20 ----------------------------------------------------------------
+ 114.20   Ahorro ECO ACTIVO desde hace 0 s (entra tras 10 s quieto)
+ 114.20     CPU           solo WFI (Stop bloqueado)   C1STOPF 0   en Stop 0.0 %
+ 114.20     GPS           activo, ultima posicion N/D
+ 114.20     IMU           6 ejes a 50 Hz
+ 114.20     LDR           siempre alimentado
+ 114.20 ================================================================
+ 124.34 
+ 124.34 ================================================================
+ 124.34   ECO        estado IDLE                       t =      124.725 s
+ 124.34   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 124.34 ----------------------------------------------------------------
+ 124.34   IMU        OK, calibrada
+ 124.34     Aceleracion   x          1.17   y         -0.11   z          9.86   m/s2
+ 124.34     Giro          x         -0.02   y          0.06   z          0.02   deg/s
+ 124.34     Orientacion   roll      -1.51   pitch      4.72   yaw        3.95   deg
+ 124.34     Posicion      x       1484.57   y        635.12   z       -372.11   m
+ 124.34     Velocidad     x         41.10   y         18.73   z         -9.22   m/s
+ 124.34   GPS        sin fix, 0 satelites
+ 124.34     Posicion      lat N/D   lon N/D   alt N/D m
+ 124.34     Ultima NMEA   hace 751 ms   UTC 00:01:42
+ 124.34   Ambiente
+ 124.34     Luz                70.6 %      OK
+ 124.34     Temperatura        20.8 C      OK
+ 124.34     Humedad            97.8 %      OK
+ 124.34 ----------------------------------------------------------------
+ 124.34   Ahorro ECO ACTIVO desde hace 10 s (entra tras 10 s quieto)
+ 124.34     CPU           solo WFI (Stop bloqueado)   C1STOPF 0   en Stop 0.0 %
+ 124.34     GPS           activo, ultima posicion N/D
+ 124.34     IMU           6 ejes a 50 Hz
+ 124.34     LDR           alimentado solo al leer
+ 124.34 ================================================================
+ 124.34 
+ 124.34 ================================================================
+ 124.34   ECO        estado IDLE                       t =      124.926 s
+ 124.34   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 124.34 ----------------------------------------------------------------
+ 124.34   IMU        OK, calibrada
+ 124.34     Aceleracion   x          1.15   y         -0.11   z          9.82   m/s2
+ 124.34     Giro          x         -0.01   y          0.04   z          0.04   deg/s
+ 124.34     Orientacion   roll      -1.51   pitch      4.73   yaw        3.95   deg
+ 124.34     Posicion      x       1489.51   y        637.37   z       -373.22   m
+ 124.34     Velocidad     x         41.19   y         18.77   z         -9.24   m/s
+ 124.34   GPS        sin fix, 0 satelites
+ 124.34     Posicion      lat N/D   lon N/D   alt N/D m
+ 124.34     Ultima NMEA   hace 952 ms   UTC 00:01:42
+ 124.34   Ambiente
+ 124.34     Luz                70.6 %      OK
+ 124.34     Temperatura        20.8 C      OK
+ 124.34     Humedad            97.8 %      OK
+ 124.34 ----------------------------------------------------------------
+ 124.34   Ahorro ECO ESTACIONARIO desde hace 0 s (entra tras 10 s quieto)
+ 124.34     CPU           solo WFI (Stop bloqueado)   C1STOPF 0   en Stop 0.0 %
+ 124.34     GPS           activo, ultima posicion N/D
+ 124.34     IMU           6 ejes a 50 Hz
+ 124.34     LDR           alimentado solo al leer
+ 124.34 ================================================================
+ 134.51 
+ 134.51 ================================================================
+ 134.51   ECO        estado IDLE                       t =      134.935 s
+ 134.51   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 134.51 ----------------------------------------------------------------
+ 134.51   IMU        OK, calibrada
+ 134.51     Aceleracion   x          1.19   y         -0.11   z          9.86   m/s2
+ 134.51     Giro          x          0.00   y          0.00   z          0.00   deg/s
+ 134.51     Orientacion   roll      -1.51   pitch      4.73   yaw        3.95   deg
+ 134.51     Posicion      x       1489.51   y        637.37   z       -373.22   m
+ 134.51     Velocidad     x         41.19   y         18.77   z         -9.24   m/s
+ 134.51   GPS        sin fix, 0 satelites
+ 134.51     Posicion      lat N/D   lon N/D   alt N/D m
+ 134.51     Ultima NMEA   hace 9929 ms   UTC 00:01:43
+ 134.51   Ambiente
+ 134.51     Luz                71.0 %      OK
+ 134.51     Temperatura        20.8 C      OK
+ 134.51     Humedad            97.8 %      OK
+ 134.51 ----------------------------------------------------------------
+ 134.51   Ahorro ECO ESTACIONARIO desde hace 10 s (entra tras 10 s quieto)
+ 134.51     CPU           Stop1 permitido   C1STOPF 1   en Stop 77.2 %
+ 134.51     GPS           standby, ultima posicion N/D
+ 134.51     IMU           acelerometro a 10 Hz, giroscopio en standby
+ 134.51     LDR           alimentado solo al leer
+ 134.51 ================================================================
+ 144.68 
+ 144.68 ================================================================
+ 144.68   ECO        estado IDLE                       t =      144.945 s
+ 144.68   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 144.68 ----------------------------------------------------------------
+ 144.68   IMU        OK, calibrada
+ 144.68     Aceleracion   x          1.18   y         -0.12   z          9.91   m/s2
+ 144.68     Giro          x          0.00   y          0.00   z          0.00   deg/s
+ 144.68     Orientacion   roll      -1.51   pitch      4.73   yaw        3.95   deg
+ 144.68     Posicion      x       1489.51   y        637.37   z       -373.22   m
+ 144.68     Velocidad     x         41.19   y         18.77   z         -9.24   m/s
+ 144.68   GPS        sin fix, 0 satelites
+ 144.68     Posicion      lat N/D   lon N/D   alt N/D m
+ 144.68     Ultima NMEA   hace 19939 ms   UTC 00:01:43
+ 144.68   Ambiente
+ 144.68     Luz                71.0 %      OK
+ 144.68     Temperatura        20.8 C      OK
+ 144.68     Humedad            97.7 %      OK
+ 144.68 ----------------------------------------------------------------
+ 144.68   Ahorro ECO ESTACIONARIO desde hace 20 s (entra tras 10 s quieto)
+ 144.68     CPU           Stop1 permitido   C1STOPF 1   en Stop 96.5 %
+ 144.68     GPS           standby, ultima posicion N/D
+ 144.68     IMU           acelerometro a 10 Hz, giroscopio en standby
+ 144.68     LDR           alimentado solo al leer
+ 144.68 ================================================================
+ 154.36 
+ 154.36 ================================================================
+ 154.36   ECO        estado IDLE                       t =      154.955 s
+ 154.36   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 154.36 ----------------------------------------------------------------
+ 154.36   IMU        OK, calibrada
+ 154.36     Aceleracion   x          1.17   y         -0.12   z          9.88   m/s2
+ 154.36     Giro          x          0.00   y          0.00   z          0.00   deg/s
+ 154.36     Orientacion   roll      -1.51   pitch      4.73   yaw        3.95   deg
+ 154.36     Posicion      x       1489.51   y        637.37   z       -373.22   m
+ 154.36     Velocidad     x         41.19   y         18.77   z         -9.24   m/s
+ 154.36   GPS        sin fix, 0 satelites
+ 154.36     Posicion      lat N/D   lon N/D   alt N/D m
+ 154.36     Ultima NMEA   hace 29949 ms   UTC 00:01:43
+ 154.36   Ambiente
+ 154.36     Luz                71.0 %      OK
+ 154.36     Temperatura        20.8 C      OK
+ 154.36     Humedad            97.7 %      OK
+ 154.36 ----------------------------------------------------------------
+ 154.36   Ahorro ECO ESTACIONARIO desde hace 30 s (entra tras 10 s quieto)
+ 154.36     CPU           Stop1 permitido   C1STOPF 1   en Stop 96.6 %
+ 154.36     GPS           standby, ultima posicion N/D
+ 154.36     IMU           acelerometro a 10 Hz, giroscopio en standby
+ 154.36     LDR           alimentado solo al leer
+ 154.36 ================================================================
+ 164.50 
+ 164.50 ================================================================
+ 164.50   ECO        estado IDLE                       t =      164.965 s
+ 164.50   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 164.50 ----------------------------------------------------------------
+ 164.50   IMU        OK, calibrada
+ 164.50     Aceleracion   x          1.09   y         -0.21   z          9.87   m/s2
+ 164.50     Giro          x          0.00   y          0.00   z          0.00   deg/s
+ 164.50     Orientacion   roll      -1.51   pitch      4.73   yaw        3.95   deg
+ 164.50     Posicion      x       1489.51   y        637.37   z       -373.22   m
+ 164.50     Velocidad     x         41.19   y         18.77   z         -9.24   m/s
+ 164.50   GPS        sin fix, 0 satelites
+ 164.50     Posicion      lat N/D   lon N/D   alt N/D m
+ 164.50     Ultima NMEA   hace 39959 ms   UTC 00:01:43
+ 164.50   Ambiente
+ 164.50     Luz                70.9 %      OK
+ 164.50     Temperatura        20.8 C      OK
+ 164.50     Humedad            97.6 %      OK
+ 164.50 ----------------------------------------------------------------
+ 164.50   Ahorro ECO ESTACIONARIO desde hace 40 s (entra tras 10 s quieto)
+ 164.50     CPU           Stop1 permitido   C1STOPF 1   en Stop 96.5 %
+ 164.50     GPS           standby, ultima posicion N/D
+ 164.50     IMU           acelerometro a 10 Hz, giroscopio en standby
+ 164.50     LDR           alimentado solo al leer
+ 164.50 ================================================================
+ 165.02 
+ 165.02 ================================================================
+ 165.02   ECO        estado IDLE                       t =      165.265 s
+ 165.02   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 165.02 ----------------------------------------------------------------
+ 165.02   IMU        OK, calibrada
+ 165.02     Aceleracion   x         -0.23   y         -1.01   z          9.79   m/s2
+ 165.02     Giro          x          0.00   y          0.00   z          0.00   deg/s
+ 165.02     Orientacion   roll      -1.51   pitch      4.73   yaw        3.95   deg
+ 165.02     Posicion      x       1489.51   y        637.37   z       -373.22   m
+ 165.02     Velocidad     x         41.19   y         18.77   z         -9.24   m/s
+ 165.02   GPS        sin fix, 0 satelites
+ 165.02     Posicion      lat N/D   lon N/D   alt N/D m
+ 165.02     Ultima NMEA   hace 40259 ms   UTC 00:01:43
+ 165.02   Ambiente
+ 165.02     Luz                72.0 %      OK
+ 165.02     Temperatura        20.8 C      OK
+ 165.02     Humedad            97.6 %      OK
+ 165.02 ----------------------------------------------------------------
+ 165.02   Ahorro ECO ACTIVO desde hace 0 s (entra tras 10 s quieto)
+ 165.02     CPU           solo WFI (Stop bloqueado)   C1STOPF 1   en Stop 57.3 %
+ 165.02     GPS           standby, ultima posicion N/D
+ 165.02     IMU           acelerometro a 10 Hz, giroscopio en standby
+ 165.02     LDR           alimentado solo al leer
+ 165.02 ================================================================
+ 174.70 
+ 174.70 ================================================================
+ 174.70   ECO        estado FLYING                     t =      175.275 s
+ 174.70   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 174.70 ----------------------------------------------------------------
+ 174.70   IMU        OK, calibrada
+ 174.70     Aceleracion   x          0.37   y          3.39   z          7.16   m/s2
+ 174.70     Giro          x         81.81   y       -102.98   z       -172.68   deg/s
+ 174.70     Orientacion   roll     -16.86   pitch     13.53   yaw       -8.30   deg
+ 174.70     Posicion      x       1908.71   y        807.44   z       -495.70   m
+ 174.70     Velocidad     x         48.40   y         29.72   z        -16.48   m/s
+ 174.70   GPS        sin fix, 0 satelites
+ 174.70     Posicion      lat N/D   lon N/D   alt N/D m
+ 174.70     Ultima NMEA   hace 292 ms   UTC 23:59:50
+ 174.70   Ambiente
+ 174.70     Luz                78.0 %      OK
+ 174.70     Temperatura        20.8 C      OK
+ 174.70     Humedad            97.8 %      OK
+ 174.70 ----------------------------------------------------------------
+ 174.70   Ahorro ECO ACTIVO desde hace 10 s (entra tras 10 s quieto)
+ 174.70     CPU           solo WFI (Stop bloqueado)   C1STOPF 0   en Stop 0.0 %
+ 174.70     GPS           activo, ultima posicion N/D
+ 174.70     IMU           6 ejes a 50 Hz
+ 174.70     LDR           alimentado solo al leer
+ 174.70 ================================================================
+ 184.86 
+ 184.86 ================================================================
+ 184.86   ECO        estado FLYING                     t =      185.284 s
+ 184.86   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 184.86 ----------------------------------------------------------------
+ 184.86   IMU        OK, calibrada
+ 184.86     Aceleracion   x         -2.66   y          0.31   z          9.43   m/s2
+ 184.86     Giro          x         52.48   y        -36.77   z        -32.05   deg/s
+ 184.86     Orientacion   roll      -7.52   pitch     29.79   yaw        3.29   deg
+ 184.86     Posicion      x       2464.25   y       1287.45   z       -710.40   m
+ 184.86     Velocidad     x         62.67   y         65.16   z        -26.13   m/s
+ 184.86   GPS        sin fix, 0 satelites
+ 184.86     Posicion      lat N/D   lon N/D   alt N/D m
+ 184.86     Ultima NMEA   hace 301 ms   UTC 00:00:00
+ 184.86   Ambiente
+ 184.86     Luz                73.5 %      OK
+ 184.86     Temperatura        20.8 C      OK
+ 184.86     Humedad            97.9 %      OK
+ 184.86 ----------------------------------------------------------------
+ 184.86   Ahorro ECO ACTIVO desde hace 20 s (entra tras 10 s quieto)
+ 184.86     CPU           solo WFI (Stop bloqueado)   C1STOPF 0   en Stop 0.0 %
+ 184.86     GPS           activo, ultima posicion N/D
+ 184.86     IMU           6 ejes a 50 Hz
+ 184.86     LDR           alimentado solo al leer
+ 184.86 ================================================================
+ 191.99 
+ 191.99 ================================================================
+ 191.99   TEST       estado IDLE                       t =      192.692 s
+ 191.99   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 191.99 ----------------------------------------------------------------
+ 191.99   IMU        OK, calibrada
+ 191.99     Aceleracion   x          1.15   y         -0.10   z          9.81   m/s2
+ 191.99     Giro          x         -0.01   y          0.04   z          0.01   deg/s
+ 191.99     Orientacion   roll     -22.04   pitch      7.31   yaw       -4.87   deg
+ 191.99     Posicion      x       2966.71   y       1866.64   z       -928.41   m
+ 192.49     Velocidad     x         73.10   y         91.15   z        -32.84   m/s
+ 192.49   GPS        sin fix, 0 satelites
+ 192.49     Posicion      lat N/D   lon N/D   alt N/D m
+ 192.49     Ultima NMEA   hace 701 ms   UTC 00:00:07
+ 192.49   Ambiente
+ 192.49     Luz                68.5 %      OK
+ 192.49     Temperatura        20.8 C      OK
+ 192.49     Humedad            97.9 %      OK
+ 192.49 ----------------------------------------------------------------
+ 192.49   Sistema
+ 192.49     Reinicio      pin, software (0x00000003)
+ 192.49     Watchdog      activo
+ 192.49 ================================================================
+ 194.01 
+ 194.01 ================================================================
+ 194.01   TEST       estado IDLE                       t =      194.694 s
+ 194.01   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 194.01 ----------------------------------------------------------------
+ 194.01   IMU        OK, calibrada
+ 194.01     Aceleracion   x          1.15   y         -0.10   z          9.83   m/s2
+ 194.01     Giro          x         -0.01   y          0.03   z          0.02   deg/s
+ 194.01     Orientacion   roll     -22.04   pitch      7.44   yaw       -4.83   deg
+ 194.01     Posicion      x       3115.94   y       2056.07   z       -995.99   m
+ 194.01     Velocidad     x         76.00   y         98.14   z        -34.70   m/s
+ 194.01   GPS        sin fix, 0 satelites
+ 194.01     Posicion      lat N/D   lon N/D   alt N/D m
+ 194.01     Ultima NMEA   hace 703 ms   UTC 00:00:09
+ 194.51   Ambiente
+ 194.51     Luz                68.6 %      OK
+ 194.51     Temperatura        20.8 C      OK
+ 194.51     Humedad            97.9 %      OK
+ 194.51 ----------------------------------------------------------------
+ 194.51   Sistema
+ 194.51     Reinicio      pin, software (0x00000003)
+ 194.51     Watchdog      activo
+ 194.51 ================================================================
+ 196.03 
+ 196.03 ================================================================
+ 196.03   TEST       estado IDLE                       t =      196.696 s
+ 196.03   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 196.03 ----------------------------------------------------------------
+ 196.03   IMU        OK, calibrada
+ 196.03     Aceleracion   x          1.13   y         -0.07   z          9.86   m/s2
+ 196.03     Giro          x          0.04   y          0.10   z          0.12   deg/s
+ 196.03     Orientacion   roll     -22.05   pitch      7.57   yaw       -4.79   deg
+ 196.03     Posicion      x       3271.03   y       2259.50   z      -1067.32   m
+ 196.03     Velocidad     x         78.95   y        105.13   z        -36.57   m/s
+ 196.03   GPS        sin fix, 0 satelites
+ 196.03     Posicion      lat N/D   lon N/D   alt N/D m
+ 196.03     Ultima NMEA   hace 705 ms   UTC 00:00:11
+ 196.03   Ambiente
+ 196.03     Luz                68.8 %      OK
+ 196.03     Temperatura        20.8 C      OK
+ 196.03     Humedad            97.9 %      OK
+ 196.03 ----------------------------------------------------------------
+ 196.03   Sistema
+ 196.03     Reinicio      pin, software (0x00000003)
+ 196.54     Watchdog      activo
+ 196.54 ================================================================
+ 198.08 
+ 198.08 ================================================================
+ 198.08   TEST       estado IDLE                       t =      198.697 s
+ 198.08   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 198.08 ----------------------------------------------------------------
+ 198.08   IMU        OK, calibrada
+ 198.08     Aceleracion   x          1.15   y         -0.09   z          9.85   m/s2
+ 198.08     Giro          x          0.01   y          0.07   z          0.02   deg/s
+ 198.08     Orientacion   roll     -22.08   pitch      7.71   yaw       -4.76   deg
+ 198.08     Posicion      x       3432.05   y       2476.93   z      -1142.42   m
+ 198.08     Velocidad     x         81.93   y        112.14   z        -38.46   m/s
+ 198.08   GPS        sin fix, 0 satelites
+ 198.08     Posicion      lat N/D   lon N/D   alt N/D m
+ 198.08     Ultima NMEA   hace 707 ms   UTC 00:00:13
+ 198.08   Ambiente
+ 198.08     Luz                68.8 %      OK
+ 198.08     Temperatura        20.8 C      OK
+ 198.08     Humedad            97.9 %      OK
+ 198.08 ----------------------------------------------------------------
+ 198.08   Sistema
+ 198.08     Reinicio      pin, software (0x00000003)
+ 198.08     Watchdog      activo
+ 198.08 ================================================================
+ 200.13 
+ 200.13 ================================================================
+ 200.13   TEST       estado IDLE                       t =      200.699 s
+ 200.13   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 200.13 ----------------------------------------------------------------
+ 200.13   IMU        OK, calibrada
+ 200.13     Aceleracion   x          1.15   y         -0.12   z          9.86   m/s2
+ 200.13     Giro          x          0.01   y          0.07   z          0.04   deg/s
+ 200.13     Orientacion   roll     -22.09   pitch      7.84   yaw       -4.72   deg
+ 200.13     Posicion      x       3599.08   y       2708.40   z      -1221.31   m
+ 200.13     Velocidad     x         84.95   y        119.14   z        -40.37   m/s
+ 200.13   GPS        sin fix, 0 satelites
+ 200.13     Posicion      lat N/D   lon N/D   alt N/D m
+ 200.13     Ultima NMEA   hace 709 ms   UTC 00:00:15
+ 200.13   Ambiente
+ 200.13     Luz                69.0 %      OK
+ 200.13     Temperatura        20.8 C      OK
+ 200.13     Humedad            97.9 %      OK
+ 200.13 ----------------------------------------------------------------
+ 200.13   Sistema
+ 200.13     Reinicio      pin, software (0x00000003)
+ 200.13     Watchdog      activo
+ 200.13 ================================================================
+ 202.17 
+ 202.17 ================================================================
+ 202.17   TEST       estado IDLE                       t =      202.701 s
+ 202.17   Avisos     0x00C2: GPS sin fix, posicion solo inercial, yaw no fiable
+ 202.17 ----------------------------------------------------------------
+ 202.17   IMU        OK, calibrada
+ 202.17     Aceleracion   x          1.16   y         -0.10   z          9.87   m/s2
+ 202.17     Giro          x          0.01   y          0.07   z          0.05   deg/s
+ 202.17     Orientacion   roll     -22.11   pitch      7.98   yaw       -4.69   deg
+ 202.17     Posicion      x       3772.20   y       2953.88   z      -1304.03   m
+ 202.17     Velocidad     x         88.01   y        126.15   z        -42.28   m/s
+ 202.17   GPS        sin fix, 0 satelites
+ 202.17     Posicion      lat N/D   lon N/D   alt N/D m
+ 202.17     Ultima NMEA   hace 711 ms   UTC 00:00:17
+ 202.17   Ambiente
+ 202.17     Luz                68.5 %      OK
+ 202.17     Temperatura        20.8 C      OK
+ 202.17     Humedad            97.9 %      OK
+ 202.17 ----------------------------------------------------------------
+ 202.17   Sistema
+ 202.17     Reinicio      pin, software (0x00000003)
+ 202.17     Watchdog      activo
+ 202.17 ================================================================

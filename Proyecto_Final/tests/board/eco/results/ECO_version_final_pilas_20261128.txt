@@ -1,0 +1,10 @@
+Pilas leidas por SWD (tests/tools/read_stacks.py) con la version final (informes en bloques,
+GPS solo activo/standby), tras recorrer TEST, NORMAL, SIMU y ECO con ESTACIONARIO y despertar.
+
+pila                      tamano   usado   libre  margen
+adquisicion                 2048     504    1544     75 %
+gps                         1536     600     936     61 %
+workqueue del sistema       1024     240     784     77 %
+idle                         256     168      88     34 %
+interrupciones              2112     296    1816     86 %
+main                        3072    1592    1480     48 %

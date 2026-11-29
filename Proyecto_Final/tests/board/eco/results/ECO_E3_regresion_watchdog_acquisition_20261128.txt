@@ -1,0 +1,216 @@
+   2.03 TEST TMS=2004 STATE=IDLE FLAGS=00E2
+   2.03 IMU=OK CAL=pendiente
+   2.03 A=(1.18,-0.04,9.84) m/s2
+   2.03 G=(-2.93,-0.82,-0.47) deg/s
+   2.03 RPY=(N/D,N/D,N/D) deg
+   2.03 XYZ=(N/D,N/D,N/D) m
+   2.03 VXYZ=(N/D,N/D,N/D) m/s
+   2.03 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+   2.03 NMEA edad=330 ms UTC=00:17:48
+   2.03 Luz=45.8 % [OK] Temp=21.0 C HR=95.1 % [OK]
+   2.03 RESET=0x00000003
+   2.03 WDT=ACTIVO
+   4.05 TEST TMS=4006 STATE=IDLE FLAGS=00C2
+   4.05 IMU=OK CAL=lista
+   4.05 A=(1.18,-0.04,9.82) m/s2
+   4.05 G=(-0.00,0.03,-0.00) deg/s
+   4.05 RPY=(0.00,0.01,0.03) deg
+   4.06 XYZ=(-0.01,-0.00,0.00) m
+   4.06 VXYZ=(-0.00,-0.00,-0.00) m/s
+   4.06 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+   4.06 NMEA edad=332 ms UTC=00:17:50
+   4.06 Luz=46.1 % [OK] Temp=21.0 C HR=95.1 % [OK]
+   4.06 RESET=0x00000003
+   4.06 WDT=ACTIVO
+   6.09 TEST TMS=6008 STATE=IDLE FLAGS=00C2
+   6.09 IMU=OK CAL=lista
+   6.09 A=(1.18,-0.05,9.82) m/s2
+   6.09 G=(-0.02,-0.02,0.01) deg/s
+   6.09 RPY=(0.00,0.02,0.06) deg
+   6.09 XYZ=(-0.01,-0.01,-0.00) m
+   6.09 VXYZ=(0.00,-0.01,-0.00) m/s
+   6.09 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+   6.09 NMEA edad=354 ms UTC=00:17:52
+   6.09 Luz=46.0 % [OK] Temp=21.0 C HR=95.1 % [OK]
+   6.09 RESET=0x00000003
+   6.09 WDT=ACTIVO
+   8.12 TEST TMS=8010 STATE=IDLE FLAGS=00C2
+   8.12 IMU=OK CAL=lista
+   8.12 A=(1.17,-0.04,9.82) m/s2
+   8.12 G=(-0.00,0.01,-0.02) deg/s
+   8.12 RPY=(-0.00,0.01,0.09) deg
+   8.12 XYZ=(0.00,-0.02,-0.01) m
+   8.12 VXYZ=(0.01,-0.00,-0.01) m/s
+   8.12 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+   8.12 NMEA edad=336 ms UTC=00:17:54
+   8.12 Luz=45.9 % [OK] Temp=21.0 C HR=95.1 % [OK]
+   8.12 RESET=0x00000003
+   8.12 WDT=ACTIVO
+  10.16 TEST TMS=10012 STATE=IDLE FLAGS=00C2
+  10.16 IMU=OK CAL=lista
+  10.16 A=(1.18,-0.05,9.82) m/s2
+  10.16 G=(-0.00,0.01,0.01) deg/s
+  10.16 RPY=(0.01,0.01,0.12) deg
+  10.16 XYZ=(0.03,-0.03,-0.02) m
+  10.16 VXYZ=(0.02,-0.00,-0.00) m/s
+  10.16 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+  10.16 NMEA edad=358 ms UTC=00:17:56
+  10.16 Luz=45.9 % [OK] Temp=21.0 C HR=95.1 % [OK]
+  10.16 RESET=0x00000003
+  10.16 WDT=ACTIVO
+  13.20 TEST TMS=2004 STATE=IDLE FLAGS=00E2
+  13.20 IMU=OK CAL=pendiente
+  13.20 A=(1.17,-0.04,9.82) m/s2
+  13.20 G=(-2.93,-0.76,-0.43) deg/s
+  13.20 RPY=(N/D,N/D,N/D) deg
+  13.20 XYZ=(N/D,N/D,N/D) m
+  13.20 VXYZ=(N/D,N/D,N/D) m/s
+  13.20 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+  13.20 NMEA edad=340 ms UTC=00:17:59
+  13.20 Luz=46.1 % [OK] Temp=21.0 C HR=95.1 % [OK]
+  13.20 RESET=0x00000003
+  13.20 WDT=ACTIVO
+  15.23 TEST TMS=4006 STATE=IDLE FLAGS=00C2
+  15.23 IMU=OK CAL=lista
+  15.23 A=(1.18,-0.05,9.80) m/s2
+  15.23 G=(0.06,0.01,0.03) deg/s
+  15.23 RPY=(0.02,-0.02,0.03) deg
+  15.23 XYZ=(-0.00,-0.00,0.00) m
+  15.23 VXYZ=(-0.00,-0.00,0.00) m/s
+  15.23 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+  15.23 NMEA edad=363 ms UTC=00:18:01
+  15.23 Luz=45.8 % [OK] Temp=21.0 C HR=95.1 % [OK]
+  15.23 RESET=0x00000003
+  15.23 WDT=ACTIVO
+  17.28 TEST TMS=6008 STATE=IDLE FLAGS=00C2
+  17.28 IMU=OK CAL=lista
+  17.28 A=(1.18,-0.04,9.82) m/s2
+  17.28 G=(-0.02,-0.04,-0.00) deg/s
+  17.28 RPY=(0.03,-0.05,0.07) deg
+  17.28 XYZ=(-0.02,-0.01,0.01) m
+  17.28 VXYZ=(-0.02,-0.01,0.01) m/s
+  17.28 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+  17.28 NMEA edad=346 ms UTC=00:18:03
+  17.28 Luz=45.9 % [OK] Temp=20.9 C HR=95.1 % [OK]
+  17.28 RESET=0x00000003
+  17.28 WDT=ACTIVO
+  18.81 TEST TMS=8010 STATE=IDLE FLAGS=00C2
+  18.81 IMU=OK CAL=lista
+  18.81 A=(1.18,-0.02,9.80) m/s2
+  18.81 G=(-0.00,-0.01,0.03) deg/s
+  18.81 RPY=(0.03,-0.07,0.10) deg
+  18.81 XYZ=(-0.08,-0.03,0.02) m
+  18.81 VXYZ=(-0.04,-0.01,0.01) m/s
+  18.81 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+  18.81 NMEA edad=367 ms UTC=00:18:05
+  18.81 Luz=46.1 % [OK] Temp=21.0 C HR=95.1 % [OK]
+  18.81 RESET=0x00000003
+  18.81 WDT=ACTIVO
+  20.83 TEST TMS=10012 STATE=IDLE FLAGS=00C2
+  20.83 IMU=OK CAL=lista
+  20.83 A=(1.18,-0.03,9.82) m/s2
+  20.83 G=(-0.00,-0.03,0.01) deg/s
+  20.83 RPY=(0.04,-0.09,0.14) deg
+  20.83 XYZ=(-0.19,-0.06,0.05) m
+  20.83 VXYZ=(-0.07,-0.02,0.02) m/s
+  20.83 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+  20.83 NMEA edad=369 ms UTC=00:18:07
+  20.83 Luz=46.2 % [OK] Temp=21.0 C HR=95.1 % [OK]
+  20.83 RESET=0x00000003
+  20.83 WDT=ACTIVO
+  23.90 TEST TMS=2004 STATE=IDLE FLAGS=00E2
+  23.90 IMU=OK CAL=pendiente
+  23.90 A=(1.17,-0.07,9.82) m/s2
+  23.90 G=(-2.93,-0.78,-0.46) deg/s
+  23.90 RPY=(N/D,N/D,N/D) deg
+  23.90 XYZ=(N/D,N/D,N/D) m
+  23.90 VXYZ=(N/D,N/D,N/D) m/s
+  23.90 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+  23.90 NMEA edad=373 ms UTC=00:18:10
+  23.90 Luz=45.8 % [OK] Temp=21.0 C HR=95.1 % [OK]
+  23.90 RESET=0x00000003
+  23.90 WDT=ACTIVO
+  25.94 TEST TMS=4006 STATE=IDLE FLAGS=00C2
+  25.94 IMU=OK CAL=lista
+  25.94 A=(1.17,-0.04,9.82) m/s2
+  25.94 G=(0.01,-0.01,0.03) deg/s
+  25.94 RPY=(0.00,-0.00,0.03) deg
+  25.94 XYZ=(0.00,0.00,-0.01) m
+  25.94 VXYZ=(0.00,0.00,-0.01) m/s
+  25.94 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+  25.94 NMEA edad=374 ms UTC=00:18:12
+  25.94 Luz=46.1 % [OK] Temp=21.0 C HR=95.1 % [OK]
+  25.94 RESET=0x00000003
+  25.94 WDT=ACTIVO
+  27.98 TEST TMS=6008 STATE=IDLE FLAGS=00C2
+  27.98 IMU=OK CAL=lista
+  27.98 A=(1.19,-0.04,9.83) m/s2
+  27.98 G=(0.01,-0.01,0.00) deg/s
+  27.98 RPY=(0.00,-0.01,0.08) deg
+  27.98 XYZ=(-0.01,0.01,-0.03) m
+  27.98 VXYZ=(-0.01,0.00,-0.01) m/s
+  27.98 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+  27.98 NMEA edad=338 ms UTC=00:18:14
+  27.98 Luz=46.0 % [OK] Temp=21.0 C HR=95.1 % [OK]
+  27.98 RESET=0x00000003
+  27.98 WDT=ACTIVO
+  30.02 TEST TMS=8010 STATE=IDLE FLAGS=00C2
+  30.02 IMU=OK CAL=lista
+  30.02 A=(1.17,-0.04,9.82) m/s2
+  30.02 G=(0.01,-0.03,0.03) deg/s
+  30.02 RPY=(0.00,-0.02,0.11) deg
+  30.02 XYZ=(-0.03,0.02,-0.05) m
+  30.02 VXYZ=(-0.01,0.01,-0.01) m/s
+  30.02 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+  30.02 NMEA edad=379 ms UTC=00:18:16
+  30.02 Luz=46.0 % [OK] Temp=21.0 C HR=95.1 % [OK]
+  30.02 RESET=0x00000003
+  30.02 WDT=ACTIVO
+  32.03 TEST TMS=10012 STATE=IDLE FLAGS=00C2
+  32.03 IMU=OK CAL=lista
+  32.03 A=(1.16,-0.04,9.82) m/s2
+  32.03 G=(-0.01,-0.01,-0.01) deg/s
+  32.03 RPY=(0.00,-0.03,0.15) deg
+  32.03 XYZ=(-0.07,0.04,-0.07) m
+  32.03 VXYZ=(-0.02,0.01,-0.01) m/s
+  32.03 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+  32.03 NMEA edad=381 ms UTC=00:18:18
+  32.03 Luz=46.0 % [OK] Temp=21.0 C HR=95.1 % [OK]
+  32.03 RESET=0x00000003
+  32.03 WDT=ACTIVO
+  35.09 TEST TMS=2004 STATE=IDLE FLAGS=00E2
+  35.09 IMU=OK CAL=pendiente
+  35.09 A=(1.17,-0.03,9.83) m/s2
+  35.09 G=(-2.93,-0.81,-0.44) deg/s
+  35.09 RPY=(N/D,N/D,N/D) deg
+  35.09 XYZ=(N/D,N/D,N/D) m
+  35.09 VXYZ=(N/D,N/D,N/D) m/s
+  35.09 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+  35.09 NMEA edad=384 ms UTC=00:18:21
+  35.09 Luz=45.9 % [OK] Temp=21.0 C HR=95.1 % [OK]
+  35.09 RESET=0x00000003
+  35.09 WDT=ACTIVO
+  37.13 TEST TMS=4006 STATE=IDLE FLAGS=00C2
+  37.13 IMU=OK CAL=lista
+  37.13 A=(1.17,-0.04,9.82) m/s2
+  37.13 G=(0.01,-0.01,-0.02) deg/s
+  37.13 RPY=(-0.00,-0.01,0.02) deg
+  37.13 XYZ=(-0.00,0.01,-0.00) m
+  37.13 VXYZ=(-0.00,0.01,-0.00) m/s
+  37.13 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+  37.13 NMEA edad=367 ms UTC=00:18:23
+  37.13 Luz=46.0 % [OK] Temp=21.0 C HR=95.1 % [OK]
+  37.13 RESET=0x00000003
+  37.13 WDT=ACTIVO
+  39.19 TEST TMS=6008 STATE=IDLE FLAGS=00C2
+  39.19 IMU=OK CAL=lista
+  39.19 A=(1.17,-0.05,9.83) m/s2
+  39.19 G=(0.02,-0.03,0.03) deg/s
+  39.19 RPY=(-0.00,-0.02,0.06) deg
+  39.19 XYZ=(-0.01,0.03,-0.01) m
+  39.19 VXYZ=(-0.00,0.01,0.00) m/s
+  39.19 GPS fix=0 SAT=0 lat=N/D lon=N/D alt=N/D m
+  39.19 NMEA edad=388 ms UTC=00:18:25
+  39.19 Luz=46.0 % [OK] Temp=21.0 C HR=95.1 % [OK]
+  39.19 RESET=0x00000003
+  39.19 WDT=ACTIVO

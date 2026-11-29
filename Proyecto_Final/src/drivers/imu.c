@@ -37,6 +37,11 @@
 #define MPU_ACCEL_4G       0x08U /* AFS_SEL = 1 */
 #define MPU_DATA_RDY       0x01U /* INT_ENABLE e INT_STATUS: bit DATA_RDY */
 
+// Valores para reducir el consumo de giroscopio
+#define MPU_GYRO_STANDBY   0x07U
+#define MPU_PWR_OSC_NOTEMP 0x08U
+#define MPU_SMPLRT_10HZ    99U
+
 /* Escalas del datasheet: +-4 g -> 8192 LSB/g; +-500 grados/s -> 65,5 LSB/(grados/s). */
 #define MPU_ACCEL_MPS2_PER_LSB (9.80665f / 8192.0f)
 #define MPU_GYRO_DPS_PER_LSB   (1.0f / 65.5f)
@@ -46,10 +51,12 @@
 
 static const struct device *const imu_bus = DEVICE_DT_GET(DT_NODELABEL(i2c2));
 
-static const struct {
+typedef struct {
     uint8_t reg;
     uint8_t value;
-} initial_config[] = {
+} RegWrite;
+
+static const RegWrite initial_config[] = {
     { MPU_REG_PWR_MGMT_1, MPU_PWR_PLL_NOTEMP },
     { MPU_REG_PWR_MGMT_2, 0x00 },             /* seis ejes activos */
     { MPU_REG_SMPLRT_DIV, MPU_SMPLRT_50HZ },
@@ -59,6 +66,19 @@ static const struct {
     { MPU_REG_INT_PIN_CFG, 0x00 },            /* pin INT: pulso de 50 us activo alto, push-pull */
     { MPU_REG_INT_ENABLE, MPU_DATA_RDY },     /* un pulso por muestra nueva; INT_STATUS lo confirma */
     { MPU_REG_FIFO_EN, 0x00 },                /* sin FIFO */
+};
+
+/* ECO: el reloj deja el giroscopio antes de pararlo, y vuelve a el cuando ya funciona. */
+static const RegWrite low_power_config[] = {
+    { MPU_REG_PWR_MGMT_1, MPU_PWR_OSC_NOTEMP },
+    { MPU_REG_PWR_MGMT_2, MPU_GYRO_STANDBY },
+    { MPU_REG_SMPLRT_DIV, MPU_SMPLRT_10HZ },
+};
+
+static const RegWrite full_power_config[] = {
+    { MPU_REG_PWR_MGMT_2, 0x00 },
+    { MPU_REG_PWR_MGMT_1, MPU_PWR_PLL_NOTEMP },
+    { MPU_REG_SMPLRT_DIV, MPU_SMPLRT_50HZ },
 };
 
 /* Escribe un registro y lo relee para confirmar el valor. */
@@ -74,6 +94,17 @@ static int write_checked(uint8_t reg, uint8_t value)
         ret = -EIO;
     }
     return ret;
+}
+
+static int write_all(const RegWrite *writes, size_t count)
+{
+    for (size_t i = 0; i < count; i++) {
+        const int ret = write_checked(writes[i].reg, writes[i].value);
+        if (ret < 0) {
+            return ret;
+        }
+    }
+    return 0;
 }
 
 int imu_init(void)

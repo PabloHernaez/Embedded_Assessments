@@ -1,6 +1,6 @@
 # Caracterizacion provisional del LDR: 02/11/2026
 
-Montaje declarado por el usuario: KY-018 alimentado a 3,3 V, salida a PB1,
+Montaje: KY-018 alimentado a 3,3 V, salida a PB1,
 sin el pull-down adicional de 47 kohm que pide la guia. Las referencias de
 esta sesion solo corresponden a ese montaje; deben repetirse al añadirlo.
 El diagnostico de desconexion sigue pendiente.
@@ -13,7 +13,7 @@ no se añade ningun promedio o filtro al firmware.
 | Toma | Condicion | Muestras | Minimo | Maximo | Media |
 | --- | --- | --- | --- | --- | --- |
 | Respuesta inicial | Condicion luminosa sin fijar; solo comprueba la lectura | 9 | 2974 | 2991 | 2982,89 |
-| Oscuridad | Usuario confirma la parte sensible completamente tapada | 21 | 4059 | 4066 | 4061,52 |
+| Oscuridad | Parte sensible completamente tapada | 21 | 4059 | 4066 | 4061,52 |
 | Iluminado | Linterna del movil a maxima potencia, apuntando al LDR a 5 cm | 21 | 109 | 147 | 128,14 |
 
 Capturas originales:

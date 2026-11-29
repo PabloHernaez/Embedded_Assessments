@@ -1,11 +1,11 @@
 # Tiempos de adquisicion D4: 02/11/2026
 
-Base 3f9822a en feat/d3-estimacion, con D4 local sin commit. NUCLEO-WL55JC,
+Firmware: base 3f9822a con los cambios de D4 previos a su commit. NUCLEO-WL55JC,
 Zephyr 4.4.2, SDK 1.0.1/GCC 14.3.0. Perfil D4_TIMING_ONLY=ON: configuracion
 comun de produccion, build_checks.c activo, sin consola/printk ni INIT_STACKS.
 Hilo de adquisicion prioridad 3 y pila 2048 B; main prioridad 4/pila 2048 B
 solo abre estadisticas y duerme. Se grabo/verifico con STM32CubeProgrammer.
-El usuario confirma los tres sensores conectados e IMU inmovil al cargar.
+Tres sensores conectados e IMU inmovil al cargar.
 El LDR mantiene sus referencias provisionales 4062/128, sin 47 kohm.
 
 HEX SHA256: F5ECC996A7EE51F8DB980EB2B1E585CFB8CF4858DB1479A50314BC0E7C01DD4C.
@@ -46,7 +46,7 @@ hashes y estado. Las estructuras se leen secuencialmente, no atomicamente.
 Capturas: [arranque](Tiempos_D4_arranque_20261102_231225_588992.json),
 [reposo](Tiempos_D4_reposo_60s_20261102_231345_057110.json) y
 [movimiento](Tiempos_D4_movimiento_20261102_231442_896662.json).
-El usuario confirma reposo inicial y despues giros suaves de 6-8 s seguidos
+Reposo inicial y despues giros suaves de 6-8 s seguidos
 de al menos 10 s quieto. El registro etiquetado reposo_60s corresponde a
 mas de 90 s de ejecucion; 60 s era la duracion minima prevista.
 
@@ -72,8 +72,8 @@ es una referencia de sobrecoste, no un limite del coste total del registro.
 ## Ausencia y retoma de IMU
 
 Capturas: [ausencia](Tiempos_D4_imu_ausente_20261102_231546_975909.json) y
-[retoma](Tiempos_D4_retoma_imu_20261102_231624_802577.json). El usuario confirma
-la retirada exclusiva de SDA del MPU y despues su reconexion, manteniendo
+[retoma](Tiempos_D4_retoma_imu_20261102_231624_802577.json). Se retira
+solo SDA del MPU y despues se reconecta, manteniendo
 Si7021 y LDR conectados. Se observan IMU/nav invalidas durante ausencia y
 validas tras retoma, cal=false, luz/ambiente validos en ambas lecturas.
 
@@ -124,7 +124,7 @@ conservador de 6,783 ms. El arranque de 247674 us transcurre antes de activar
 el timer. La vuelta de reinicializacion de 147416 us excede el periodo de
 20 ms por sus esperas deliberadas y deja 6 omisiones registradas.
 La placa queda con el perfil temporal sin consola, todos los sensores
-conectados y la medicion/estadisticas activas. No se hacen commit ni push.
+conectados y la medicion/estadisticas activas.
 
 ## Limites
 

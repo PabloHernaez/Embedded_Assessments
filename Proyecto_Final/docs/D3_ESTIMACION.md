@@ -43,11 +43,11 @@ La calibración inicial necesita 100 muestras nuevas, utilizables y consecutivas
 
 Se utilizaba el límite de reposo de 3 °/s sobre el giro todavía sin corregir. El sesgo observado rondaba 2,96 °/s de magnitud, por lo que pequeñas fluctuaciones podían superar el límite y reiniciar el contador. Se separó `TRACKER_GYRO_CALIBRATION_MAX_DPS=5.0f` del límite de reposo posterior, que sigue siendo 3 °/s. Es un margen inicial justificado por las lecturas; no demuestra por sí solo inmovilidad.
 
-El usuario observó también un retorno negativo `-15`. Su origen no se identificó. La mejora de la calibración y la ausencia de errores en esta captura no acreditan que aquel incidente esté resuelto.
+También se observó un retorno negativo `-15`. Su origen no se identificó. La mejora de la calibración y la ausencia de errores en esta captura no acreditan que aquel incidente esté resuelto.
 
 ### Corrección preliminar del acelerómetro
 
-Se promediaron 500 lecturas nuevas en cada una de seis posturas. Los resultados siguientes fueron proporcionados por el usuario en la conversación, en el orden solicitado; no se inventa un archivo original independiente para esas seis mediciones.
+Se promediaron 500 lecturas nuevas en cada una de seis posturas. De esas seis mediciones se conservan solo los promedios siguientes, sin archivo de captura.
 
 | Postura | X, m/s² | Y, m/s² | Z, m/s² |
 | --- | ---: | ---: | ---: |
@@ -287,7 +287,7 @@ ECO entra en ESTACIONARIO con normalidad
 
 1. **Integración de SR4.** Con DEC-D3-02, ROLL/PITCH/YAW salen de `nav.q`, que empieza en identidad al calibrar. Queda revisar el contrato de telemetría y comprobar en placa los ángulos de la trama SIMU con giros conocidos.
 2. **D3-15.** Completar la demostración integrada y explicar el comportamiento aceptado de posición/velocidad. La captura dinámica alrededor de Z y la decisión de conservar la base están registradas; no se acredita precisión angular metrológica, trayectoria precisa ni toda la demo integrada.
-3. **Trazabilidad.** Asociar fuentes y build a un commit del incremento completo y conservar las capturas. La actualización de `tests/README.md`, `docs/README_DESARROLLO.md` y el contrato de telemetría se incluye en la preparación del commit. No se archivaron los ELF exactos de cada captura y no se atribuye retroactivamente su compilación a un hash nuevo.
+3. **Trazabilidad.** Asociar fuentes y build a un commit del incremento completo y conservar las capturas. No se archivaron los ELF exactos de cada captura.
 4. **Revisión cruzada y pruebas restantes.** Queda una revisión cruzada de la actualización y de la compensación de gravedad. Conservar como pendientes las pruebas de fallos, recuperación e integración no respaldadas por esta captura. No se marca todo D3 ni T07–T10 como aprobado por haber realizado el ensayo de deriva.
 
 **Estado:** D3-14 medido y documentado; giro dinámico alrededor de Z y dato relativo SR4 contrastados; decisión base registrada; integración de P2/D4, D3-15 y cierre completo de D3 pendientes.

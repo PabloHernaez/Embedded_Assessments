@@ -66,13 +66,7 @@ static unsigned int report_slots(AppMode mode)
 static void apply_eco(EcoState eco)
 {
     gps_set_standby(eco == ECO_STATIONARY);
-
-    // Implementacion de la parte de IMU en stationary
-    if (eco == ECO_STATIONARY) {
-        imu_set_low_power(true);
-    } else {
-        imu_set_low_power(false);
-    }
+    imu_set_low_power(eco == ECO_STATIONARY);
 
     acquisition_set_profile(eco == ECO_STATIONARY ? ACQ_PROFILE_ECO_STILL
                             : eco == ECO_ACTIVE   ? ACQ_PROFILE_ECO

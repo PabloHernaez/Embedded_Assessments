@@ -242,6 +242,48 @@ se usa el ángulo entre la gravedad medida antes y durante el giro (solo aceler�
 
 
 
+## Decisión DEC-D3-03: reposo por estabilidad, no contra g (29/11/2026)
+
+Con la placa quieta, el módulo de la aceleración corregida cambia con la
+temperatura ambiente (Si7021), aunque la postura sea la misma:
+
+| Temperatura | \|a\| medio en reposo |
+| --- | --- |
+| 21–22 °C | 9,854–9,856 m/s² |
+| 20,0–20,4 °C | 9,883–9,899 m/s² |
+| 16,2 °C | 10,143 m/s² |
+| 12,3 °C | 10,28 m/s² |
+
+Son unos 45 mg en 9 °C: el offset del acelerómetro del MPU6050 depende de la
+temperatura y la corrección de seis posturas se midió a temperatura de
+interior. Con el criterio anterior (| |a| − g | < 0,3 m/s²) la placa, junto a
+una ventana a 12 °C, no terminaba nunca la calibración (PROBLEM por
+calibración pendiente) y, calibrada dentro y llevada al frío, no volvía a
+reposo tras moverla (FLYING fijo, ECO sin ESTACIONARIO).
+
+Ahora el reposo se juzga por estabilidad:
+
+- **Calibración:** giro < 5 °/s y |a| a menos de 0,3 m/s² del de la primera
+  muestra de la ventana de 100.
+- **Movimiento → reposo:** giro < 3 °/s y |a| a menos de 0,3 m/s² del de la
+  primera muestra durante 2 s. Ese |a| pasa a ser el reposo de referencia.
+- **Reposo → movimiento:** |a| a más de 0,8 m/s² del reposo de referencia
+  (al principio, |g0| de la calibración) o giro > 8 °/s durante 300 ms.
+- **Salvaguarda:** un |a| a más de 1,5 m/s² de g nunca es reposo.
+
+Una aceleración lineal constante sin giro durante 2 s se confundiría con
+reposo, como con cualquier acelerómetro, que no distingue la gravedad de una
+aceleración sostenida. La compensación del offset por temperatura (con el
+sensor interno del MPU6050) queda como mejora: exigiría caracterizar cada eje
+a varias temperaturas.
+
+Comprobado en placa junto a una ventana, entre 11 y 14 °C, con |a| en reposo
+de 10,2–10,3 m/s²: calibra al arrancar (antes, PROBLEM por calibración
+pendiente) y, tras agitarla 8 s, vuelve a IDLE a los 2–4 s de dejarla quieta
+([captura](../tests/board/eco/results/IMU_reposo_en_frio_20261129.txt)).
+ECO entra en ESTACIONARIO con normalidad
+([captura](../tests/board/eco/results/ECO_GPS_con_fix_en_frio_20261129.txt)).
+
 ## Pendientes para cerrar D3
 
 1. **Integración de SR4.** Con DEC-D3-02, ROLL/PITCH/YAW salen de `nav.q`, que empieza en identidad al calibrar. Queda revisar el contrato con Pablo y comprobar en placa los ángulos de la trama SIMU con giros conocidos.

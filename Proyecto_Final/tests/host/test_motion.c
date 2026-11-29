@@ -36,12 +36,13 @@ int main(void)
     }
     CHECK(motion_update(&ctx, TRACKER_GRAVITY_MPS2 - 1.0f, 0.0f, 300));
 
-    /* Either failed rest test preserves moving; this is the hysteresis band. */
+    /* Either failed rest test preserves moving: gyro >= 3 or a norm that keeps changing. */
     for (int64_t t = 320; t <= 3320; t += 20) {
         CHECK(motion_update(&ctx, TRACKER_GRAVITY_MPS2, 4.0f, t));
     }
     for (int64_t t = 3340; t <= 6340; t += 20) {
-        CHECK(motion_update(&ctx, TRACKER_GRAVITY_MPS2 + 0.5f, 0.0f, t));
+        const float wobble = (t / 20) % 2 == 0 ? 0.2f : -0.2f; /* 0,4 entre muestras */
+        CHECK(motion_update(&ctx, TRACKER_GRAVITY_MPS2 + wobble, 0.0f, t));
     }
 
     /* Exact gyro boundaries are excluded by the strict comparisons. */
@@ -90,6 +91,36 @@ int main(void)
         CHECK(!motion_update(&ctx, TRACKER_GRAVITY_MPS2, 9.0f, t));
     }
     CHECK(motion_update(&ctx, TRACKER_GRAVITY_MPS2, 9.0f, 700));
+
+    /*
+     * Offset que cambia con la temperatura: calibrada a 9,85 y, tras moverla al
+     * frio, quieta a 10,28 (placa, 29/11/2026). El reposo estable cuenta aunque
+     * no valga g, pasa a ser la referencia y no da falsos movimientos.
+     */
+    motion_init(&ctx);
+    motion_set_rest_norm(&ctx, 9.85f);
+    CHECK(!motion_update(&ctx, 10.28f, 0.0f, 0)); /* 0,43 < 0,8: sigue quieta */
+    for (int64_t t = 20; t < 320; t += 20) {
+        CHECK(!motion_update(&ctx, 10.28f, 9.0f, t));
+    }
+    CHECK(motion_update(&ctx, 10.28f, 9.0f, 320));
+    for (int64_t t = 340; t < 2340; t += 20) {
+        CHECK(motion_update(&ctx, 10.28f, 0.0f, t));
+    }
+    CHECK(!motion_update(&ctx, 10.28f, 0.0f, 2340));
+    CHECK(ctx.rest_accel_norm > 10.27f && ctx.rest_accel_norm < 10.29f);
+    for (int64_t t = 2360; t <= 4360; t += 20) {
+        CHECK(!motion_update(&ctx, 10.28f + 0.7f, 0.0f, t)); /* 0,7 < 0,8 */
+    }
+    for (int64_t t = 4380; t < 4680; t += 20) {
+        CHECK(!motion_update(&ctx, 10.28f + 0.9f, 0.0f, t));
+    }
+    CHECK(motion_update(&ctx, 10.28f + 0.9f, 0.0f, 4680));
+
+    /* Un |a| absurdo (> 1,5 de g) nunca es reposo. */
+    for (int64_t t = 4700; t <= 8700; t += 20) {
+        CHECK(motion_update(&ctx, TRACKER_GRAVITY_MPS2 + 2.0f, 0.0f, t));
+    }
 
     printf("PASS: %u deterministic motion checks\n", checks);
     return 0;

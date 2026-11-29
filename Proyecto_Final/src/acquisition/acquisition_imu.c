@@ -139,7 +139,12 @@ bool acquisition_imu_update(AcquisitionImu *ctx)
 
     /* Hasta tener 100 muestras en reposo no hay sesgo ni g0: solo se calibra. */
     const Vec3f accel = accel_correct(reading.accel_mps2);
+    const bool was_calibrated = ctx->calibration.ready;
     imu_calibration_update(&ctx->calibration, &accel, &reading.gyro_dps);
+    if (!was_calibrated && ctx->calibration.ready) {
+        /* El reposo de referencia del movimiento es el medido, no g. */
+        motion_set_rest_norm(&ctx->motion, vector_norm(ctx->calibration.gravity_mps2));
+    }
 
     /* Con el giroscopio en standby (ECO) el driver da 0: restar el sesgo mostraria
      * como giro el sesgo cambiado de signo. */

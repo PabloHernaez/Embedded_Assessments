@@ -30,12 +30,19 @@ void imu_calibration_update(ImuCalibration *c, const Vec3f *accel_mps2, const Ve
         return;
     }
 
+    /* Quieta: giro bajo y |a| estable, sin exigir que valga g (ver algorithm_config.h). */
+    const float accel_norm = norm(accel_mps2);
     const bool at_rest =
-        fabsf(norm(accel_mps2) - TRACKER_GRAVITY_MPS2) < TRACKER_REST_ACCEL_DELTA_MPS2 &&
-        norm(gyro_dps) < TRACKER_GYRO_CALIBRATION_MAX_DPS;
+        norm(gyro_dps) < TRACKER_GYRO_CALIBRATION_MAX_DPS &&
+        fabsf(accel_norm - TRACKER_GRAVITY_MPS2) < TRACKER_GRAVITY_TOLERANCE_MPS2 &&
+        (c->count == 0U ||
+         fabsf(accel_norm - c->first_accel_norm) < TRACKER_REST_ACCEL_DELTA_MPS2);
     if (!at_rest) {
         imu_calibration_init(c); /* se movio: empezar de nuevo */
         return;
+    }
+    if (c->count == 0U) {
+        c->first_accel_norm = accel_norm;
     }
 
     add(&c->gyro_sum_dps, gyro_dps);

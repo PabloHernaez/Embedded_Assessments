@@ -98,6 +98,10 @@ west build -p auto -b nucleo_wl55jc . -d build -- -DCONF_FILE=confs/prj_nucleo_w
   600 s en reposo: |v| = 284 m/s, |p| = 55,6 km. Con el actual: 0,26 m a 10 s,
   42 m a 60 s y 73,7 km a 600 s ([D3](D3_ESTIMACION.md)). Mucho mejor en los
   primeros minutos; a 10 min la domina el sesgo residual del giro.
+- **Reposo y temperatura.** El offset del acelerómetro cambia con la
+  temperatura (|a| en reposo 9,85 m/s² a 21 °C y 10,28 a 12 °C), así que la
+  calibración y el detector de movimiento juzgan el reposo por estabilidad
+  del módulo y del giro, no contra g ([DEC-D3-03](D3_ESTIMACION.md)).
 - **LDR.** Referencias medidas con el montaje actual (3,3 V, sin pull-down
   de 47 kΩ); hay que repetirlas si cambia el montaje. No mide lux.
 - **Recuperación de la IMU.** Tras 3 errores seguidos o 500 ms sin muestra
@@ -117,6 +121,5 @@ west build -p auto -b nucleo_wl55jc . -d build -- -DCONF_FILE=confs/prj_nucleo_w
 ## Pendientes
 
 - Soltar el MPU6050 en ECO-ACTIVO (en ESTACIONARIO y en TEST ya está ensayado).
-- GPS en exterior con fix: recuperación de la posición al salir del standby.
 - Revisión cruzada de los cambios de simplificación (D1–D4 por Pablo, P1–P3 por David).
 - Reproducir el build en el segundo equipo con Zephyr 4.4.2.

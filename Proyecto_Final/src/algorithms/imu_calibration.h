@@ -9,8 +9,9 @@
 
 /*
  * Calibracion inicial con TRACKER_CALIBRATION_SAMPLES (100) muestras
- * seguidas en reposo: | |a| - g | < 0,3 m/s2 y |w| < 5 grados/s.
- * Una muestra en movimiento reinicia la cuenta.
+ * seguidas en reposo: |w| < 5 grados/s y |a| a menos de 0,3 m/s2 del de la
+ * primera muestra (y a menos de 1,5 de g). Una muestra en movimiento reinicia
+ * la cuenta.
  *   gyro_bias_dps   media del giro: se resta a cada lectura
  *   gravity_mps2    media de la aceleracion (g0) en los ejes iniciales del sensor
  */
@@ -19,6 +20,7 @@ typedef struct {
     Vec3f accel_sum_mps2;
     Vec3f gyro_bias_dps;
     Vec3f gravity_mps2;
+    float first_accel_norm;   /* |a| de la primera muestra de la ventana */
     uint16_t count;
     bool ready;
 } ImuCalibration;

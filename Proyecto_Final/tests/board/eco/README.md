@@ -245,6 +245,24 @@ Con la IMU a 10 Hz, la adquisición espera hasta 150 ms por muestra en lugar de
 despertar cada 30 ms. Sin esa espera, la CPU se quedaba en Stop solo el 91 %
 del tiempo (captura del mismo día, no guardada).
 
+## GPS con fix y en frío (29/11/2026)
+
+Montaje junto a una ventana abierta, entre 11,8 y 13,7 °C, con fix de 4–6
+satélites ([captura](results/ECO_GPS_con_fix_en_frio_20261129.txt); latitud y
+longitud redondeadas a dos decimales y sin las tramas SIMU, que llevan la
+posición en binario):
+
+- **ESTACIONARIO con fix.** GPS en *standby*, IMU a 10 Hz y CPU en Stop el
+  96,2 % del tiempo. Sin PROBLEM; el aviso «GPS sin fix» aparece en cuanto la
+  posición deja de renovarse, como está previsto.
+- **Recuperación al despertar.** Al inclinar la placa el GPS vuelve a enviar
+  NMEA enseguida, la posición se renueva unos 8 s después y a los 19 s hay
+  fix con 6 satélites: el *standby* conserva las efemérides (arranque en
+  caliente).
+- **Frío.** El módulo de la aceleración en reposo sube a 10,2–10,3 m/s² con la
+  temperatura ([DEC-D3-03](../../../docs/D3_ESTIMACION.md)); la calibración y
+  el reposo, que ya no se comparan con g, funcionan igual.
+
 ## GPS en standby
 
 Un ensayo auxiliar (fuera del repositorio) contó cada segundo las frases NMEA
@@ -272,8 +290,8 @@ callado sin haber pedido *standby*.
   que el −33 a −34 % medido.
 - **Sin el consumo del micro aislado.** No se midió JP1 (solo el STM32WL) con el
   multímetro.
-- **GPS sin fix.** El consumo del GPS con fix y el tiempo de recuperación en
-  exterior no se midieron.
+- **Consumo con fix.** Las medidas de consumo son sin fix (interior). La
+  recuperación de la posición tras el *standby* sí se comprobó con fix.
 - **Las medidas de consumo son anteriores al arreglo del GPS.** El arreglo
   cambia cuándo se envían los comandos, no el estado del módulo en cada nivel,
   así que no afecta a las corrientes medidas.

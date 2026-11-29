@@ -7,8 +7,7 @@
 
 Estado al 03/11/2026: implementacion local construida y ensayada; defecto de
 retoma del Si7021 tras SDA retenida 60 ms corregido y repetido en placa.
-La entrega queda pendiente de revision/aceptacion conjunta por Pablo.
-El usuario autoriza el 03/11/2026 el commit y push de este incremento.
+La entrega queda pendiente de revision conjunta.
 Base 3f9822a, rama feat/d3-estimacion; el commit de entrega se identifica
 en el historial de la rama.
 No se marca D4-27 como cumplido. El LDR se mantiene por decision del usuario
@@ -118,8 +117,8 @@ environment_init vuelve a validar antes de F5. Pasa regresion host que falla
 con el codigo anterior y pruebas de retoma del modulo real. No se atribuye
 un mecanismo electrico interno del chip a partir de la traza.
 
-1. Revision de contratos y reproduccion del build en el segundo equipo;
-   aceptacion de entrega por Pablo, sin atribuirle una revision aun no hecha.
+1. Revision de contratos, reproduccion del build en el segundo equipo y
+   aceptacion conjunta de la entrega.
 
 La integracion P3/P4 debe comprobar carga concurrente, pila, supervision,
 consumo de snapshots y formatos. Son validaciones posteriores del sistema,

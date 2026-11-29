@@ -180,6 +180,5 @@ ZUPT, calibraciones, resets de sensor ni una nueva API.
 
 El defecto de retoma Si7021 se considera resuelto para los casos repetidos.
 Se conserva toda la evidencia previa fallida. La entrega D4 queda para revision
-conjunta, build del segundo equipo y aceptacion por Pablo; no se atribuyen esas
-acciones aun no realizadas. Sin commit ni push. Placa con observador corregido,
+conjunta y build del segundo equipo. Placa con observador corregido,
 todos los sensores conectados y jumper retirado.

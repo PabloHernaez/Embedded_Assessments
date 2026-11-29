@@ -11,9 +11,9 @@ Desde `Proyecto_Final`:
 
 | Suite | Qué comprueba |
 | --- | --- |
-| `test_motion.c` | Confirmación de movimiento (300 ms) y reposo (2 s), histéresis y cancelación. |
+| `test_motion.c` | Confirmación de movimiento (300 ms) y reposo (2 s), histéresis, cancelación y reposo estable lejos de g (offset por temperatura) que pasa a ser la referencia. |
 | `test_estimator.c` | Reposo con la placa inclinada sin deriva (resta de g0), giros de 90° en cada eje y su composición, Euler explícito (p = 0,49 m tras 1 s a 1 m/s²) y dt = 0. |
-| `test_acquisition_imu.c` | Calibración (100 muestras: sesgo y g0 como medias), NO_NEW, errores, saturación, huecos > 50 ms, navegación con dt reales desde una postura inclinada y recuperación (3 errores o 500 ms sin muestra → reinicio, máx. 1/s, sin perder sesgo, g0 ni trayectoria). |
+| `test_acquisition_imu.c` | Calibración (100 muestras: sesgo y g0 como medias; vale un \|a\| estable lejos de g), NO_NEW, errores, saturación, huecos > 50 ms, navegación con dt reales desde una postura inclinada y recuperación (3 errores o 500 ms sin muestra → reinicio, máx. 1/s, sin perder sesgo, g0 ni trayectoria). |
 | `test_acquisition_environment.c` | Cadencia de 2 s, 40 ms desde el final de F5, retención del par, revalidación tras fallos y tras un error de bus de la IMU (regresión Si7021 del 03/11). |
 | `test_statistics.c` | Ventanas `[t0, t1)` en ms, cierre a los 30 s exactos, valores repetidos, n = 0, cierre sin muestras y begin/end. |
 | `test_nmea.c` | Parser NMEA puro (`src/gps/nmea.c`): checksum, GGA con fix, GP/GN, hemisferios S/W, sin fix con campos vacíos, campos corruptos ignorados y frases que no son GGA. |
@@ -134,4 +134,4 @@ través de las resistencias pull-up del bus.
 
 - Retenciones breves (< 1 s) del bus y reset silencioso del MPU (sin errores, solo deja de
   dar muestras); están cubiertos por los ensayos de host, no en placa.
-- Soltar el MPU6050 en ECO-ACTIVO y el GPS en exterior con fix.
+- Soltar el MPU6050 en ECO-ACTIVO.

@@ -286,7 +286,7 @@
     Posicion      x        -13.33   y         -8.97   z          1.46   m
     Velocidad     x         -1.30   y         -0.89   z          0.18   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.68   alt 107.1 m
+    Posicion      lat 40.4   lon -3.7   alt 107.1 m
     Ultima NMEA   hace 44 ms   UTC 18:44:48
   Ambiente
     Luz                24.3 %      OK
@@ -309,7 +309,7 @@
     Posicion      x        -16.11   y        -10.89   z          1.86   m
     Velocidad     x         -1.48   y         -1.04   z          0.21   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 109.6 m
+    Posicion      lat 40.4   lon -3.7   alt 109.6 m
     Ultima NMEA   hace 292 ms   UTC 18:44:50
   Ambiente
     Luz                24.5 %      OK
@@ -332,7 +332,7 @@
     Posicion      x        -19.27   y        -13.13   z          2.31   m
     Velocidad     x         -1.68   y         -1.20   z          0.24   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 110.7 m
+    Posicion      lat 40.4   lon -3.7   alt 110.7 m
     Ultima NMEA   hace 315 ms   UTC 18:44:52
   Ambiente
     Luz                24.2 %      OK
@@ -355,7 +355,7 @@
     Posicion      x        -22.84   y        -15.70   z          2.83   m
     Velocidad     x         -1.89   y         -1.38   z          0.28   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 112.5 m
+    Posicion      lat 40.4   lon -3.7   alt 112.5 m
     Ultima NMEA   hace 191 ms   UTC 18:44:54
   Ambiente
     Luz                24.2 %      OK
@@ -378,7 +378,7 @@
     Posicion      x        -26.86   y        -18.65   z          3.43   m
     Velocidad     x         -2.12   y         -1.57   z          0.32   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 113.6 m
+    Posicion      lat 40.4   lon -3.7   alt 113.6 m
     Ultima NMEA   hace 319 ms   UTC 18:44:56
   Ambiente
     Luz                24.3 %      OK
@@ -401,7 +401,7 @@
     Posicion      x        -31.34   y        -22.00   z          4.11   m
     Velocidad     x         -2.37   y         -1.78   z          0.36   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 114.7 m
+    Posicion      lat 40.4   lon -3.7   alt 114.7 m
     Ultima NMEA   hace 299 ms   UTC 18:44:58
   Ambiente
     Luz                25.9 %      OK
@@ -424,7 +424,7 @@
     Posicion      x        -36.33   y        -25.80   z          4.86   m
     Velocidad     x         -2.62   y         -2.02   z          0.40   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 115.8 m
+    Posicion      lat 40.4   lon -3.7   alt 115.8 m
     Ultima NMEA   hace 312 ms   UTC 18:45:00
   Ambiente
     Luz                25.7 %      OK
@@ -447,7 +447,7 @@
     Posicion      x        -41.83   y        -30.08   z          5.70   m
     Velocidad     x         -2.88   y         -2.27   z          0.45   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 116.8 m
+    Posicion      lat 40.4   lon -3.7   alt 116.8 m
     Ultima NMEA   hace 320 ms   UTC 18:45:02
   Ambiente
     Luz                25.7 %      OK
@@ -470,7 +470,7 @@
     Posicion      x        -47.87   y        -34.89   z          6.64   m
     Velocidad     x         -3.16   y         -2.54   z          0.49   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 117.8 m
+    Posicion      lat 40.4   lon -3.7   alt 117.8 m
     Ultima NMEA   hace 212 ms   UTC 18:45:04
   Ambiente
     Luz                25.9 %      OK
@@ -493,7 +493,7 @@
     Posicion      x        -54.49   y        -40.26   z          7.68   m
     Velocidad     x         -3.46   y         -2.83   z          0.54   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 118.8 m
+    Posicion      lat 40.4   lon -3.7   alt 118.8 m
     Ultima NMEA   hace 322 ms   UTC 18:45:06
   Ambiente
     Luz                26.0 %      OK
@@ -516,7 +516,7 @@
     Posicion      x        -61.72   y        -46.23   z          8.80   m
     Velocidad     x         -3.77   y         -3.14   z          0.58   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 120.2 m
+    Posicion      lat 40.4   lon -3.7   alt 120.2 m
     Ultima NMEA   hace 85 ms   UTC 18:45:08
   Ambiente
     Luz                26.0 %      OK
@@ -539,7 +539,7 @@
     Posicion      x        -69.58   y        -52.85   z         10.01   m
     Velocidad     x         -4.09   y         -3.48   z          0.63   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 121.1 m
+    Posicion      lat 40.4   lon -3.7   alt 121.1 m
     Ultima NMEA   hace 85 ms   UTC 18:45:10
   Ambiente
     Luz                25.9 %      OK
@@ -562,7 +562,7 @@
     Posicion      x        -78.09   y        -60.16   z         11.32   m
     Velocidad     x         -4.43   y         -3.83   z          0.68   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 122.3 m
+    Posicion      lat 40.4   lon -3.7   alt 122.3 m
     Ultima NMEA   hace 70 ms   UTC 18:45:12
   Ambiente
     Luz                25.8 %      OK
@@ -585,7 +585,7 @@
     Posicion      x        -87.31   y        -68.20   z         12.74   m
     Velocidad     x         -4.78   y         -4.20   z          0.74   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 123.3 m
+    Posicion      lat 40.4   lon -3.7   alt 123.3 m
     Ultima NMEA   hace 70 ms   UTC 18:45:14
   Ambiente
     Luz                25.8 %      OK
@@ -608,7 +608,7 @@
     Posicion      x        -97.25   y        -77.00   z         14.27   m
     Velocidad     x         -5.16   y         -4.60   z          0.79   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 124.5 m
+    Posicion      lat 40.4   lon -3.7   alt 124.5 m
     Ultima NMEA   hace 124 ms   UTC 18:45:16
   Ambiente
     Luz                25.6 %      OK
@@ -631,7 +631,7 @@
     Posicion      x       -107.98   y        -86.63   z         15.91   m
     Velocidad     x         -5.56   y         -5.03   z          0.85   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 125.7 m
+    Posicion      lat 40.4   lon -3.7   alt 125.7 m
     Ultima NMEA   hace 72 ms   UTC 18:45:18
   Ambiente
     Luz                25.8 %      OK
@@ -654,7 +654,7 @@
     Posicion      x       -119.52   y        -97.13   z         17.66   m
     Velocidad     x         -5.98   y         -5.47   z          0.91   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 126.9 m
+    Posicion      lat 40.4   lon -3.7   alt 126.9 m
     Ultima NMEA   hace 108 ms   UTC 18:45:20
   Ambiente
     Luz                25.8 %      OK
@@ -677,7 +677,7 @@
     Posicion      x       -132.05   y       -108.65   z         19.56   m
     Velocidad     x         -6.42   y         -5.94   z          0.96   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 128.0 m
+    Posicion      lat 40.4   lon -3.7   alt 128.0 m
     Ultima NMEA   hace 129 ms   UTC 18:45:22
   Ambiente
     Luz                25.9 %      OK
@@ -700,7 +700,7 @@
     Posicion      x       -145.21   y       -120.89   z         21.52   m
     Velocidad     x         -6.87   y         -6.42   z          1.02   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 129.3 m
+    Posicion      lat 40.4   lon -3.7   alt 129.3 m
     Ultima NMEA   hace 7 ms   UTC 18:45:24
   Ambiente
     Luz                25.9 %      OK
@@ -723,7 +723,7 @@
     Posicion      x       -159.58   y       -134.40   z         23.65   m
     Velocidad     x         -7.36   y         -6.95   z          1.09   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 130.4 m
+    Posicion      lat 40.4   lon -3.7   alt 130.4 m
     Ultima NMEA   hace 135 ms   UTC 18:45:26
   Ambiente
     Luz                26.0 %      OK
@@ -746,7 +746,7 @@
     Posicion      x       -174.81   y       -148.83   z         25.88   m
     Velocidad     x         -7.86   y         -7.49   z          1.15   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 131.7 m
+    Posicion      lat 40.4   lon -3.7   alt 131.7 m
     Ultima NMEA   hace 129 ms   UTC 18:45:28
   Ambiente
     Luz                26.1 %      OK
@@ -769,7 +769,7 @@
     Posicion      x       -191.06   y       -164.37   z         28.24   m
     Velocidad     x         -8.39   y         -8.05   z          1.21   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 133.1 m
+    Posicion      lat 40.4   lon -3.7   alt 133.1 m
     Ultima NMEA   hace 79 ms   UTC 18:45:30
   Ambiente
     Luz                26.1 %      OK
@@ -792,7 +792,7 @@
     Posicion      x       -208.39   y       -181.06   z         30.74   m
     Velocidad     x         -8.94   y         -8.64   z          1.28   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 134.4 m
+    Posicion      lat 40.4   lon -3.7   alt 134.4 m
     Ultima NMEA   hace 130 ms   UTC 18:45:32
   Ambiente
     Luz                23.4 %      OK
@@ -815,7 +815,7 @@
     Posicion      x       -274.97   y       -246.16   z         40.11   m
     Velocidad     x        -10.97   y        -10.83   z          1.52   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 139.1 m
+    Posicion      lat 40.4   lon -3.7   alt 139.1 m
     Ultima NMEA   hace 815 ms   UTC 18:45:38
   Ambiente
     Luz                28.3 %      OK
@@ -836,7 +836,7 @@
     Posicion      x       -334.01   y       -304.92   z         48.20   m
     Velocidad     x        -12.66   y        -12.69   z          1.72   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 142.2 m
+    Posicion      lat 40.4   lon -3.7   alt 142.2 m
     Ultima NMEA   hace 842 ms   UTC 18:45:43
   Ambiente
     Luz                30.1 %      OK
@@ -857,7 +857,7 @@
     Posicion      x       -401.94   y       -373.48   z         57.33   m
     Velocidad     x        -14.53   y        -14.75   z          1.93   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 145.9 m
+    Posicion      lat 40.4   lon -3.7   alt 145.9 m
     Ultima NMEA   hace 20 ms   UTC 18:45:49
   Ambiente
     Luz                30.1 %      OK
@@ -878,7 +878,7 @@
     Posicion      x       -479.68   y       -452.94   z         67.55   m
     Velocidad     x        -16.58   y        -17.05   z          2.15   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 148.1 m
+    Posicion      lat 40.4   lon -3.7   alt 148.1 m
     Ultima NMEA   hace 9 ms   UTC 18:45:54
   Ambiente
     Luz                29.3 %      OK
@@ -899,7 +899,7 @@
     Posicion      x       -568.15   y       -544.50   z         78.86   m
     Velocidad     x        -18.82   y        -19.58   z          2.37   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 149.7 m
+    Posicion      lat 40.4   lon -3.7   alt 149.7 m
     Ultima NMEA   hace 32 ms   UTC 18:45:59
   Ambiente
     Luz                30.2 %      OK
@@ -920,7 +920,7 @@
     Posicion      x       -668.36   y       -649.26   z         91.21   m
     Velocidad     x        -21.28   y        -22.34   z          2.57   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 151.3 m
+    Posicion      lat 40.4   lon -3.7   alt 151.3 m
     Ultima NMEA   hace 32 ms   UTC 18:46:04
   Ambiente
     Luz                30.2 %      OK
@@ -941,7 +941,7 @@
     Posicion      x       -781.45   y       -768.42   z        104.62   m
     Velocidad     x        -23.96   y        -25.34   z          2.78   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 152.7 m
+    Posicion      lat 40.4   lon -3.7   alt 152.7 m
     Ultima NMEA   hace 43 ms   UTC 18:46:09
   Ambiente
     Luz                30.4 %      OK
@@ -968,7 +968,7 @@
     Posicion      x       -908.51   y       -903.26   z        119.03   m
     Velocidad     x        -26.87   y        -28.60   z          2.97   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 153.6 m
+    Posicion      lat 40.4   lon -3.7   alt 153.6 m
     Ultima NMEA   hace 32 ms   UTC 18:46:14
   Ambiente
     Luz                27.9 %      OK
@@ -995,7 +995,7 @@
     Posicion      x      -2377.32   y      -2502.29   z        248.09   m
     Velocidad     x        -55.71   y        -61.51   z          3.86   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 279.0 m
+    Posicion      lat 40.4   lon -3.7   alt 279.0 m
     Ultima NMEA   hace 723 ms   UTC 18:46:50
   Ambiente
     Luz                31.3 %      OK
@@ -1020,7 +1020,7 @@
     Posicion      x      -2986.64   y      -3176.79   z        286.64   m
     Velocidad     x        -66.28   y        -73.54   z          3.81   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 335.6 m
+    Posicion      lat 40.4   lon -3.7   alt 335.6 m
     Ultima NMEA   hace 737 ms   UTC 18:47:00
   Ambiente
     Luz                17.7 %      OK
@@ -1045,7 +1045,7 @@
     Posicion      x      -2994.77   y      -3185.81   z        287.11   m
     Velocidad     x        -66.42   y        -73.69   z          3.81   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 338.4 m
+    Posicion      lat 40.4   lon -3.7   alt 338.4 m
     Ultima NMEA   hace 44 ms   UTC 18:47:01
   Ambiente
     Luz                17.7 %      OK
@@ -1070,7 +1070,7 @@
     Posicion      x      -2994.77   y      -3185.81   z        287.11   m
     Velocidad     x        -66.42   y        -73.69   z          3.81   m/s
   GPS        sin fix, 0 satelites
-    Posicion      lat 40.40   lon -3.67   alt 338.4 m
+    Posicion      lat 40.4   lon -3.7   alt 338.4 m
     Ultima NMEA   hace 9551 ms   UTC 18:47:01
   Ambiente
     Luz                18.7 %      OK
@@ -1095,7 +1095,7 @@
     Posicion      x      -2994.77   y      -3185.81   z        287.11   m
     Velocidad     x        -66.42   y        -73.69   z          3.81   m/s
   GPS        sin fix, 0 satelites
-    Posicion      lat 40.40   lon -3.67   alt 338.4 m
+    Posicion      lat 40.4   lon -3.7   alt 338.4 m
     Ultima NMEA   hace 18059 ms   UTC 18:47:01
   Ambiente
     Luz                17.4 %      OK
@@ -1120,7 +1120,7 @@
     Posicion      x      -3661.03   y      -4131.37   z        277.64   m
     Velocidad     x        -67.88   y       -117.00   z         -5.26   m/s
   GPS        sin fix, 0 satelites
-    Posicion      lat 40.40   lon -3.67   alt 338.6 m
+    Posicion      lat 40.4   lon -3.7   alt 338.6 m
     Ultima NMEA   hace 894 ms   UTC 18:47:28
   Ambiente
     Luz                23.6 %      OK
@@ -1145,7 +1145,7 @@
     Posicion      x      -4298.37   y      -5398.05   z        191.77   m
     Velocidad     x        -70.79   y       -158.34   z        -13.46   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 338.5 m
+    Posicion      lat 40.4   lon -3.7   alt 338.5 m
     Ultima NMEA   hace 682 ms   UTC 18:47:38
   Ambiente
     Luz                19.2 %      OK
@@ -1170,7 +1170,7 @@
     Posicion      x      -4299.96   y      -5401.61   z        191.47   m
     Velocidad     x        -70.80   y       -158.44   z        -13.48   m/s
   GPS        sin fix, 0 satelites
-    Posicion      lat 40.40   lon -3.67   alt 338.5 m
+    Posicion      lat 40.4   lon -3.7   alt 338.5 m
     Ultima NMEA   hace 5290 ms   UTC 18:47:39
   Ambiente
     Luz                19.3 %      OK
@@ -1195,7 +1195,7 @@
     Posicion      x      -5024.97   y      -7190.55   z         13.93   m
     Velocidad     x        -76.16   y       -203.59   z        -22.59   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 338.5 m
+    Posicion      lat 40.4   lon -3.7   alt 338.5 m
     Ultima NMEA   hace 168 ms   UTC 18:47:54
   Ambiente
     Luz                17.7 %      OK
@@ -1220,7 +1220,7 @@
     Posicion      x      -5034.29   y      -7215.48   z         11.16   m
     Velocidad     x        -76.23   y       -204.16   z        -22.70   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 338.5 m
+    Posicion      lat 40.4   lon -3.7   alt 338.5 m
     Ultima NMEA   hace 368 ms   UTC 18:47:54
   Ambiente
     Luz                17.7 %      OK
@@ -1245,7 +1245,7 @@
     Posicion      x      -5034.29   y      -7215.48   z         11.16   m
     Velocidad     x        -76.23   y       -204.16   z        -22.70   m/s
   GPS        sin fix, 0 satelites
-    Posicion      lat 40.40   lon -3.67   alt 340.5 m
+    Posicion      lat 40.4   lon -3.7   alt 340.5 m
     Ultima NMEA   hace 5433 ms   UTC 18:47:55
   Ambiente
     Luz                18.2 %      OK
@@ -1270,7 +1270,7 @@
     Posicion      x      -5232.16   y      -7753.98   z        -49.88   m
     Velocidad     x        -78.21   y       -216.21   z        -25.06   m/s
   GPS        sin fix, 0 satelites
-    Posicion      lat 40.40   lon -3.67   alt 340.5 m
+    Posicion      lat 40.4   lon -3.7   alt 340.5 m
     Ultima NMEA   hace 76 ms   UTC 18:48:03
   Ambiente
     Luz                24.4 %      OK
@@ -1293,7 +1293,7 @@
     Posicion      x      -5390.28   y      -8196.12   z       -102.00   m
     Velocidad     x        -79.81   y       -225.65   z        -27.04   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 351.7 m
+    Posicion      lat 40.4   lon -3.7   alt 351.7 m
     Ultima NMEA   hace 708 ms   UTC 18:48:05
   Ambiente
     Luz                24.3 %      OK
@@ -1316,7 +1316,7 @@
     Posicion      x      -5551.72   y      -8657.20   z       -158.10   m
     Velocidad     x        -81.51   y       -235.13   z        -29.04   m/s
   GPS        con fix, 4 satelites
-    Posicion      lat 40.40   lon -3.67   alt 346.5 m
+    Posicion      lat 40.4   lon -3.7   alt 346.5 m
     Ultima NMEA   hace 584 ms   UTC 18:48:07
   Ambiente
     Luz                24.1 %      OK
@@ -1339,7 +1339,7 @@
     Posicion      x      -5716.64   y      -9137.29   z       -218.26   m
     Velocidad     x        -83.30   y       -244.65   z        -31.08   m/s
   GPS        sin fix, 0 satelites
-    Posicion      lat 40.40   lon -3.67   alt 346.5 m
+    Posicion      lat 40.4   lon -3.7   alt 346.5 m
     Ultima NMEA   hace 799 ms   UTC 18:48:09
   Ambiente
     Luz                24.7 %      OK
@@ -1362,7 +1362,7 @@
     Posicion      x      -5885.23   y      -9636.48   z       -282.51   m
     Velocidad     x        -85.18   y       -254.22   z        -33.15   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 343.1 m
+    Posicion      lat 40.4   lon -3.7   alt 343.1 m
     Ultima NMEA   hace 719 ms   UTC 18:48:11
   Ambiente
     Luz                25.6 %      OK
@@ -1385,7 +1385,7 @@
     Posicion      x      -6057.69   y     -10154.92   z       -350.94   m
     Velocidad     x        -87.15   y       -263.82   z        -35.23   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 342.6 m
+    Posicion      lat 40.4   lon -3.7   alt 342.6 m
     Ultima NMEA   hace 709 ms   UTC 18:48:13
   Ambiente
     Luz                25.7 %      OK
@@ -1408,7 +1408,7 @@
     Posicion      x      -6234.16   y     -10692.54   z       -423.56   m
     Velocidad     x        -89.20   y       -273.46   z        -37.35   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 342.3 m
+    Posicion      lat 40.4   lon -3.7   alt 342.3 m
     Ultima NMEA   hace 722 ms   UTC 18:48:15
   Ambiente
     Luz                26.1 %      OK
@@ -1431,7 +1431,7 @@
     Posicion      x      -6414.81   y     -11249.52   z       -500.45   m
     Velocidad     x        -91.33   y       -283.14   z        -39.49   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 342.0 m
+    Posicion      lat 40.4   lon -3.7   alt 342.0 m
     Ultima NMEA   hace 588 ms   UTC 18:48:17
   Ambiente
     Luz                26.2 %      OK
@@ -1454,7 +1454,7 @@
     Posicion      x      -6599.83   y     -11825.92   z       -581.65   m
     Velocidad     x        -93.56   y       -292.87   z        -41.67   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.8 m
+    Posicion      lat 40.4   lon -3.7   alt 341.8 m
     Ultima NMEA   hace 716 ms   UTC 18:48:19
   Ambiente
     Luz                26.2 %      OK
@@ -1477,7 +1477,7 @@
     Posicion      x      -6789.37   y     -12421.84   z       -667.24   m
     Velocidad     x        -95.86   y       -302.64   z        -43.87   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.6 m
+    Posicion      lat 40.4   lon -3.7   alt 341.6 m
     Ultima NMEA   hace 701 ms   UTC 18:48:21
   Ambiente
     Luz                26.0 %      OK
@@ -1500,7 +1500,7 @@
     Posicion      x      -6983.60   y     -13037.34   z       -757.25   m
     Velocidad     x        -98.24   y       -312.45   z        -46.10   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.5 m
+    Posicion      lat 40.4   lon -3.7   alt 341.5 m
     Ultima NMEA   hace 712 ms   UTC 18:48:23
   Ambiente
     Luz                25.9 %      OK
@@ -1523,7 +1523,7 @@
     Posicion      x      -7182.68   y     -13672.54   z       -851.76   m
     Velocidad     x       -100.71   y       -322.31   z        -48.35   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.4 m
+    Posicion      lat 40.4   lon -3.7   alt 341.4 m
     Ultima NMEA   hace 732 ms   UTC 18:48:25
   Ambiente
     Luz                25.8 %      OK
@@ -1546,7 +1546,7 @@
     Posicion      x      -7386.80   y     -14327.51   z       -950.81   m
     Velocidad     x       -103.27   y       -332.20   z        -50.65   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.3 m
+    Posicion      lat 40.4   lon -3.7   alt 341.3 m
     Ultima NMEA   hace 586 ms   UTC 18:48:27
   Ambiente
     Luz                25.7 %      OK
@@ -1569,7 +1569,7 @@
     Posicion      x      -7596.13   y     -15002.32   z      -1054.49   m
     Velocidad     x       -105.92   y       -342.14   z        -52.96   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.3 m
+    Posicion      lat 40.4   lon -3.7   alt 341.3 m
     Ultima NMEA   hace 738 ms   UTC 18:48:29
   Ambiente
     Luz                25.8 %      OK
@@ -1592,7 +1592,7 @@
     Posicion      x      -7810.83   y     -15697.05   z      -1162.83   m
     Velocidad     x       -108.65   y       -352.11   z        -55.32   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.2 m
+    Posicion      lat 40.4   lon -3.7   alt 341.2 m
     Ultima NMEA   hace 735 ms   UTC 18:48:31
   Ambiente
     Luz                26.4 %      OK
@@ -1615,7 +1615,7 @@
     Posicion      x      -8031.10   y     -16411.79   z      -1275.91   m
     Velocidad     x       -111.47   y       -362.13   z        -57.69   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.2 m
+    Posicion      lat 40.4   lon -3.7   alt 341.2 m
     Ultima NMEA   hace 730 ms   UTC 18:48:33
   Ambiente
     Luz                26.1 %      OK
@@ -1638,7 +1638,7 @@
     Posicion      x      -8257.13   y     -17146.72   z      -1393.80   m
     Velocidad     x       -114.38   y       -372.19   z        -60.11   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.2 m
+    Posicion      lat 40.4   lon -3.7   alt 341.2 m
     Ultima NMEA   hace 734 ms   UTC 18:48:35
   Ambiente
     Luz                25.7 %      OK
@@ -1661,7 +1661,7 @@
     Posicion      x      -8489.05   y     -17901.75   z      -1516.53   m
     Velocidad     x       -117.39   y       -382.29   z        -62.55   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.1 m
+    Posicion      lat 40.4   lon -3.7   alt 341.1 m
     Ultima NMEA   hace 600 ms   UTC 18:48:37
   Ambiente
     Luz                25.8 %      OK
@@ -1684,7 +1684,7 @@
     Posicion      x      -8727.07   y     -18677.03   z      -1644.19   m
     Velocidad     x       -120.48   y       -392.43   z        -65.03   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.1 m
+    Posicion      lat 40.4   lon -3.7   alt 341.1 m
     Ultima NMEA   hace 729 ms   UTC 18:48:39
   Ambiente
     Luz                25.1 %      OK
@@ -1707,7 +1707,7 @@
     Posicion      x      -8971.37   y     -19472.65   z      -1776.84   m
     Velocidad     x       -123.66   y       -402.61   z        -67.54   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.1 m
+    Posicion      lat 40.4   lon -3.7   alt 341.1 m
     Ultima NMEA   hace 713 ms   UTC 18:48:41
   Ambiente
     Luz                26.0 %      OK
@@ -1730,7 +1730,7 @@
     Posicion      x      -9222.13   y     -20288.69   z      -1914.54   m
     Velocidad     x       -126.93   y       -412.83   z        -70.08   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.1 m
+    Posicion      lat 40.4   lon -3.7   alt 341.1 m
     Ultima NMEA   hace 736 ms   UTC 18:48:43
   Ambiente
     Luz                26.3 %      OK
@@ -1753,7 +1753,7 @@
     Posicion      x      -9479.52   y     -21125.22   z      -2057.37   m
     Velocidad     x       -130.29   y       -423.09   z        -72.65   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.1 m
+    Posicion      lat 40.4   lon -3.7   alt 341.1 m
     Ultima NMEA   hace 742 ms   UTC 18:48:45
   Ambiente
     Luz                25.4 %      OK
@@ -1776,7 +1776,7 @@
     Posicion      x      -9743.73   y     -21982.32   z      -2205.38   m
     Velocidad     x       -133.74   y       -433.39   z        -75.27   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.0 m
+    Posicion      lat 40.4   lon -3.7   alt 341.0 m
     Ultima NMEA   hace 602 ms   UTC 18:48:47
   Ambiente
     Luz                25.1 %      OK
@@ -1799,7 +1799,7 @@
     Posicion      x     -10014.94   y     -22860.08   z      -2358.68   m
     Velocidad     x       -137.29   y       -443.73   z        -77.92   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.0 m
+    Posicion      lat 40.4   lon -3.7   alt 341.0 m
     Ultima NMEA   hace 738 ms   UTC 18:48:49
   Ambiente
     Luz                25.0 %      OK
@@ -1822,7 +1822,7 @@
     Posicion      x     -10293.33   y     -23758.56   z      -2517.31   m
     Velocidad     x       -140.92   y       -454.10   z        -80.61   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.0 m
+    Posicion      lat 40.4   lon -3.7   alt 341.0 m
     Ultima NMEA   hace 750 ms   UTC 18:48:51
   Ambiente
     Luz                24.8 %      OK
@@ -1845,7 +1845,7 @@
     Posicion      x     -10579.10   y     -24677.86   z      -2681.36   m
     Velocidad     x       -144.65   y       -464.51   z        -83.33   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.0 m
+    Posicion      lat 40.4   lon -3.7   alt 341.0 m
     Ultima NMEA   hace 752 ms   UTC 18:48:53
   Ambiente
     Luz                24.9 %      OK
@@ -1868,7 +1868,7 @@
     Posicion      x     -10872.42   y     -25618.03   z      -2850.89   m
     Velocidad     x       -148.47   y       -474.96   z        -86.09   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.0 m
+    Posicion      lat 40.4   lon -3.7   alt 341.0 m
     Ultima NMEA   hace 746 ms   UTC 18:48:55
   Ambiente
     Luz                24.9 %      OK
@@ -1891,7 +1891,7 @@
     Posicion      x     -11173.48   y     -26579.14   z      -3025.99   m
     Velocidad     x       -152.38   y       -485.45   z        -88.89   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.0 m
+    Posicion      lat 40.4   lon -3.7   alt 341.0 m
     Ultima NMEA   hace 609 ms   UTC 18:48:57
   Ambiente
     Luz                25.5 %      OK
@@ -1914,7 +1914,7 @@
     Posicion      x     -11482.47   y     -27561.30   z      -3206.73   m
     Velocidad     x       -156.40   y       -495.98   z        -91.73   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.0 m
+    Posicion      lat 40.4   lon -3.7   alt 341.0 m
     Ultima NMEA   hace 742 ms   UTC 18:48:59
   Ambiente
     Luz                24.7 %      OK
@@ -1937,7 +1937,7 @@
     Posicion      x     -11799.59   y     -28564.58   z      -3393.21   m
     Velocidad     x       -160.50   y       -506.55   z        -94.61   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.0 m
+    Posicion      lat 40.4   lon -3.7   alt 341.0 m
     Ultima NMEA   hace 733 ms   UTC 18:49:01
   Ambiente
     Luz                24.6 %      OK
@@ -1960,7 +1960,7 @@
     Posicion      x     -12125.01   y     -29589.04   z      -3585.48   m
     Velocidad     x       -164.70   y       -517.15   z        -97.53   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.0 m
+    Posicion      lat 40.4   lon -3.7   alt 341.0 m
     Ultima NMEA   hace 736 ms   UTC 18:49:03
   Ambiente
     Luz                24.5 %      OK
@@ -1983,7 +1983,7 @@
     Posicion      x     -12458.91   y     -30634.77   z      -3783.64   m
     Velocidad     x       -168.98   y       -527.80   z       -100.50   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.1 m
+    Posicion      lat 40.4   lon -3.7   alt 341.1 m
     Ultima NMEA   hace 749 ms   UTC 18:49:05
   Ambiente
     Luz                24.5 %      OK
@@ -2006,7 +2006,7 @@
     Posicion      x     -12801.49   y     -31701.85   z      -3987.78   m
     Velocidad     x       -173.36   y       -538.48   z       -103.50   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.3 m
+    Posicion      lat 40.4   lon -3.7   alt 341.3 m
     Ultima NMEA   hace 578 ms   UTC 18:49:07
   Ambiente
     Luz                23.5 %      OK
@@ -2029,7 +2029,7 @@
     Posicion      x     -13152.93   y     -32790.34   z      -4197.98   m
     Velocidad     x       -177.84   y       -549.20   z       -106.55   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.5 m
+    Posicion      lat 40.4   lon -3.7   alt 341.5 m
     Ultima NMEA   hace 751 ms   UTC 18:49:09
   Ambiente
     Luz                24.6 %      OK
@@ -2052,7 +2052,7 @@
     Posicion      x     -13513.47   y     -33900.46   z      -4414.34   m
     Velocidad     x       -182.41   y       -559.95   z       -109.64   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.7 m
+    Posicion      lat 40.4   lon -3.7   alt 341.7 m
     Ultima NMEA   hace 763 ms   UTC 18:49:11
   Ambiente
     Luz                24.5 %      OK
@@ -2075,7 +2075,7 @@
     Posicion      x     -13883.21   y     -35032.00   z      -4636.90   m
     Velocidad     x       -187.07   y       -570.74   z       -112.77   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 341.8 m
+    Posicion      lat 40.4   lon -3.7   alt 341.8 m
     Ultima NMEA   hace 768 ms   UTC 18:49:13
   Ambiente
     Luz                24.7 %      OK
@@ -2098,7 +2098,7 @@
     Posicion      x     -14262.37   y     -36185.18   z      -4865.78   m
     Velocidad     x       -191.82   y       -581.56   z       -115.95   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 342.0 m
+    Posicion      lat 40.4   lon -3.7   alt 342.0 m
     Ultima NMEA   hace 757 ms   UTC 18:49:15
   Ambiente
     Luz                24.7 %      OK
@@ -2121,7 +2121,7 @@
     Posicion      x     -14651.14   y     -37360.05   z      -5101.06   m
     Velocidad     x       -196.67   y       -592.41   z       -119.17   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 342.2 m
+    Posicion      lat 40.4   lon -3.7   alt 342.2 m
     Ultima NMEA   hace 330 ms   UTC 18:49:17
   Ambiente
     Luz                22.7 %      OK
@@ -2144,7 +2144,7 @@
     Posicion      x     -15049.70   y     -38556.68   z      -5342.83   m
     Velocidad     x       -201.61   y       -603.30   z       -122.44   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 342.4 m
+    Posicion      lat 40.4   lon -3.7   alt 342.4 m
     Ultima NMEA   hace 506 ms   UTC 18:49:19
   Ambiente
     Luz                24.1 %      OK
@@ -2167,7 +2167,7 @@
     Posicion      x     -15458.23   y     -39775.14   z      -5591.18   m
     Velocidad     x       -206.64   y       -614.22   z       -125.74   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 342.7 m
+    Posicion      lat 40.4   lon -3.7   alt 342.7 m
     Ultima NMEA   hace 466 ms   UTC 18:49:21
   Ambiente
     Luz                24.3 %      OK
@@ -2190,7 +2190,7 @@
     Posicion      x     -15876.94   y     -41015.48   z      -5846.19   m
     Velocidad     x       -211.77   y       -625.18   z       -129.09   m/s
   GPS        con fix, 6 satelites
-    Posicion      lat 40.40   lon -3.67   alt 342.9 m
+    Posicion      lat 40.4   lon -3.7   alt 342.9 m
     Ultima NMEA   hace 440 ms   UTC 18:49:23
   Ambiente
     Luz                22.3 %      OK

@@ -290,7 +290,7 @@ del tiempo (captura del mismo día, no guardada).
 
 Montaje junto a una ventana abierta, entre 11,8 y 13,7 °C, con fix de 4–6
 satélites ([captura](results/ECO_GPS_con_fix_en_frio_20261129.txt); latitud y
-longitud redondeadas a dos decimales y sin las tramas SIMU, que llevan la
+longitud redondeadas a un decimal, unos 10 km, y sin las tramas SIMU, que llevan la
 posición en binario):
 
 - **ESTACIONARIO con fix.** GPS en *standby*, IMU a 10 Hz y CPU en Stop el

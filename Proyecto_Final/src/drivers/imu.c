@@ -37,7 +37,7 @@
 #define MPU_ACCEL_4G       0x08U /* AFS_SEL = 1 */
 #define MPU_DATA_RDY       0x01U /* INT_ENABLE e INT_STATUS: bit DATA_RDY */
 
-// Valores para reducir el consumo de giroscopio
+/* ECO: oscilador interno, giroscopio en standby (STBY_XG/YG/ZG) y 10 Hz. */
 #define MPU_GYRO_STANDBY   0x07U
 #define MPU_PWR_OSC_NOTEMP 0x08U
 #define MPU_SMPLRT_10HZ    99U
@@ -48,7 +48,6 @@
 
 /* Margen bajo el fondo de escala (32767) para marcar saturacion. */
 #define MPU_RAW_SATURATION 32760
-
 
 K_MUTEX_DEFINE(imu_lock);
 

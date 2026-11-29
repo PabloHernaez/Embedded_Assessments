@@ -50,7 +50,6 @@ bool acquisition_light_update(AcquisitionLight *ctx)
     return true;
 }
 
-
 void acquisition_light_set_gated(AcquisitionLight *ctx, bool gated)
 {
     if (ctx->gated == gated) {

@@ -42,7 +42,6 @@ int light_init(void)
     return adc_channel_setup_dt(&light_adc);
 }
 
-
 int light_set_power(bool on)
 {
     const int ret = gpio_pin_set_dt(&light_power, on ? 1 : 0);

@@ -86,7 +86,7 @@ static void append_bit_names(Report *r, uint32_t bits, const char *const names[]
 
 static void append_header(Report *r, AppMode mode, const HumanReportInput *in)
 {
-    static const char *const modes[] = { "TEST", "NORMAL", "SIMU" };
+    static const char *const modes[] = { "TEST", "NORMAL", "SIMU", "ECO" };
     static const char *const states[] = { "IDLE", "FLYING", "PROBLEM" };
     /* Bits de FLAGS de la trama SIMU (tabla 5). */
     static const char *const flags[] = {
@@ -190,6 +190,27 @@ static void append_stats(Report *r, const StatsResult *stats)
     }
 }
 
+/* Estrategia de ahorro activa: subestado, CPU, GPS y sensores. */
+static void append_eco(Report *r, const EcoReport *eco, const GpsSnapshot *gps,
+                       uint64_t now_ms)
+{
+    append(r, RULE_LIGHT);
+    append(r, "  Ahorro ECO %s desde hace %" PRId64 " s (entra tras %" PRIu32 " s quieto)\r\n",
+           eco->state == ECO_STATIONARY ? "ESTACIONARIO" : "ACTIVO", eco->state_ms / 1000,
+           eco->hold_ms / 1000U);
+    append(r, "    %-14s%s   C1STOPF %u   en Stop %u.%u %%\r\n", "CPU",
+           eco->stop_allowed ? "Stop1 permitido" : "solo WFI (Stop bloqueado)",
+           eco->stop_entered ? 1U : 0U, eco->stop_permille / 10U, eco->stop_permille % 10U);
+    append(r, "    %-14s%s, ultima posicion ", "GPS", gps->standby ? "standby" : "activo");
+    if (gps->last_fix_ms >= 0) {
+        append(r, "hace %" PRIu64 " s\r\n", (now_ms - (uint64_t)gps->last_fix_ms) / 1000U);
+    } else {
+        append(r, "N/D\r\n");
+    }
+    /* TODO(Pablo): lineas IMU (6 ejes a 50 Hz / acelerometro a 10 Hz) y LDR
+     * (siempre alimentado / solo al leer) con imu_low_power y light_gated. */
+}
+
 static void append_system(Report *r, const HumanReportInput *in)
 {
     /* Bits de causa de reinicio de hwinfo (RESET_PIN, RESET_SOFTWARE...). */
@@ -222,6 +243,8 @@ int human_report_format(AppMode mode, const HumanReportInput *in, char *buf, siz
 
     if (mode == APP_MODE_NORMAL) {
         append_stats(&r, &a->stats);
+    } else if (mode == APP_MODE_ECO && in->eco != NULL) {
+        append_eco(&r, in->eco, in->gps, in->uptime_ms);
     } else {
         append_system(&r, in);
     }

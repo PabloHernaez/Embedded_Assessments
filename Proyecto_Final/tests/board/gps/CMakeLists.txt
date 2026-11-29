@@ -18,5 +18,6 @@ target_sources(app PRIVATE
     src/main.c
     "${TRACKER_ROOT}/src/gps/gps.c"
     "${TRACKER_ROOT}/src/gps/nmea.c"
+    "${TRACKER_ROOT}/src/app/power.c" # con CONFIG_PM: Stop bloqueado, como en produccion
 )
 target_link_libraries(app PRIVATE m)

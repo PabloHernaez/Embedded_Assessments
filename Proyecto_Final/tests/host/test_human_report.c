@@ -73,6 +73,31 @@ int main(void)
     /* Sin espacio no hay informe parcial. */
     CHECK(human_report_format(APP_MODE_NORMAL, &in, output, 8U) == -EMSGSIZE);
 
-    printf("Reportes TEST/NORMAL: OK (%d bytes el ultimo)\n", (int)strlen(output));
+    /* ECO: estrategia activa en lugar de Sistema o estadisticas. */
+    EcoReport eco = { .state = ECO_ACTIVE, .state_ms = 12500, .hold_ms = 10000U };
+    in.eco = &eco;
+    len = human_report_format(APP_MODE_ECO, &in, output, sizeof(output));
+    CHECK(len > 0 && (size_t)len == strlen(output));
+    CHECK(strstr(output, "  ECO        estado IDLE") != NULL);
+    CHECK(strstr(output, "Ahorro ECO ACTIVO desde hace 12 s (entra tras 10 s quieto)") != NULL);
+    CHECK(strstr(output, "CPU           solo WFI (Stop bloqueado)   C1STOPF 0   en Stop 0.0 %") != NULL);
+    CHECK(strstr(output, "GPS           activo, ultima posicion hace 0 s") != NULL);
+    CHECK(strstr(output, "Reinicio") == NULL && strstr(output, "Estadisticas") == NULL);
+
+    eco.state = ECO_STATIONARY;
+    eco.stop_allowed = true;
+    eco.stop_entered = true;
+    eco.stop_permille = 968U;
+    gps.standby = true;
+    in.uptime_ms = 75900;
+    CHECK(human_report_format(APP_MODE_ECO, &in, output, sizeof(output)) > 0);
+    CHECK(strstr(output, "Ahorro ECO ESTACIONARIO") != NULL);
+    CHECK(strstr(output, "Stop1 permitido   C1STOPF 1   en Stop 96.8 %") != NULL);
+    CHECK(strstr(output, "GPS           standby, ultima posicion hace 66 s") != NULL);
+    gps.last_fix_ms = -1;
+    CHECK(human_report_format(APP_MODE_ECO, &in, output, sizeof(output)) > 0);
+    CHECK(strstr(output, "ultima posicion N/D") != NULL);
+
+    printf("Reportes TEST/NORMAL/ECO: OK (%d bytes el ultimo)\n", (int)strlen(output));
     return 0;
 }

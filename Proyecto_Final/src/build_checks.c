@@ -1,7 +1,7 @@
 #include <zephyr/devicetree.h>
 #include <zephyr/sys/util.h>
 
-/* LPUART1 solo transporta TEST/NORMAL/SIMU: ningun texto de Zephyr puede colarse. */
+/* LPUART1 solo transporta los informes y las tramas SIMU: ningun texto de Zephyr puede colarse. */
 BUILD_ASSERT(
     !IS_ENABLED(CONFIG_CONSOLE) &&
     !IS_ENABLED(CONFIG_UART_CONSOLE) &&

@@ -5,6 +5,8 @@
 #include <zephyr/devicetree.h>
 #include <zephyr/drivers/adc.h>
 #include <zephyr/sys/util.h>
+#include <zephyr/drivers/gpio.h>
+#include <zephyr/kernel.h>
 
 /*
  * Referencias medidas el 02/11/2026: KY-018 a 3,3 V sin pull-down adicional;
@@ -14,18 +16,34 @@
  */
 #define LIGHT_RAW_DARK   4062
 #define LIGHT_RAW_BRIGHT 128
+#define LIGHT_SETTLE_MS 5
 
 BUILD_ASSERT(LIGHT_RAW_DARK != LIGHT_RAW_BRIGHT, "Referencias LDR iguales");
 
-/* ADC1 canal 5 (PB1), 12 bits y referencia interna: ver el overlay. */
 static const struct adc_dt_spec light_adc = ADC_DT_SPEC_GET(DT_PATH(zephyr_user));
+static const struct gpio_dt_spec light_power = GPIO_DT_SPEC_GET(DT_PATH(zephyr_user), light_power_gpios);
 
 int light_init(void)
 {
-    if (!adc_is_ready_dt(&light_adc)) {
+    if (!adc_is_ready_dt(&light_adc) || !gpio_is_ready_dt(&light_power)) {
         return -ENODEV;
     }
+    const int ret = gpio_pin_configure_dt(&light_power, GPIO_OUTPUT_ACTIVE);
+    if (ret != 0) {
+        return ret;
+    }
+    k_sleep(K_MSEC(LIGHT_SETTLE_MS));
     return adc_channel_setup_dt(&light_adc);
+}
+
+
+int light_set_power(bool on)
+{
+    const int ret = gpio_pin_set_dt(&light_power, on ? 1 : 0);
+    if (ret == 0 && on) {
+        k_sleep(K_MSEC(LIGHT_SETTLE_MS));
+    }
+    return ret;
 }
 
 int light_read_raw(int16_t *raw)

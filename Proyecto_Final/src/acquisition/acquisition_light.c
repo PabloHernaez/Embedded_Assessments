@@ -24,8 +24,15 @@ bool acquisition_light_update(AcquisitionLight *ctx)
     ctx->next_read_ticks = now + k_ms_to_ticks_ceil64(LIGHT_PERIOD_MS);
 
     int ret = ctx->configured ? 0 : light_init();
+
+    if (ret == 0 && ctx->gated) {
+        ret = light_set_power(true);
+    }
     if (ret == 0) {
         ret = light_read_raw(&raw);
+    }
+    if (ctx->gated) {
+        (void)light_set_power(false);
     }
     ctx->configured = ret == 0;
 
@@ -41,4 +48,15 @@ bool acquisition_light_update(AcquisitionLight *ctx)
         .quality = { .valid = true, .last_good_ms = k_uptime_get() },
     };
     return true;
+}
+
+
+void acquisition_light_set_gated(AcquisitionLight *ctx, bool gated)
+{
+    if (ctx->gated == gated) {
+        return;
+    }
+    ctx->gated = gated;
+    /* Fuera de ECO el divisor vuelve a estar siempre alimentado (si no, lo hara light_init). */
+    (void)light_set_power(!gated);
 }

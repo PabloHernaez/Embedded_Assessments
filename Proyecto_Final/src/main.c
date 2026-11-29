@@ -72,6 +72,10 @@ static void apply_eco(EcoState eco)
     } else {
         imu_set_low_power(false);
     }
+
+    acquisition_set_profile(eco == ECO_STATIONARY ? ACQ_PROFILE_ECO_STILL
+                            : eco == ECO_ACTIVE   ? ACQ_PROFILE_ECO
+                                                  : ACQ_PROFILE_NORMAL);
 }
 
 int main(void)
